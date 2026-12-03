@@ -1,0 +1,1401 @@
+BeneficiarioID;Plano;FaixaEtaria;Cidade;UF
+B00001;Essencial;60+;Belo Horizonte;MG
+B00002;Premium;30-44;Salvador;BA
+B00003;Plus;18-29;Goiânia;GO
+B00004;Essencial;18-29;Goiânia;GO
+B00005;Essencial;60+;Belo Horizonte;MG
+B00006;Plus;60+;Goiânia;GO
+B00007;Plus;60+;Brasília;DF
+B00008;Premium;18-29;Salvador;BA
+B00009;Essencial;18-29;Belo Horizonte;MG
+B00010;Plus;30-44;Belo Horizonte;MG
+B00011;Essencial;30-44;Brasília;DF
+B00012;Essencial;45-59;Brasília;DF
+B00013;Essencial;30-44;Goiânia;GO
+B00014;Essencial;30-44;Brasília;DF
+B00015;Essencial;60+;Belo Horizonte;MG
+B00016;Essencial;30-44;Brasília;DF
+B00017;Essencial;60+;Salvador;BA
+B00018;Plus;60+;Salvador;BA
+B00019;Essencial;45-59;Goiânia;GO
+B00020;Premium;60+;Salvador;BA
+B00021;Essencial;18-29;São Paulo;SP
+B00022;Premium;18-29;São Paulo;SP
+B00023;Essencial;18-29;Belo Horizonte;MG
+B00024;Premium;18-29;Goiânia;GO
+B00025;Plus;45-59;Brasília;DF
+B00026;Essencial;45-59;São Paulo;SP
+B00027;Essencial;60+;Belo Horizonte;MG
+B00028;Essencial;30-44;Salvador;BA
+B00029;Plus;30-44;Brasília;DF
+B00030;Essencial;45-59;São Paulo;SP
+B00031;Premium;30-44;Goiânia;GO
+B00032;Essencial;30-44;Goiânia;GO
+B00033;Essencial;60+;Brasília;DF
+B00034;Plus;60+;São Paulo;SP
+B00035;Premium;18-29;São Paulo;SP
+B00036;Essencial;60+;Salvador;BA
+B00037;Essencial;45-59;Goiânia;GO
+B00038;Essencial;45-59;Goiânia;GO
+B00039;Essencial;30-44;Goiânia;GO
+B00040;Plus;45-59;São Paulo;SP
+B00041;Essencial;30-44;Belo Horizonte;MG
+B00042;Essencial;45-59;São Paulo;SP
+B00043;Premium;18-29;Brasília;DF
+B00044;Plus;30-44;Goiânia;GO
+B00045;Essencial;45-59;Brasília;DF
+B00046;Premium;60+;Belo Horizonte;MG
+B00047;Plus;18-29;São Paulo;SP
+B00048;Essencial;45-59;São Paulo;SP
+B00049;Plus;30-44;Belo Horizonte;MG
+B00050;Essencial;30-44;Salvador;BA
+B00051;Essencial;60+;Goiânia;GO
+B00052;Plus;18-29;Goiânia;GO
+B00053;Essencial;18-29;Salvador;BA
+B00054;Essencial;45-59;Belo Horizonte;MG
+B00055;Plus;30-44;Goiânia;GO
+B00056;Essencial;30-44;São Paulo;SP
+B00057;Plus;18-29;Goiânia;GO
+B00058;Essencial;18-29;Brasília;DF
+B00059;Plus;18-29;Goiânia;GO
+B00060;Premium;60+;Salvador;BA
+B00061;Plus;18-29;São Paulo;SP
+B00062;Premium;60+;Belo Horizonte;MG
+B00063;Plus;30-44;Salvador;BA
+B00064;Essencial;45-59;Belo Horizonte;MG
+B00065;Plus;18-29;São Paulo;SP
+B00066;Essencial;30-44;São Paulo;SP
+B00067;Plus;30-44;Goiânia;GO
+B00068;Plus;30-44;Brasília;DF
+B00069;Premium;30-44;Goiânia;GO
+B00070;Essencial;60+;Belo Horizonte;MG
+B00071;Plus;60+;Goiânia;GO
+B00072;Plus;18-29;Salvador;BA
+B00073;Essencial;45-59;Belo Horizonte;MG
+B00074;Essencial;18-29;Belo Horizonte;MG
+B00075;Premium;60+;Salvador;BA
+B00076;Plus;45-59;Brasília;DF
+B00077;Plus;30-44;Brasília;DF
+B00078;Plus;60+;Salvador;BA
+B00079;Essencial;45-59;Goiânia;GO
+B00080;Plus;30-44;São Paulo;SP
+B00081;Plus;30-44;Goiânia;GO
+B00082;Plus;60+;Goiânia;GO
+B00083;Essencial;60+;São Paulo;SP
+B00084;Plus;30-44;Belo Horizonte;MG
+B00085;Essencial;60+;Brasília;DF
+B00086;Essencial;18-29;Goiânia;GO
+B00087;Essencial;45-59;Salvador;BA
+B00088;Essencial;45-59;Brasília;DF
+B00089;Essencial;60+;Goiânia;GO
+B00090;Essencial;45-59;Belo Horizonte;MG
+B00091;Essencial;60+;Goiânia;GO
+B00092;Plus;30-44;São Paulo;SP
+B00093;Premium;45-59;Goiânia;GO
+B00094;Essencial;18-29;Belo Horizonte;MG
+B00095;Plus;18-29;Salvador;BA
+B00096;Essencial;30-44;Brasília;DF
+B00097;Plus;18-29;Brasília;DF
+B00098;Plus;30-44;Goiânia;GO
+B00099;Premium;18-29;Goiânia;GO
+B00100;Essencial;30-44;Brasília;DF
+B00101;Plus;18-29;Belo Horizonte;MG
+B00102;Essencial;60+;Salvador;BA
+B00103;Plus;60+;Belo Horizonte;MG
+B00104;Essencial;18-29;Salvador;BA
+B00105;Essencial;18-29;São Paulo;SP
+B00106;Premium;30-44;Brasília;DF
+B00107;Plus;30-44;Salvador;BA
+B00108;Premium;60+;São Paulo;SP
+B00109;Plus;45-59;Salvador;BA
+B00110;Plus;60+;São Paulo;SP
+B00111;Premium;60+;Belo Horizonte;MG
+B00112;Plus;30-44;Goiânia;GO
+B00113;Plus;18-29;Salvador;BA
+B00114;Plus;60+;Goiânia;GO
+B00115;Essencial;30-44;Brasília;DF
+B00116;Plus;18-29;Belo Horizonte;MG
+B00117;Plus;30-44;Brasília;DF
+B00118;Plus;18-29;Brasília;DF
+B00119;Premium;60+;Goiânia;GO
+B00120;Plus;45-59;Salvador;BA
+B00121;Essencial;30-44;Salvador;BA
+B00122;Essencial;18-29;Brasília;DF
+B00123;Premium;60+;São Paulo;SP
+B00124;Plus;30-44;Brasília;DF
+B00125;Essencial;30-44;Goiânia;GO
+B00126;Essencial;60+;Goiânia;GO
+B00127;Essencial;18-29;Belo Horizonte;MG
+B00128;Essencial;30-44;Salvador;BA
+B00129;Premium;30-44;São Paulo;SP
+B00130;Essencial;18-29;Brasília;DF
+B00131;Essencial;60+;Goiânia;GO
+B00132;Plus;30-44;Goiânia;GO
+B00133;Premium;30-44;Salvador;BA
+B00134;Premium;30-44;Goiânia;GO
+B00135;Essencial;18-29;Salvador;BA
+B00136;Plus;60+;Goiânia;GO
+B00137;Plus;30-44;São Paulo;SP
+B00138;Essencial;18-29;Brasília;DF
+B00139;Essencial;30-44;Goiânia;GO
+B00140;Plus;30-44;Brasília;DF
+B00141;Premium;30-44;Belo Horizonte;MG
+B00142;Plus;18-29;Salvador;BA
+B00143;Essencial;18-29;São Paulo;SP
+B00144;Plus;18-29;Brasília;DF
+B00145;Plus;45-59;Salvador;BA
+B00146;Essencial;18-29;Belo Horizonte;MG
+B00147;Plus;30-44;São Paulo;SP
+B00148;Essencial;60+;Brasília;DF
+B00149;Premium;18-29;Belo Horizonte;MG
+B00150;Essencial;30-44;Salvador;BA
+B00151;Essencial;60+;Goiânia;GO
+B00152;Premium;30-44;São Paulo;SP
+B00153;Essencial;60+;Salvador;BA
+B00154;Plus;45-59;Salvador;BA
+B00155;Essencial;60+;Goiânia;GO
+B00156;Plus;30-44;Belo Horizonte;MG
+B00157;Essencial;45-59;São Paulo;SP
+B00158;Plus;45-59;Goiânia;GO
+B00159;Premium;18-29;São Paulo;SP
+B00160;Plus;30-44;Salvador;BA
+B00161;Essencial;45-59;Brasília;DF
+B00162;Plus;60+;São Paulo;SP
+B00163;Plus;60+;Belo Horizonte;MG
+B00164;Essencial;45-59;Salvador;BA
+B00165;Essencial;45-59;Brasília;DF
+B00166;Essencial;45-59;Brasília;DF
+B00167;Plus;45-59;São Paulo;SP
+B00168;Premium;45-59;Goiânia;GO
+B00169;Plus;18-29;São Paulo;SP
+B00170;Plus;18-29;Belo Horizonte;MG
+B00171;Essencial;30-44;Salvador;BA
+B00172;Premium;45-59;Goiânia;GO
+B00173;Premium;18-29;Goiânia;GO
+B00174;Essencial;60+;Brasília;DF
+B00175;Essencial;18-29;Brasília;DF
+B00176;Essencial;45-59;Belo Horizonte;MG
+B00177;Essencial;30-44;Brasília;DF
+B00178;Premium;30-44;Brasília;DF
+B00179;Plus;30-44;Salvador;BA
+B00180;Plus;45-59;Brasília;DF
+B00181;Essencial;30-44;Brasília;DF
+B00182;Premium;60+;Belo Horizonte;MG
+B00183;Essencial;30-44;Brasília;DF
+B00184;Plus;60+;Brasília;DF
+B00185;Premium;45-59;Goiânia;GO
+B00186;Premium;45-59;São Paulo;SP
+B00187;Essencial;45-59;Salvador;BA
+B00188;Premium;45-59;São Paulo;SP
+B00189;Plus;60+;Brasília;DF
+B00190;Plus;30-44;São Paulo;SP
+B00191;Essencial;30-44;São Paulo;SP
+B00192;Premium;18-29;Brasília;DF
+B00193;Essencial;45-59;Belo Horizonte;MG
+B00194;Essencial;18-29;São Paulo;SP
+B00195;Essencial;45-59;São Paulo;SP
+B00196;Premium;60+;Belo Horizonte;MG
+B00197;Essencial;18-29;São Paulo;SP
+B00198;Plus;30-44;Brasília;DF
+B00199;Premium;60+;São Paulo;SP
+B00200;Essencial;60+;Goiânia;GO
+B00201;Premium;30-44;Brasília;DF
+B00202;Essencial;30-44;Goiânia;GO
+B00203;Essencial;18-29;Belo Horizonte;MG
+B00204;Essencial;60+;Belo Horizonte;MG
+B00205;Essencial;45-59;Belo Horizonte;MG
+B00206;Essencial;60+;Belo Horizonte;MG
+B00207;Essencial;30-44;Salvador;BA
+B00208;Essencial;60+;Brasília;DF
+B00209;Essencial;45-59;Goiânia;GO
+B00210;Essencial;18-29;Brasília;DF
+B00211;Essencial;30-44;Brasília;DF
+B00212;Premium;60+;Goiânia;GO
+B00213;Plus;60+;São Paulo;SP
+B00214;Essencial;45-59;Salvador;BA
+B00215;Plus;45-59;Salvador;BA
+B00216;Plus;45-59;Salvador;BA
+B00217;Essencial;45-59;Goiânia;GO
+B00218;Essencial;45-59;Brasília;DF
+B00219;Essencial;45-59;São Paulo;SP
+B00220;Plus;60+;Brasília;DF
+B00221;Essencial;18-29;Salvador;BA
+B00222;Essencial;18-29;Belo Horizonte;MG
+B00223;Plus;45-59;São Paulo;SP
+B00224;Plus;30-44;Belo Horizonte;MG
+B00225;Essencial;45-59;Brasília;DF
+B00226;Essencial;45-59;Salvador;BA
+B00227;Essencial;45-59;Salvador;BA
+B00228;Essencial;30-44;São Paulo;SP
+B00229;Plus;30-44;Goiânia;GO
+B00230;Plus;60+;Brasília;DF
+B00231;Plus;30-44;Salvador;BA
+B00232;Premium;60+;Brasília;DF
+B00233;Plus;30-44;Salvador;BA
+B00234;Essencial;30-44;São Paulo;SP
+B00235;Plus;18-29;Belo Horizonte;MG
+B00236;Essencial;45-59;Brasília;DF
+B00237;Essencial;60+;Belo Horizonte;MG
+B00238;Essencial;30-44;Belo Horizonte;MG
+B00239;Plus;18-29;Brasília;DF
+B00240;Plus;18-29;Belo Horizonte;MG
+B00241;Plus;30-44;Belo Horizonte;MG
+B00242;Premium;60+;Brasília;DF
+B00243;Essencial;60+;Goiânia;GO
+B00244;Premium;18-29;Belo Horizonte;MG
+B00245;Essencial;60+;Goiânia;GO
+B00246;Plus;45-59;São Paulo;SP
+B00247;Essencial;45-59;Brasília;DF
+B00248;Plus;18-29;Brasília;DF
+B00249;Essencial;45-59;São Paulo;SP
+B00250;Plus;30-44;Belo Horizonte;MG
+B00251;Essencial;18-29;Salvador;BA
+B00252;Essencial;45-59;Belo Horizonte;MG
+B00253;Plus;60+;Belo Horizonte;MG
+B00254;Plus;45-59;Salvador;BA
+B00255;Plus;45-59;São Paulo;SP
+B00256;Plus;45-59;São Paulo;SP
+B00257;Plus;45-59;Salvador;BA
+B00258;Premium;18-29;Salvador;BA
+B00259;Essencial;18-29;São Paulo;SP
+B00260;Plus;18-29;Goiânia;GO
+B00261;Plus;30-44;Salvador;BA
+B00262;Premium;60+;Brasília;DF
+B00263;Plus;45-59;Belo Horizonte;MG
+B00264;Premium;45-59;Goiânia;GO
+B00265;Plus;30-44;Salvador;BA
+B00266;Premium;18-29;Brasília;DF
+B00267;Plus;18-29;Goiânia;GO
+B00268;Plus;60+;Salvador;BA
+B00269;Plus;30-44;Salvador;BA
+B00270;Premium;18-29;Belo Horizonte;MG
+B00271;Plus;18-29;Salvador;BA
+B00272;Plus;30-44;Brasília;DF
+B00273;Plus;18-29;Belo Horizonte;MG
+B00274;Essencial;60+;São Paulo;SP
+B00275;Essencial;45-59;Brasília;DF
+B00276;Plus;18-29;São Paulo;SP
+B00277;Plus;45-59;Goiânia;GO
+B00278;Plus;18-29;Brasília;DF
+B00279;Plus;18-29;Brasília;DF
+B00280;Premium;30-44;Salvador;BA
+B00281;Essencial;45-59;Belo Horizonte;MG
+B00282;Essencial;60+;Brasília;DF
+B00283;Essencial;45-59;Salvador;BA
+B00284;Premium;18-29;Brasília;DF
+B00285;Essencial;30-44;Belo Horizonte;MG
+B00286;Plus;30-44;São Paulo;SP
+B00287;Premium;60+;Goiânia;GO
+B00288;Plus;30-44;São Paulo;SP
+B00289;Essencial;45-59;Salvador;BA
+B00290;Essencial;30-44;Goiânia;GO
+B00291;Essencial;18-29;Brasília;DF
+B00292;Plus;60+;Brasília;DF
+B00293;Plus;45-59;São Paulo;SP
+B00294;Essencial;45-59;São Paulo;SP
+B00295;Essencial;60+;Salvador;BA
+B00296;Essencial;18-29;Brasília;DF
+B00297;Essencial;60+;Salvador;BA
+B00298;Plus;30-44;São Paulo;SP
+B00299;Essencial;18-29;Goiânia;GO
+B00300;Plus;60+;São Paulo;SP
+B00301;Essencial;30-44;Belo Horizonte;MG
+B00302;Plus;60+;Belo Horizonte;MG
+B00303;Essencial;60+;Brasília;DF
+B00304;Premium;60+;Belo Horizonte;MG
+B00305;Essencial;45-59;São Paulo;SP
+B00306;Essencial;45-59;Brasília;DF
+B00307;Essencial;18-29;Goiânia;GO
+B00308;Premium;18-29;Belo Horizonte;MG
+B00309;Plus;30-44;São Paulo;SP
+B00310;Premium;18-29;Belo Horizonte;MG
+B00311;Plus;60+;Brasília;DF
+B00312;Plus;30-44;Salvador;BA
+B00313;Plus;18-29;Salvador;BA
+B00314;Plus;18-29;São Paulo;SP
+B00315;Essencial;18-29;Salvador;BA
+B00316;Essencial;45-59;Salvador;BA
+B00317;Plus;45-59;Belo Horizonte;MG
+B00318;Essencial;30-44;Belo Horizonte;MG
+B00319;Plus;60+;Goiânia;GO
+B00320;Essencial;45-59;Goiânia;GO
+B00321;Plus;60+;Salvador;BA
+B00322;Premium;18-29;São Paulo;SP
+B00323;Plus;18-29;Goiânia;GO
+B00324;Premium;18-29;Salvador;BA
+B00325;Essencial;60+;São Paulo;SP
+B00326;Premium;30-44;Goiânia;GO
+B00327;Essencial;60+;São Paulo;SP
+B00328;Premium;18-29;Goiânia;GO
+B00329;Plus;18-29;Belo Horizonte;MG
+B00330;Plus;60+;Brasília;DF
+B00331;Plus;60+;Goiânia;GO
+B00332;Essencial;30-44;Brasília;DF
+B00333;Essencial;30-44;Goiânia;GO
+B00334;Plus;45-59;São Paulo;SP
+B00335;Essencial;45-59;Belo Horizonte;MG
+B00336;Essencial;60+;Salvador;BA
+B00337;Essencial;30-44;Goiânia;GO
+B00338;Essencial;30-44;Salvador;BA
+B00339;Essencial;60+;Salvador;BA
+B00340;Essencial;30-44;Goiânia;GO
+B00341;Plus;60+;Brasília;DF
+B00342;Plus;60+;Goiânia;GO
+B00343;Premium;60+;Goiânia;GO
+B00344;Essencial;18-29;São Paulo;SP
+B00345;Plus;30-44;Belo Horizonte;MG
+B00346;Essencial;30-44;Goiânia;GO
+B00347;Essencial;18-29;Brasília;DF
+B00348;Essencial;60+;Brasília;DF
+B00349;Essencial;60+;Brasília;DF
+B00350;Plus;60+;Goiânia;GO
+B00351;Premium;30-44;Brasília;DF
+B00352;Plus;30-44;São Paulo;SP
+B00353;Plus;18-29;Salvador;BA
+B00354;Essencial;18-29;Brasília;DF
+B00355;Plus;45-59;Brasília;DF
+B00356;Essencial;30-44;Goiânia;GO
+B00357;Premium;18-29;Brasília;DF
+B00358;Essencial;60+;Brasília;DF
+B00359;Plus;18-29;São Paulo;SP
+B00360;Essencial;18-29;Goiânia;GO
+B00361;Premium;18-29;Salvador;BA
+B00362;Premium;60+;São Paulo;SP
+B00363;Essencial;18-29;Belo Horizonte;MG
+B00364;Premium;45-59;São Paulo;SP
+B00365;Premium;18-29;Salvador;BA
+B00366;Plus;18-29;São Paulo;SP
+B00367;Plus;45-59;Goiânia;GO
+B00368;Essencial;30-44;Goiânia;GO
+B00369;Essencial;30-44;Goiânia;GO
+B00370;Essencial;60+;Brasília;DF
+B00371;Essencial;30-44;Salvador;BA
+B00372;Plus;30-44;Brasília;DF
+B00373;Essencial;60+;São Paulo;SP
+B00374;Essencial;18-29;Goiânia;GO
+B00375;Essencial;45-59;Belo Horizonte;MG
+B00376;Essencial;30-44;São Paulo;SP
+B00377;Essencial;60+;Salvador;BA
+B00378;Plus;18-29;Goiânia;GO
+B00379;Premium;45-59;Salvador;BA
+B00380;Essencial;60+;Brasília;DF
+B00381;Essencial;18-29;Belo Horizonte;MG
+B00382;Plus;18-29;Goiânia;GO
+B00383;Plus;60+;Belo Horizonte;MG
+B00384;Premium;60+;Belo Horizonte;MG
+B00385;Plus;60+;Goiânia;GO
+B00386;Plus;18-29;Brasília;DF
+B00387;Plus;45-59;São Paulo;SP
+B00388;Essencial;30-44;São Paulo;SP
+B00389;Premium;18-29;Salvador;BA
+B00390;Plus;30-44;Brasília;DF
+B00391;Essencial;18-29;São Paulo;SP
+B00392;Plus;30-44;São Paulo;SP
+B00393;Premium;30-44;Goiânia;GO
+B00394;Premium;45-59;Salvador;BA
+B00395;Plus;45-59;São Paulo;SP
+B00396;Plus;18-29;Goiânia;GO
+B00397;Premium;60+;Belo Horizonte;MG
+B00398;Essencial;30-44;Brasília;DF
+B00399;Essencial;30-44;Goiânia;GO
+B00400;Plus;30-44;Brasília;DF
+B00401;Premium;18-29;Goiânia;GO
+B00402;Essencial;18-29;Brasília;DF
+B00403;Plus;30-44;Belo Horizonte;MG
+B00404;Plus;18-29;Salvador;BA
+B00405;Essencial;18-29;Brasília;DF
+B00406;Essencial;18-29;Brasília;DF
+B00407;Premium;18-29;São Paulo;SP
+B00408;Plus;30-44;Goiânia;GO
+B00409;Plus;30-44;São Paulo;SP
+B00410;Plus;60+;Salvador;BA
+B00411;Essencial;45-59;Belo Horizonte;MG
+B00412;Premium;18-29;Salvador;BA
+B00413;Plus;45-59;São Paulo;SP
+B00414;Essencial;18-29;Salvador;BA
+B00415;Plus;30-44;Goiânia;GO
+B00416;Essencial;18-29;Goiânia;GO
+B00417;Essencial;18-29;Salvador;BA
+B00418;Essencial;45-59;Belo Horizonte;MG
+B00419;Plus;45-59;Goiânia;GO
+B00420;Essencial;45-59;Brasília;DF
+B00421;Essencial;45-59;Goiânia;GO
+B00422;Essencial;18-29;São Paulo;SP
+B00423;Essencial;45-59;Belo Horizonte;MG
+B00424;Premium;45-59;São Paulo;SP
+B00425;Essencial;18-29;Brasília;DF
+B00426;Plus;45-59;Brasília;DF
+B00427;Plus;18-29;Salvador;BA
+B00428;Premium;30-44;Salvador;BA
+B00429;Plus;45-59;Brasília;DF
+B00430;Premium;60+;Goiânia;GO
+B00431;Plus;18-29;São Paulo;SP
+B00432;Plus;30-44;São Paulo;SP
+B00433;Plus;45-59;Goiânia;GO
+B00434;Essencial;30-44;Belo Horizonte;MG
+B00435;Essencial;45-59;Brasília;DF
+B00436;Plus;30-44;Salvador;BA
+B00437;Essencial;18-29;São Paulo;SP
+B00438;Plus;45-59;Belo Horizonte;MG
+B00439;Essencial;60+;Brasília;DF
+B00440;Essencial;30-44;Goiânia;GO
+B00441;Essencial;60+;Brasília;DF
+B00442;Essencial;30-44;Salvador;BA
+B00443;Plus;18-29;Brasília;DF
+B00444;Essencial;30-44;Salvador;BA
+B00445;Essencial;18-29;Goiânia;GO
+B00446;Plus;45-59;Salvador;BA
+B00447;Essencial;60+;São Paulo;SP
+B00448;Essencial;45-59;Belo Horizonte;MG
+B00449;Plus;45-59;Goiânia;GO
+B00450;Premium;60+;Goiânia;GO
+B00451;Essencial;18-29;Brasília;DF
+B00452;Essencial;30-44;Brasília;DF
+B00453;Plus;30-44;Belo Horizonte;MG
+B00454;Premium;45-59;Goiânia;GO
+B00455;Plus;60+;Brasília;DF
+B00456;Premium;30-44;Goiânia;GO
+B00457;Plus;30-44;São Paulo;SP
+B00458;Essencial;18-29;Salvador;BA
+B00459;Premium;60+;Belo Horizonte;MG
+B00460;Premium;30-44;Belo Horizonte;MG
+B00461;Premium;60+;São Paulo;SP
+B00462;Essencial;45-59;Salvador;BA
+B00463;Plus;18-29;Goiânia;GO
+B00464;Essencial;30-44;Belo Horizonte;MG
+B00465;Essencial;18-29;Salvador;BA
+B00466;Plus;60+;Belo Horizonte;MG
+B00467;Essencial;45-59;Belo Horizonte;MG
+B00468;Essencial;45-59;São Paulo;SP
+B00469;Plus;18-29;Goiânia;GO
+B00470;Essencial;60+;Belo Horizonte;MG
+B00471;Plus;45-59;Goiânia;GO
+B00472;Essencial;30-44;Brasília;DF
+B00473;Plus;45-59;Belo Horizonte;MG
+B00474;Plus;18-29;Salvador;BA
+B00475;Plus;18-29;Salvador;BA
+B00476;Plus;18-29;São Paulo;SP
+B00477;Essencial;45-59;Salvador;BA
+B00478;Plus;30-44;Brasília;DF
+B00479;Plus;60+;Salvador;BA
+B00480;Premium;60+;Belo Horizonte;MG
+B00481;Essencial;18-29;Brasília;DF
+B00482;Essencial;30-44;Belo Horizonte;MG
+B00483;Essencial;45-59;Brasília;DF
+B00484;Essencial;18-29;Brasília;DF
+B00485;Essencial;60+;Brasília;DF
+B00486;Plus;18-29;Salvador;BA
+B00487;Essencial;18-29;Goiânia;GO
+B00488;Essencial;30-44;Brasília;DF
+B00489;Essencial;18-29;Brasília;DF
+B00490;Premium;18-29;Brasília;DF
+B00491;Essencial;60+;Brasília;DF
+B00492;Essencial;60+;Brasília;DF
+B00493;Premium;60+;Brasília;DF
+B00494;Premium;60+;Goiânia;GO
+B00495;Plus;18-29;Salvador;BA
+B00496;Essencial;45-59;São Paulo;SP
+B00497;Essencial;45-59;Brasília;DF
+B00498;Essencial;60+;Belo Horizonte;MG
+B00499;Essencial;30-44;Brasília;DF
+B00500;Plus;30-44;Salvador;BA
+B00501;Plus;60+;Salvador;BA
+B00502;Plus;60+;Salvador;BA
+B00503;Plus;60+;Brasília;DF
+B00504;Essencial;18-29;Salvador;BA
+B00505;Essencial;60+;Goiânia;GO
+B00506;Premium;60+;Belo Horizonte;MG
+B00507;Plus;18-29;Salvador;BA
+B00508;Plus;30-44;Brasília;DF
+B00509;Premium;18-29;Brasília;DF
+B00510;Plus;18-29;Salvador;BA
+B00511;Plus;60+;Salvador;BA
+B00512;Essencial;45-59;Belo Horizonte;MG
+B00513;Plus;30-44;Goiânia;GO
+B00514;Premium;30-44;Brasília;DF
+B00515;Plus;60+;Salvador;BA
+B00516;Plus;60+;Belo Horizonte;MG
+B00517;Plus;18-29;São Paulo;SP
+B00518;Plus;45-59;Brasília;DF
+B00519;Plus;18-29;Goiânia;GO
+B00520;Premium;45-59;Goiânia;GO
+B00521;Essencial;18-29;São Paulo;SP
+B00522;Premium;60+;Brasília;DF
+B00523;Plus;18-29;Goiânia;GO
+B00524;Essencial;45-59;Goiânia;GO
+B00525;Premium;18-29;Salvador;BA
+B00526;Premium;30-44;Belo Horizonte;MG
+B00527;Premium;18-29;Goiânia;GO
+B00528;Essencial;18-29;São Paulo;SP
+B00529;Premium;18-29;Brasília;DF
+B00530;Premium;18-29;Goiânia;GO
+B00531;Essencial;18-29;São Paulo;SP
+B00532;Plus;60+;Belo Horizonte;MG
+B00533;Plus;30-44;Goiânia;GO
+B00534;Premium;30-44;Belo Horizonte;MG
+B00535;Essencial;18-29;Belo Horizonte;MG
+B00536;Premium;45-59;São Paulo;SP
+B00537;Essencial;30-44;São Paulo;SP
+B00538;Premium;60+;Brasília;DF
+B00539;Plus;45-59;Belo Horizonte;MG
+B00540;Essencial;18-29;São Paulo;SP
+B00541;Essencial;18-29;Goiânia;GO
+B00542;Plus;60+;Salvador;BA
+B00543;Essencial;45-59;Goiânia;GO
+B00544;Premium;18-29;Salvador;BA
+B00545;Essencial;60+;Brasília;DF
+B00546;Essencial;45-59;São Paulo;SP
+B00547;Plus;60+;São Paulo;SP
+B00548;Essencial;45-59;Brasília;DF
+B00549;Essencial;60+;Goiânia;GO
+B00550;Premium;60+;Brasília;DF
+B00551;Essencial;45-59;São Paulo;SP
+B00552;Premium;30-44;São Paulo;SP
+B00553;Essencial;60+;Belo Horizonte;MG
+B00554;Premium;18-29;Goiânia;GO
+B00555;Essencial;18-29;Belo Horizonte;MG
+B00556;Premium;60+;Goiânia;GO
+B00557;Essencial;30-44;Belo Horizonte;MG
+B00558;Plus;60+;Salvador;BA
+B00559;Premium;60+;Goiânia;GO
+B00560;Plus;45-59;Brasília;DF
+B00561;Essencial;45-59;Goiânia;GO
+B00562;Essencial;60+;Goiânia;GO
+B00563;Plus;18-29;Goiânia;GO
+B00564;Essencial;60+;São Paulo;SP
+B00565;Plus;45-59;Salvador;BA
+B00566;Essencial;60+;Salvador;BA
+B00567;Plus;60+;Brasília;DF
+B00568;Plus;60+;Salvador;BA
+B00569;Essencial;45-59;Belo Horizonte;MG
+B00570;Essencial;45-59;Brasília;DF
+B00571;Premium;30-44;São Paulo;SP
+B00572;Plus;18-29;Belo Horizonte;MG
+B00573;Premium;60+;Belo Horizonte;MG
+B00574;Essencial;45-59;São Paulo;SP
+B00575;Essencial;60+;Salvador;BA
+B00576;Premium;60+;Belo Horizonte;MG
+B00577;Essencial;60+;Brasília;DF
+B00578;Plus;18-29;Goiânia;GO
+B00579;Essencial;30-44;São Paulo;SP
+B00580;Premium;30-44;São Paulo;SP
+B00581;Essencial;30-44;Goiânia;GO
+B00582;Plus;18-29;Brasília;DF
+B00583;Premium;60+;São Paulo;SP
+B00584;Essencial;60+;Brasília;DF
+B00585;Essencial;45-59;Goiânia;GO
+B00586;Premium;45-59;Brasília;DF
+B00587;Essencial;60+;Salvador;BA
+B00588;Essencial;45-59;Goiânia;GO
+B00589;Premium;18-29;Goiânia;GO
+B00590;Premium;30-44;Goiânia;GO
+B00591;Premium;60+;Salvador;BA
+B00592;Essencial;45-59;Goiânia;GO
+B00593;Essencial;18-29;Brasília;DF
+B00594;Plus;18-29;São Paulo;SP
+B00595;Premium;18-29;Goiânia;GO
+B00596;Essencial;30-44;São Paulo;SP
+B00597;Premium;18-29;Brasília;DF
+B00598;Plus;30-44;Goiânia;GO
+B00599;Premium;30-44;Belo Horizonte;MG
+B00600;Essencial;30-44;Brasília;DF
+B00601;Essencial;45-59;São Paulo;SP
+B00602;Premium;18-29;Salvador;BA
+B00603;Premium;18-29;São Paulo;SP
+B00604;Essencial;30-44;Belo Horizonte;MG
+B00605;Plus;45-59;Brasília;DF
+B00606;Essencial;30-44;Goiânia;GO
+B00607;Plus;60+;Goiânia;GO
+B00608;Premium;30-44;Salvador;BA
+B00609;Premium;30-44;Belo Horizonte;MG
+B00610;Essencial;60+;Brasília;DF
+B00611;Premium;60+;São Paulo;SP
+B00612;Plus;30-44;São Paulo;SP
+B00613;Plus;45-59;Belo Horizonte;MG
+B00614;Plus;45-59;Salvador;BA
+B00615;Essencial;60+;Brasília;DF
+B00616;Premium;60+;Belo Horizonte;MG
+B00617;Essencial;60+;Belo Horizonte;MG
+B00618;Premium;18-29;Goiânia;GO
+B00619;Plus;18-29;Salvador;BA
+B00620;Plus;30-44;Goiânia;GO
+B00621;Premium;45-59;Goiânia;GO
+B00622;Essencial;45-59;Salvador;BA
+B00623;Premium;30-44;Goiânia;GO
+B00624;Essencial;30-44;Goiânia;GO
+B00625;Essencial;30-44;Goiânia;GO
+B00626;Essencial;30-44;Belo Horizonte;MG
+B00627;Essencial;18-29;Brasília;DF
+B00628;Premium;30-44;Belo Horizonte;MG
+B00629;Essencial;18-29;Goiânia;GO
+B00630;Plus;45-59;Goiânia;GO
+B00631;Essencial;30-44;Goiânia;GO
+B00632;Essencial;30-44;São Paulo;SP
+B00633;Plus;30-44;Brasília;DF
+B00634;Essencial;30-44;Brasília;DF
+B00635;Premium;45-59;Belo Horizonte;MG
+B00636;Essencial;18-29;São Paulo;SP
+B00637;Plus;60+;Belo Horizonte;MG
+B00638;Plus;30-44;Brasília;DF
+B00639;Essencial;60+;São Paulo;SP
+B00640;Essencial;60+;Belo Horizonte;MG
+B00641;Essencial;30-44;Brasília;DF
+B00642;Essencial;45-59;Brasília;DF
+B00643;Essencial;60+;Belo Horizonte;MG
+B00644;Premium;18-29;Salvador;BA
+B00645;Essencial;60+;Brasília;DF
+B00646;Essencial;45-59;Goiânia;GO
+B00647;Essencial;60+;Belo Horizonte;MG
+B00648;Essencial;60+;Belo Horizonte;MG
+B00649;Essencial;30-44;Brasília;DF
+B00650;Essencial;60+;Goiânia;GO
+B00651;Essencial;30-44;Salvador;BA
+B00652;Essencial;30-44;Belo Horizonte;MG
+B00653;Essencial;18-29;Brasília;DF
+B00654;Plus;45-59;Belo Horizonte;MG
+B00655;Essencial;45-59;Goiânia;GO
+B00656;Essencial;18-29;Belo Horizonte;MG
+B00657;Plus;18-29;Salvador;BA
+B00658;Plus;60+;Goiânia;GO
+B00659;Plus;30-44;Belo Horizonte;MG
+B00660;Premium;30-44;Brasília;DF
+B00661;Plus;45-59;Belo Horizonte;MG
+B00662;Plus;30-44;Brasília;DF
+B00663;Plus;60+;São Paulo;SP
+B00664;Essencial;60+;Salvador;BA
+B00665;Premium;30-44;Goiânia;GO
+B00666;Plus;60+;Belo Horizonte;MG
+B00667;Essencial;18-29;Goiânia;GO
+B00668;Plus;45-59;São Paulo;SP
+B00669;Essencial;45-59;Salvador;BA
+B00670;Plus;30-44;Salvador;BA
+B00671;Premium;45-59;São Paulo;SP
+B00672;Essencial;30-44;Brasília;DF
+B00673;Essencial;60+;Goiânia;GO
+B00674;Plus;45-59;Belo Horizonte;MG
+B00675;Premium;45-59;Belo Horizonte;MG
+B00676;Plus;60+;Goiânia;GO
+B00677;Essencial;30-44;Belo Horizonte;MG
+B00678;Plus;30-44;Belo Horizonte;MG
+B00679;Essencial;45-59;São Paulo;SP
+B00680;Plus;30-44;Salvador;BA
+B00681;Premium;18-29;Brasília;DF
+B00682;Plus;30-44;Belo Horizonte;MG
+B00683;Essencial;30-44;Salvador;BA
+B00684;Plus;60+;São Paulo;SP
+B00685;Premium;60+;Brasília;DF
+B00686;Essencial;18-29;Belo Horizonte;MG
+B00687;Premium;18-29;Salvador;BA
+B00688;Essencial;30-44;Brasília;DF
+B00689;Premium;18-29;Brasília;DF
+B00690;Plus;18-29;Brasília;DF
+B00691;Essencial;45-59;Goiânia;GO
+B00692;Plus;30-44;Goiânia;GO
+B00693;Premium;18-29;Brasília;DF
+B00694;Essencial;18-29;Brasília;DF
+B00695;Premium;30-44;São Paulo;SP
+B00696;Plus;45-59;São Paulo;SP
+B00697;Essencial;60+;Brasília;DF
+B00698;Premium;30-44;São Paulo;SP
+B00699;Essencial;45-59;Brasília;DF
+B00700;Plus;30-44;São Paulo;SP
+B00701;Essencial;60+;Brasília;DF
+B00702;Premium;30-44;Goiânia;GO
+B00703;Essencial;30-44;São Paulo;SP
+B00704;Essencial;45-59;Belo Horizonte;MG
+B00705;Premium;45-59;Goiânia;GO
+B00706;Plus;60+;Belo Horizonte;MG
+B00707;Premium;45-59;Brasília;DF
+B00708;Plus;60+;São Paulo;SP
+B00709;Plus;60+;São Paulo;SP
+B00710;Essencial;30-44;Belo Horizonte;MG
+B00711;Essencial;18-29;Belo Horizonte;MG
+B00712;Premium;60+;Belo Horizonte;MG
+B00713;Essencial;60+;Brasília;DF
+B00714;Premium;60+;Salvador;BA
+B00715;Plus;30-44;Belo Horizonte;MG
+B00716;Essencial;30-44;Belo Horizonte;MG
+B00717;Essencial;45-59;Belo Horizonte;MG
+B00718;Essencial;60+;Goiânia;GO
+B00719;Essencial;60+;Belo Horizonte;MG
+B00720;Plus;60+;Salvador;BA
+B00721;Essencial;18-29;Goiânia;GO
+B00722;Premium;45-59;Goiânia;GO
+B00723;Premium;30-44;São Paulo;SP
+B00724;Plus;45-59;São Paulo;SP
+B00725;Essencial;60+;Belo Horizonte;MG
+B00726;Plus;18-29;Salvador;BA
+B00727;Essencial;45-59;Belo Horizonte;MG
+B00728;Plus;45-59;Goiânia;GO
+B00729;Essencial;45-59;Goiânia;GO
+B00730;Plus;18-29;Brasília;DF
+B00731;Plus;60+;Salvador;BA
+B00732;Essencial;60+;Brasília;DF
+B00733;Plus;60+;Brasília;DF
+B00734;Essencial;45-59;Belo Horizonte;MG
+B00735;Plus;60+;São Paulo;SP
+B00736;Plus;60+;Belo Horizonte;MG
+B00737;Essencial;60+;São Paulo;SP
+B00738;Plus;60+;Goiânia;GO
+B00739;Plus;18-29;Belo Horizonte;MG
+B00740;Premium;18-29;Salvador;BA
+B00741;Premium;18-29;Brasília;DF
+B00742;Plus;30-44;Salvador;BA
+B00743;Essencial;45-59;Belo Horizonte;MG
+B00744;Plus;60+;Brasília;DF
+B00745;Premium;45-59;São Paulo;SP
+B00746;Essencial;18-29;Goiânia;GO
+B00747;Essencial;60+;Salvador;BA
+B00748;Essencial;18-29;São Paulo;SP
+B00749;Plus;30-44;Brasília;DF
+B00750;Plus;18-29;Salvador;BA
+B00751;Essencial;30-44;São Paulo;SP
+B00752;Premium;60+;Salvador;BA
+B00753;Plus;18-29;Salvador;BA
+B00754;Plus;60+;Belo Horizonte;MG
+B00755;Plus;45-59;Salvador;BA
+B00756;Essencial;30-44;Salvador;BA
+B00757;Essencial;30-44;Salvador;BA
+B00758;Premium;60+;São Paulo;SP
+B00759;Plus;45-59;Belo Horizonte;MG
+B00760;Premium;45-59;Salvador;BA
+B00761;Essencial;18-29;São Paulo;SP
+B00762;Essencial;60+;Brasília;DF
+B00763;Premium;60+;Brasília;DF
+B00764;Essencial;30-44;Brasília;DF
+B00765;Essencial;30-44;Salvador;BA
+B00766;Plus;30-44;Salvador;BA
+B00767;Essencial;30-44;São Paulo;SP
+B00768;Plus;60+;Belo Horizonte;MG
+B00769;Plus;30-44;São Paulo;SP
+B00770;Plus;18-29;Salvador;BA
+B00771;Premium;45-59;Salvador;BA
+B00772;Essencial;45-59;Goiânia;GO
+B00773;Essencial;30-44;Brasília;DF
+B00774;Premium;45-59;Salvador;BA
+B00775;Essencial;45-59;Salvador;BA
+B00776;Premium;60+;Brasília;DF
+B00777;Plus;18-29;Salvador;BA
+B00778;Premium;60+;Goiânia;GO
+B00779;Essencial;30-44;Belo Horizonte;MG
+B00780;Plus;45-59;Goiânia;GO
+B00781;Plus;18-29;São Paulo;SP
+B00782;Essencial;60+;Salvador;BA
+B00783;Essencial;60+;Belo Horizonte;MG
+B00784;Plus;45-59;Salvador;BA
+B00785;Premium;18-29;Brasília;DF
+B00786;Plus;45-59;Salvador;BA
+B00787;Premium;18-29;Belo Horizonte;MG
+B00788;Essencial;60+;Brasília;DF
+B00789;Plus;30-44;São Paulo;SP
+B00790;Essencial;18-29;Goiânia;GO
+B00791;Plus;18-29;Salvador;BA
+B00792;Plus;60+;Goiânia;GO
+B00793;Essencial;60+;Salvador;BA
+B00794;Plus;45-59;Belo Horizonte;MG
+B00795;Essencial;18-29;Brasília;DF
+B00796;Essencial;45-59;Salvador;BA
+B00797;Plus;60+;Belo Horizonte;MG
+B00798;Essencial;18-29;São Paulo;SP
+B00799;Plus;60+;Brasília;DF
+B00800;Plus;60+;São Paulo;SP
+B00801;Essencial;18-29;Salvador;BA
+B00802;Premium;30-44;Salvador;BA
+B00803;Plus;30-44;São Paulo;SP
+B00804;Plus;45-59;Belo Horizonte;MG
+B00805;Essencial;60+;Goiânia;GO
+B00806;Essencial;60+;Brasília;DF
+B00807;Essencial;45-59;Goiânia;GO
+B00808;Essencial;45-59;Goiânia;GO
+B00809;Plus;18-29;Goiânia;GO
+B00810;Plus;30-44;Brasília;DF
+B00811;Plus;45-59;Salvador;BA
+B00812;Essencial;18-29;Goiânia;GO
+B00813;Essencial;60+;Brasília;DF
+B00814;Premium;45-59;Goiânia;GO
+B00815;Essencial;45-59;Brasília;DF
+B00816;Essencial;60+;Belo Horizonte;MG
+B00817;Plus;60+;Belo Horizonte;MG
+B00818;Plus;30-44;São Paulo;SP
+B00819;Premium;30-44;Brasília;DF
+B00820;Premium;60+;São Paulo;SP
+B00821;Plus;45-59;São Paulo;SP
+B00822;Essencial;30-44;Goiânia;GO
+B00823;Essencial;60+;São Paulo;SP
+B00824;Plus;60+;Belo Horizonte;MG
+B00825;Essencial;45-59;Salvador;BA
+B00826;Plus;60+;Goiânia;GO
+B00827;Plus;45-59;Goiânia;GO
+B00828;Plus;30-44;Goiânia;GO
+B00829;Plus;30-44;Brasília;DF
+B00830;Essencial;18-29;São Paulo;SP
+B00831;Plus;30-44;Goiânia;GO
+B00832;Essencial;30-44;Salvador;BA
+B00833;Plus;30-44;Goiânia;GO
+B00834;Plus;60+;São Paulo;SP
+B00835;Plus;60+;São Paulo;SP
+B00836;Essencial;60+;Brasília;DF
+B00837;Essencial;45-59;Salvador;BA
+B00838;Essencial;45-59;Salvador;BA
+B00839;Essencial;30-44;Salvador;BA
+B00840;Plus;18-29;Goiânia;GO
+B00841;Essencial;18-29;Brasília;DF
+B00842;Essencial;18-29;São Paulo;SP
+B00843;Essencial;18-29;Belo Horizonte;MG
+B00844;Premium;45-59;Salvador;BA
+B00845;Essencial;18-29;Brasília;DF
+B00846;Plus;60+;Belo Horizonte;MG
+B00847;Premium;60+;Goiânia;GO
+B00848;Plus;60+;Belo Horizonte;MG
+B00849;Essencial;30-44;Belo Horizonte;MG
+B00850;Essencial;30-44;Brasília;DF
+B00851;Essencial;45-59;Goiânia;GO
+B00852;Plus;60+;São Paulo;SP
+B00853;Plus;18-29;Salvador;BA
+B00854;Plus;60+;Goiânia;GO
+B00855;Premium;18-29;Belo Horizonte;MG
+B00856;Plus;18-29;Brasília;DF
+B00857;Plus;30-44;Brasília;DF
+B00858;Plus;60+;Brasília;DF
+B00859;Essencial;45-59;São Paulo;SP
+B00860;Plus;45-59;Brasília;DF
+B00861;Essencial;45-59;São Paulo;SP
+B00862;Essencial;30-44;Belo Horizonte;MG
+B00863;Premium;30-44;São Paulo;SP
+B00864;Essencial;60+;Brasília;DF
+B00865;Essencial;60+;São Paulo;SP
+B00866;Plus;18-29;São Paulo;SP
+B00867;Essencial;60+;Brasília;DF
+B00868;Plus;30-44;Brasília;DF
+B00869;Plus;18-29;Salvador;BA
+B00870;Plus;30-44;Goiânia;GO
+B00871;Essencial;45-59;Goiânia;GO
+B00872;Premium;45-59;Belo Horizonte;MG
+B00873;Essencial;18-29;Belo Horizonte;MG
+B00874;Essencial;60+;Salvador;BA
+B00875;Premium;30-44;Belo Horizonte;MG
+B00876;Premium;18-29;São Paulo;SP
+B00877;Essencial;18-29;São Paulo;SP
+B00878;Premium;45-59;Brasília;DF
+B00879;Plus;30-44;Salvador;BA
+B00880;Essencial;45-59;Belo Horizonte;MG
+B00881;Essencial;45-59;Brasília;DF
+B00882;Premium;45-59;Salvador;BA
+B00883;Essencial;18-29;Brasília;DF
+B00884;Premium;60+;Belo Horizonte;MG
+B00885;Plus;60+;Belo Horizonte;MG
+B00886;Plus;18-29;São Paulo;SP
+B00887;Plus;60+;Brasília;DF
+B00888;Essencial;30-44;Brasília;DF
+B00889;Essencial;45-59;Brasília;DF
+B00890;Essencial;18-29;Goiânia;GO
+B00891;Premium;30-44;Goiânia;GO
+B00892;Premium;18-29;Goiânia;GO
+B00893;Essencial;30-44;Brasília;DF
+B00894;Plus;60+;Belo Horizonte;MG
+B00895;Plus;18-29;Goiânia;GO
+B00896;Essencial;45-59;Brasília;DF
+B00897;Essencial;60+;Salvador;BA
+B00898;Premium;30-44;Belo Horizonte;MG
+B00899;Essencial;18-29;Goiânia;GO
+B00900;Premium;45-59;Belo Horizonte;MG
+B00901;Plus;18-29;São Paulo;SP
+B00902;Essencial;60+;Brasília;DF
+B00903;Essencial;18-29;Salvador;BA
+B00904;Essencial;45-59;Goiânia;GO
+B00905;Essencial;30-44;São Paulo;SP
+B00906;Essencial;45-59;Salvador;BA
+B00907;Plus;18-29;Belo Horizonte;MG
+B00908;Premium;30-44;Goiânia;GO
+B00909;Essencial;60+;Brasília;DF
+B00910;Premium;30-44;Goiânia;GO
+B00911;Essencial;60+;Brasília;DF
+B00912;Plus;45-59;Belo Horizonte;MG
+B00913;Essencial;18-29;Salvador;BA
+B00914;Premium;30-44;Brasília;DF
+B00915;Plus;45-59;São Paulo;SP
+B00916;Premium;45-59;Goiânia;GO
+B00917;Essencial;60+;São Paulo;SP
+B00918;Essencial;60+;Goiânia;GO
+B00919;Essencial;60+;Brasília;DF
+B00920;Essencial;18-29;Goiânia;GO
+B00921;Essencial;45-59;Brasília;DF
+B00922;Essencial;60+;Brasília;DF
+B00923;Premium;60+;Brasília;DF
+B00924;Premium;18-29;São Paulo;SP
+B00925;Essencial;60+;Goiânia;GO
+B00926;Premium;45-59;Brasília;DF
+B00927;Plus;18-29;São Paulo;SP
+B00928;Premium;18-29;Brasília;DF
+B00929;Plus;18-29;Goiânia;GO
+B00930;Premium;30-44;Brasília;DF
+B00931;Essencial;18-29;Salvador;BA
+B00932;Essencial;30-44;São Paulo;SP
+B00933;Plus;45-59;Goiânia;GO
+B00934;Plus;30-44;São Paulo;SP
+B00935;Essencial;60+;Brasília;DF
+B00936;Premium;60+;Belo Horizonte;MG
+B00937;Premium;45-59;Belo Horizonte;MG
+B00938;Premium;30-44;Brasília;DF
+B00939;Essencial;45-59;Belo Horizonte;MG
+B00940;Essencial;18-29;Brasília;DF
+B00941;Essencial;18-29;Salvador;BA
+B00942;Essencial;45-59;Salvador;BA
+B00943;Essencial;45-59;Belo Horizonte;MG
+B00944;Premium;30-44;Goiânia;GO
+B00945;Plus;45-59;Goiânia;GO
+B00946;Plus;60+;Brasília;DF
+B00947;Plus;60+;Brasília;DF
+B00948;Premium;60+;Brasília;DF
+B00949;Premium;45-59;Salvador;BA
+B00950;Essencial;18-29;Belo Horizonte;MG
+B00951;Premium;30-44;São Paulo;SP
+B00952;Essencial;30-44;Belo Horizonte;MG
+B00953;Essencial;45-59;Brasília;DF
+B00954;Essencial;30-44;Brasília;DF
+B00955;Essencial;18-29;São Paulo;SP
+B00956;Premium;45-59;São Paulo;SP
+B00957;Essencial;60+;Salvador;BA
+B00958;Essencial;30-44;Belo Horizonte;MG
+B00959;Essencial;30-44;Salvador;BA
+B00960;Essencial;45-59;Brasília;DF
+B00961;Premium;45-59;Goiânia;GO
+B00962;Plus;45-59;São Paulo;SP
+B00963;Essencial;60+;Brasília;DF
+B00964;Premium;18-29;Salvador;BA
+B00965;Plus;60+;Belo Horizonte;MG
+B00966;Plus;60+;Belo Horizonte;MG
+B00967;Premium;30-44;Goiânia;GO
+B00968;Plus;60+;Belo Horizonte;MG
+B00969;Plus;18-29;Belo Horizonte;MG
+B00970;Essencial;30-44;Goiânia;GO
+B00971;Premium;18-29;Salvador;BA
+B00972;Essencial;18-29;Brasília;DF
+B00973;Essencial;18-29;Salvador;BA
+B00974;Essencial;30-44;Goiânia;GO
+B00975;Premium;30-44;Salvador;BA
+B00976;Essencial;30-44;Goiânia;GO
+B00977;Premium;60+;Belo Horizonte;MG
+B00978;Essencial;30-44;Belo Horizonte;MG
+B00979;Plus;60+;São Paulo;SP
+B00980;Plus;30-44;Belo Horizonte;MG
+B00981;Essencial;30-44;Salvador;BA
+B00982;Essencial;45-59;Goiânia;GO
+B00983;Essencial;30-44;Brasília;DF
+B00984;Essencial;18-29;Brasília;DF
+B00985;Plus;30-44;Goiânia;GO
+B00986;Essencial;30-44;Goiânia;GO
+B00987;Plus;18-29;Salvador;BA
+B00988;Plus;18-29;São Paulo;SP
+B00989;Premium;18-29;Belo Horizonte;MG
+B00990;Plus;30-44;São Paulo;SP
+B00991;Premium;60+;Belo Horizonte;MG
+B00992;Plus;18-29;Goiânia;GO
+B00993;Premium;18-29;Brasília;DF
+B00994;Plus;60+;Belo Horizonte;MG
+B00995;Essencial;30-44;Goiânia;GO
+B00996;Premium;30-44;Goiânia;GO
+B00997;Essencial;60+;Goiânia;GO
+B00998;Premium;60+;Salvador;BA
+B00999;Premium;60+;Belo Horizonte;MG
+B01000;Essencial;60+;Brasília;DF
+B01001;Plus;18-29;Goiânia;GO
+B01002;Plus;45-59;Salvador;BA
+B01003;Essencial;45-59;Goiânia;GO
+B01004;Essencial;18-29;São Paulo;SP
+B01005;Plus;30-44;São Paulo;SP
+B01006;Essencial;60+;São Paulo;SP
+B01007;Plus;60+;São Paulo;SP
+B01008;Essencial;18-29;São Paulo;SP
+B01009;Essencial;18-29;Goiânia;GO
+B01010;Essencial;45-59;São Paulo;SP
+B01011;Premium;18-29;Belo Horizonte;MG
+B01012;Essencial;45-59;Salvador;BA
+B01013;Plus;30-44;Brasília;DF
+B01014;Premium;60+;Salvador;BA
+B01015;Plus;18-29;Belo Horizonte;MG
+B01016;Premium;60+;Brasília;DF
+B01017;Plus;45-59;Belo Horizonte;MG
+B01018;Premium;30-44;Goiânia;GO
+B01019;Plus;60+;Belo Horizonte;MG
+B01020;Essencial;30-44;Salvador;BA
+B01021;Premium;18-29;Goiânia;GO
+B01022;Essencial;18-29;Brasília;DF
+B01023;Plus;45-59;Goiânia;GO
+B01024;Essencial;18-29;Goiânia;GO
+B01025;Essencial;30-44;Goiânia;GO
+B01026;Premium;45-59;São Paulo;SP
+B01027;Essencial;30-44;Belo Horizonte;MG
+B01028;Plus;60+;Brasília;DF
+B01029;Plus;30-44;Goiânia;GO
+B01030;Plus;60+;Brasília;DF
+B01031;Plus;45-59;Brasília;DF
+B01032;Plus;60+;Brasília;DF
+B01033;Plus;45-59;Salvador;BA
+B01034;Essencial;60+;Salvador;BA
+B01035;Plus;45-59;São Paulo;SP
+B01036;Plus;45-59;Salvador;BA
+B01037;Plus;45-59;Salvador;BA
+B01038;Essencial;30-44;Brasília;DF
+B01039;Premium;60+;Goiânia;GO
+B01040;Essencial;18-29;Brasília;DF
+B01041;Essencial;30-44;São Paulo;SP
+B01042;Essencial;30-44;Brasília;DF
+B01043;Essencial;45-59;Belo Horizonte;MG
+B01044;Plus;60+;Belo Horizonte;MG
+B01045;Plus;60+;Belo Horizonte;MG
+B01046;Plus;45-59;São Paulo;SP
+B01047;Essencial;30-44;Belo Horizonte;MG
+B01048;Essencial;18-29;Brasília;DF
+B01049;Essencial;60+;Belo Horizonte;MG
+B01050;Plus;60+;Salvador;BA
+B01051;Essencial;18-29;Belo Horizonte;MG
+B01052;Essencial;45-59;Belo Horizonte;MG
+B01053;Essencial;30-44;Belo Horizonte;MG
+B01054;Essencial;60+;Belo Horizonte;MG
+B01055;Essencial;30-44;Goiânia;GO
+B01056;Essencial;60+;Brasília;DF
+B01057;Plus;45-59;São Paulo;SP
+B01058;Plus;60+;Brasília;DF
+B01059;Essencial;18-29;Salvador;BA
+B01060;Premium;45-59;Goiânia;GO
+B01061;Plus;60+;Brasília;DF
+B01062;Essencial;45-59;Brasília;DF
+B01063;Plus;30-44;Brasília;DF
+B01064;Plus;45-59;Brasília;DF
+B01065;Essencial;18-29;Salvador;BA
+B01066;Plus;60+;Salvador;BA
+B01067;Premium;60+;Goiânia;GO
+B01068;Essencial;30-44;Salvador;BA
+B01069;Essencial;45-59;São Paulo;SP
+B01070;Essencial;18-29;Belo Horizonte;MG
+B01071;Premium;60+;Goiânia;GO
+B01072;Plus;60+;São Paulo;SP
+B01073;Premium;18-29;Salvador;BA
+B01074;Plus;30-44;Salvador;BA
+B01075;Plus;45-59;Salvador;BA
+B01076;Essencial;60+;Brasília;DF
+B01077;Plus;45-59;Belo Horizonte;MG
+B01078;Plus;18-29;Goiânia;GO
+B01079;Essencial;30-44;Belo Horizonte;MG
+B01080;Essencial;18-29;São Paulo;SP
+B01081;Premium;30-44;Brasília;DF
+B01082;Essencial;60+;São Paulo;SP
+B01083;Essencial;60+;São Paulo;SP
+B01084;Plus;18-29;Belo Horizonte;MG
+B01085;Plus;60+;Belo Horizonte;MG
+B01086;Plus;30-44;Brasília;DF
+B01087;Plus;30-44;Salvador;BA
+B01088;Plus;60+;Salvador;BA
+B01089;Essencial;60+;Goiânia;GO
+B01090;Plus;30-44;Goiânia;GO
+B01091;Essencial;45-59;Salvador;BA
+B01092;Plus;45-59;Goiânia;GO
+B01093;Essencial;60+;Belo Horizonte;MG
+B01094;Essencial;60+;Goiânia;GO
+B01095;Essencial;30-44;Salvador;BA
+B01096;Plus;18-29;Belo Horizonte;MG
+B01097;Premium;18-29;São Paulo;SP
+B01098;Plus;45-59;Goiânia;GO
+B01099;Premium;45-59;Salvador;BA
+B01100;Essencial;18-29;São Paulo;SP
+B01101;Essencial;60+;Goiânia;GO
+B01102;Plus;18-29;São Paulo;SP
+B01103;Plus;18-29;Goiânia;GO
+B01104;Essencial;18-29;Brasília;DF
+B01105;Essencial;45-59;Salvador;BA
+B01106;Essencial;45-59;São Paulo;SP
+B01107;Plus;45-59;Brasília;DF
+B01108;Essencial;45-59;Belo Horizonte;MG
+B01109;Plus;18-29;Salvador;BA
+B01110;Plus;18-29;São Paulo;SP
+B01111;Plus;18-29;Belo Horizonte;MG
+B01112;Essencial;60+;Salvador;BA
+B01113;Plus;45-59;Belo Horizonte;MG
+B01114;Premium;60+;Goiânia;GO
+B01115;Premium;30-44;Salvador;BA
+B01116;Plus;60+;São Paulo;SP
+B01117;Plus;30-44;Brasília;DF
+B01118;Essencial;30-44;Goiânia;GO
+B01119;Essencial;18-29;Goiânia;GO
+B01120;Premium;18-29;Belo Horizonte;MG
+B01121;Plus;18-29;Goiânia;GO
+B01122;Plus;60+;Brasília;DF
+B01123;Plus;18-29;São Paulo;SP
+B01124;Premium;60+;Salvador;BA
+B01125;Premium;18-29;São Paulo;SP
+B01126;Essencial;60+;Goiânia;GO
+B01127;Plus;60+;Salvador;BA
+B01128;Premium;30-44;Belo Horizonte;MG
+B01129;Plus;60+;Belo Horizonte;MG
+B01130;Premium;18-29;Goiânia;GO
+B01131;Essencial;60+;Belo Horizonte;MG
+B01132;Plus;60+;Salvador;BA
+B01133;Premium;30-44;Belo Horizonte;MG
+B01134;Plus;18-29;São Paulo;SP
+B01135;Essencial;18-29;Goiânia;GO
+B01136;Essencial;45-59;Belo Horizonte;MG
+B01137;Plus;45-59;São Paulo;SP
+B01138;Essencial;18-29;Salvador;BA
+B01139;Plus;30-44;Salvador;BA
+B01140;Plus;45-59;Belo Horizonte;MG
+B01141;Essencial;30-44;Brasília;DF
+B01142;Essencial;45-59;São Paulo;SP
+B01143;Plus;18-29;Goiânia;GO
+B01144;Premium;45-59;Brasília;DF
+B01145;Essencial;60+;Brasília;DF
+B01146;Plus;60+;Salvador;BA
+B01147;Essencial;18-29;Salvador;BA
+B01148;Premium;60+;Salvador;BA
+B01149;Plus;30-44;Goiânia;GO
+B01150;Premium;45-59;Belo Horizonte;MG
+B01151;Plus;45-59;São Paulo;SP
+B01152;Plus;45-59;Brasília;DF
+B01153;Premium;60+;São Paulo;SP
+B01154;Premium;18-29;São Paulo;SP
+B01155;Premium;45-59;São Paulo;SP
+B01156;Plus;30-44;Brasília;DF
+B01157;Plus;60+;Belo Horizonte;MG
+B01158;Plus;30-44;Salvador;BA
+B01159;Plus;30-44;Brasília;DF
+B01160;Essencial;30-44;Brasília;DF
+B01161;Plus;18-29;Belo Horizonte;MG
+B01162;Essencial;45-59;Goiânia;GO
+B01163;Essencial;45-59;Brasília;DF
+B01164;Premium;45-59;Brasília;DF
+B01165;Essencial;45-59;Salvador;BA
+B01166;Plus;60+;Brasília;DF
+B01167;Premium;45-59;Belo Horizonte;MG
+B01168;Premium;45-59;São Paulo;SP
+B01169;Plus;45-59;Salvador;BA
+B01170;Plus;18-29;São Paulo;SP
+B01171;Plus;18-29;São Paulo;SP
+B01172;Essencial;45-59;Brasília;DF
+B01173;Premium;18-29;Salvador;BA
+B01174;Essencial;18-29;Belo Horizonte;MG
+B01175;Essencial;45-59;Belo Horizonte;MG
+B01176;Essencial;18-29;Salvador;BA
+B01177;Premium;30-44;São Paulo;SP
+B01178;Essencial;30-44;Salvador;BA
+B01179;Plus;45-59;Goiânia;GO
+B01180;Plus;18-29;Goiânia;GO
+B01181;Premium;45-59;Brasília;DF
+B01182;Plus;60+;Goiânia;GO
+B01183;Plus;30-44;São Paulo;SP
+B01184;Plus;18-29;Salvador;BA
+B01185;Premium;60+;São Paulo;SP
+B01186;Essencial;45-59;São Paulo;SP
+B01187;Essencial;18-29;Goiânia;GO
+B01188;Essencial;30-44;Belo Horizonte;MG
+B01189;Plus;18-29;Brasília;DF
+B01190;Plus;60+;Salvador;BA
+B01191;Premium;60+;Belo Horizonte;MG
+B01192;Plus;18-29;São Paulo;SP
+B01193;Plus;45-59;Goiânia;GO
+B01194;Essencial;60+;Brasília;DF
+B01195;Essencial;30-44;Goiânia;GO
+B01196;Plus;45-59;Brasília;DF
+B01197;Essencial;60+;Belo Horizonte;MG
+B01198;Premium;30-44;São Paulo;SP
+B01199;Essencial;60+;Goiânia;GO
+B01200;Plus;60+;Goiânia;GO
+B01201;Plus;45-59;São Paulo;SP
+B01202;Plus;45-59;Salvador;BA
+B01203;Plus;60+;São Paulo;SP
+B01204;Premium;45-59;Brasília;DF
+B01205;Plus;18-29;Goiânia;GO
+B01206;Essencial;30-44;Belo Horizonte;MG
+B01207;Essencial;30-44;Belo Horizonte;MG
+B01208;Premium;45-59;Salvador;BA
+B01209;Plus;30-44;Salvador;BA
+B01210;Essencial;18-29;Belo Horizonte;MG
+B01211;Plus;30-44;Brasília;DF
+B01212;Premium;45-59;São Paulo;SP
+B01213;Essencial;60+;Belo Horizonte;MG
+B01214;Premium;30-44;Belo Horizonte;MG
+B01215;Essencial;60+;Salvador;BA
+B01216;Plus;45-59;Goiânia;GO
+B01217;Essencial;18-29;Belo Horizonte;MG
+B01218;Plus;45-59;Goiânia;GO
+B01219;Plus;60+;São Paulo;SP
+B01220;Plus;18-29;Salvador;BA
+B01221;Plus;18-29;Brasília;DF
+B01222;Plus;30-44;Brasília;DF
+B01223;Essencial;18-29;Belo Horizonte;MG
+B01224;Premium;45-59;Goiânia;GO
+B01225;Plus;60+;Goiânia;GO
+B01226;Premium;18-29;São Paulo;SP
+B01227;Essencial;60+;Brasília;DF
+B01228;Plus;60+;Salvador;BA
+B01229;Essencial;30-44;Belo Horizonte;MG
+B01230;Premium;60+;Salvador;BA
+B01231;Essencial;60+;Salvador;BA
+B01232;Essencial;18-29;Belo Horizonte;MG
+B01233;Essencial;30-44;Brasília;DF
+B01234;Essencial;30-44;Goiânia;GO
+B01235;Essencial;60+;Belo Horizonte;MG
+B01236;Premium;18-29;Belo Horizonte;MG
+B01237;Essencial;18-29;Brasília;DF
+B01238;Plus;18-29;São Paulo;SP
+B01239;Plus;18-29;Belo Horizonte;MG
+B01240;Essencial;30-44;Brasília;DF
+B01241;Premium;60+;São Paulo;SP
+B01242;Essencial;30-44;Goiânia;GO
+B01243;Premium;45-59;Brasília;DF
+B01244;Premium;30-44;Salvador;BA
+B01245;Essencial;30-44;Brasília;DF
+B01246;Essencial;18-29;Brasília;DF
+B01247;Plus;18-29;Brasília;DF
+B01248;Essencial;45-59;Goiânia;GO
+B01249;Plus;30-44;Goiânia;GO
+B01250;Essencial;60+;Brasília;DF
+B01251;Essencial;45-59;Belo Horizonte;MG
+B01252;Plus;45-59;Goiânia;GO
+B01253;Essencial;60+;Belo Horizonte;MG
+B01254;Plus;60+;Brasília;DF
+B01255;Essencial;60+;São Paulo;SP
+B01256;Essencial;18-29;Salvador;BA
+B01257;Essencial;60+;São Paulo;SP
+B01258;Essencial;45-59;Goiânia;GO
+B01259;Plus;30-44;Belo Horizonte;MG
+B01260;Premium;18-29;Belo Horizonte;MG
+B01261;Premium;60+;Belo Horizonte;MG
+B01262;Plus;18-29;Belo Horizonte;MG
+B01263;Plus;60+;Goiânia;GO
+B01264;Plus;18-29;Salvador;BA
+B01265;Essencial;18-29;Belo Horizonte;MG
+B01266;Plus;45-59;Goiânia;GO
+B01267;Essencial;45-59;Goiânia;GO
+B01268;Premium;45-59;São Paulo;SP
+B01269;Plus;30-44;Belo Horizonte;MG
+B01270;Plus;60+;Goiânia;GO
+B01271;Plus;45-59;Goiânia;GO
+B01272;Essencial;60+;São Paulo;SP
+B01273;Essencial;18-29;Belo Horizonte;MG
+B01274;Essencial;60+;São Paulo;SP
+B01275;Plus;30-44;Belo Horizonte;MG
+B01276;Essencial;45-59;São Paulo;SP
+B01277;Essencial;60+;Goiânia;GO
+B01278;Essencial;18-29;São Paulo;SP
+B01279;Essencial;60+;Salvador;BA
+B01280;Plus;18-29;São Paulo;SP
+B01281;Essencial;30-44;Salvador;BA
+B01282;Essencial;30-44;São Paulo;SP
+B01283;Essencial;18-29;São Paulo;SP
+B01284;Plus;60+;Brasília;DF
+B01285;Plus;18-29;Brasília;DF
+B01286;Plus;60+;São Paulo;SP
+B01287;Premium;18-29;Salvador;BA
+B01288;Essencial;45-59;Salvador;BA
+B01289;Essencial;18-29;Belo Horizonte;MG
+B01290;Plus;45-59;São Paulo;SP
+B01291;Essencial;45-59;Goiânia;GO
+B01292;Premium;30-44;São Paulo;SP
+B01293;Essencial;60+;Goiânia;GO
+B01294;Plus;60+;Goiânia;GO
+B01295;Premium;45-59;Brasília;DF
+B01296;Essencial;45-59;Salvador;BA
+B01297;Premium;18-29;Goiânia;GO
+B01298;Plus;60+;Belo Horizonte;MG
+B01299;Plus;60+;São Paulo;SP
+B01300;Essencial;30-44;Goiânia;GO
+B01301;Essencial;18-29;Brasília;DF
+B01302;Premium;18-29;Goiânia;GO
+B01303;Plus;18-29;Brasília;DF
+B01304;Plus;30-44;Salvador;BA
+B01305;Essencial;18-29;Brasília;DF
+B01306;Essencial;45-59;Belo Horizonte;MG
+B01307;Plus;60+;São Paulo;SP
+B01308;Premium;45-59;Salvador;BA
+B01309;Essencial;45-59;Brasília;DF
+B01310;Premium;60+;São Paulo;SP
+B01311;Essencial;18-29;Belo Horizonte;MG
+B01312;Essencial;60+;Brasília;DF
+B01313;Plus;18-29;Brasília;DF
+B01314;Premium;30-44;Brasília;DF
+B01315;Plus;60+;São Paulo;SP
+B01316;Essencial;18-29;Brasília;DF
+B01317;Plus;30-44;Belo Horizonte;MG
+B01318;Essencial;30-44;Belo Horizonte;MG
+B01319;Premium;45-59;Belo Horizonte;MG
+B01320;Essencial;30-44;Brasília;DF
+B01321;Essencial;18-29;São Paulo;SP
+B01322;Plus;18-29;São Paulo;SP
+B01323;Essencial;60+;Brasília;DF
+B01324;Essencial;60+;Brasília;DF
+B01325;Plus;18-29;Goiânia;GO
+B01326;Plus;18-29;Salvador;BA
+B01327;Premium;18-29;Goiânia;GO
+B01328;Premium;18-29;Goiânia;GO
+B01329;Plus;18-29;Belo Horizonte;MG
+B01330;Essencial;60+;Belo Horizonte;MG
+B01331;Essencial;60+;Brasília;DF
+B01332;Essencial;60+;São Paulo;SP
+B01333;Essencial;60+;Belo Horizonte;MG
+B01334;Essencial;18-29;Goiânia;GO
+B01335;Plus;18-29;Brasília;DF
+B01336;Essencial;18-29;São Paulo;SP
+B01337;Plus;45-59;Goiânia;GO
+B01338;Plus;18-29;Belo Horizonte;MG
+B01339;Premium;18-29;Goiânia;GO
+B01340;Premium;30-44;Belo Horizonte;MG
+B01341;Essencial;60+;Goiânia;GO
+B01342;Essencial;45-59;Belo Horizonte;MG
+B01343;Essencial;45-59;Goiânia;GO
+B01344;Plus;18-29;Brasília;DF
+B01345;Plus;45-59;São Paulo;SP
+B01346;Premium;60+;Salvador;BA
+B01347;Plus;45-59;Salvador;BA
+B01348;Premium;45-59;São Paulo;SP
+B01349;Plus;30-44;Brasília;DF
+B01350;Essencial;45-59;São Paulo;SP
+B01351;Essencial;60+;Goiânia;GO
+B01352;Essencial;45-59;Goiânia;GO
+B01353;Essencial;18-29;São Paulo;SP
+B01354;Essencial;30-44;Belo Horizonte;MG
+B01355;Essencial;45-59;São Paulo;SP
+B01356;Plus;18-29;Brasília;DF
+B01357;Premium;45-59;Brasília;DF
+B01358;Essencial;60+;Salvador;BA
+B01359;Premium;45-59;Brasília;DF
+B01360;Essencial;18-29;Brasília;DF
+B01361;Premium;60+;São Paulo;SP
+B01362;Plus;45-59;Brasília;DF
+B01363;Essencial;30-44;Brasília;DF
+B01364;Essencial;30-44;Salvador;BA
+B01365;Essencial;30-44;Goiânia;GO
+B01366;Essencial;30-44;Goiânia;GO
+B01367;Plus;45-59;Brasília;DF
+B01368;Essencial;45-59;Goiânia;GO
+B01369;Essencial;45-59;Brasília;DF
+B01370;Essencial;18-29;Salvador;BA
+B01371;Plus;18-29;Goiânia;GO
+B01372;Premium;18-29;Brasília;DF
+B01373;Essencial;18-29;Belo Horizonte;MG
+B01374;Essencial;60+;Goiânia;GO
+B01375;Plus;30-44;Brasília;DF
+B01376;Essencial;45-59;São Paulo;SP
+B01377;Premium;60+;Salvador;BA
+B01378;Essencial;18-29;Brasília;DF
+B01379;Premium;18-29;Salvador;BA
+B01380;Premium;45-59;Goiânia;GO
+B01381;Essencial;45-59;Goiânia;GO
+B01382;Plus;18-29;Belo Horizonte;MG
+B01383;Plus;60+;São Paulo;SP
+B01384;Plus;30-44;Salvador;BA
+B01385;Essencial;30-44;Brasília;DF
+B01386;Essencial;45-59;São Paulo;SP
+B01387;Plus;18-29;Goiânia;GO
+B01388;Plus;18-29;Goiânia;GO
+B01389;Essencial;60+;Belo Horizonte;MG
+B01390;Premium;60+;Salvador;BA
+B01391;Essencial;45-59;Salvador;BA
+B01392;Premium;60+;Belo Horizonte;MG
+B01393;Plus;18-29;Salvador;BA
+B01394;Essencial;18-29;São Paulo;SP
+B01395;Premium;18-29;Belo Horizonte;MG
+B01396;Premium;60+;Brasília;DF
+B01397;Essencial;18-29;São Paulo;SP
+B01398;Essencial;30-44;Goiânia;GO
+B01399;Plus;45-59;São Paulo;SP
+B01400;Essencial;45-59;Goiânia;GO

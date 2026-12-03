@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Vida+ Saude"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "756241fe-c0cf-462a-9eaf-4448e898475d"
+  }
+}

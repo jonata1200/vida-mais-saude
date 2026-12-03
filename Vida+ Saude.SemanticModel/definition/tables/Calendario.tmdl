@@ -1,0 +1,77 @@
+/// Calendário analítico de 2025 a 2026, marcado como tabela de datas.
+table Calendario
+	lineageTag: b79d6363-463a-4916-a978-3a8013e3ecff
+	dataCategory: Time
+
+	column Data
+		dataType: dateTime
+		isKey
+		formatString: dd/mm/yyyy
+		lineageTag: 3f9dfec6-d901-441c-9abf-7e392a980fbb
+		summarizeBy: none
+		sourceColumn: Data
+
+	column Ano
+		dataType: int64
+		lineageTag: 28ce7976-03ca-4afb-8f9b-6b55248d0d08
+		summarizeBy: none
+		sourceColumn: Ano
+
+	column MesNumero
+		dataType: int64
+		isHidden
+		lineageTag: 684d9c30-2046-49d2-b10e-8489f773bb8b
+		summarizeBy: none
+		sourceColumn: MesNumero
+
+	column Mês
+		dataType: string
+		lineageTag: 9195cca9-b8c3-4bc6-b9b6-2b35cffcdaaa
+		summarizeBy: none
+		sourceColumn: MesNome
+		sortByColumn: MesNumero
+
+	column Mês/Ano
+		dataType: string
+		lineageTag: 110f931e-a53c-4310-b145-71e75885408c
+		summarizeBy: none
+		sourceColumn: MesAno
+		sortByColumn: AnoMes
+
+	column AnoMes
+		dataType: int64
+		isHidden
+		lineageTag: fefdf38d-1db1-4e6a-9525-ba9a07422a22
+		summarizeBy: none
+		sourceColumn: AnoMes
+
+	column Trimestre
+		dataType: string
+		lineageTag: 23cb8bfa-340d-44c6-9b92-ddd965725ca2
+		summarizeBy: none
+		sourceColumn: Trimestre
+
+	column 'Dia da Semana'
+		dataType: string
+		lineageTag: 0331816f-3fee-4259-bf6f-849f14b574a2
+		summarizeBy: none
+		sourceColumn: DiaSemana
+
+	column Mes
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: 136592cd-28d0-40bd-a6d5-72e36491b667
+		summarizeBy: none
+		sourceColumn: Mes
+
+	partition Calendario = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "\calendario.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipado = Table.TransformColumnTypes(Cabecalho,{{"Data", type date}, {"Ano", Int64.Type}, {"MesNumero", Int64.Type}, {"MesNome", type text}, {"MesAno", type text}, {"AnoMes", Int64.Type}, {"Trimestre", type text}, {"DiaSemana", type text}, {"Mes", type date}})
+				in
+				    Tipado
+

@@ -1,0 +1,45 @@
+/// Base de beneficiários ativos por plano, faixa etária e praça.
+table Beneficiarios
+	lineageTag: 33f61662-7db3-408b-b4e2-f85d6988d238
+
+	column BeneficiarioID
+		dataType: string
+		isHidden
+		lineageTag: a622985d-06ab-4bb6-8d6d-4a353f7bb1fd
+		summarizeBy: none
+		sourceColumn: BeneficiarioID
+
+	column Plano
+		dataType: string
+		lineageTag: ccaf2255-5233-46bd-8014-73fcaa3e830d
+		summarizeBy: none
+		sourceColumn: Plano
+
+	column 'Faixa Etária'
+		dataType: string
+		lineageTag: c1ca0b27-484d-4941-b117-2fa763fdf33d
+		summarizeBy: none
+		sourceColumn: FaixaEtaria
+
+	column Cidade
+		dataType: string
+		lineageTag: 4ae05441-bdd0-4888-9703-0e20eab7c01f
+		summarizeBy: none
+		sourceColumn: Cidade
+
+	column UF
+		dataType: string
+		lineageTag: 0cf1ed7c-3d47-4193-bc33-e67bf3cce715
+		summarizeBy: none
+		sourceColumn: UF
+
+	partition Beneficiarios = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "\beneficiarios.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipado = Table.TransformColumnTypes(Cabecalho,{{"BeneficiarioID", type text}, {"Plano", type text}, {"FaixaEtaria", type text}, {"Cidade", type text}, {"UF", type text}})
+				in
+				    Tipado
+

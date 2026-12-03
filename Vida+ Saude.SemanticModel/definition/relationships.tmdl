@@ -1,0 +1,12 @@
+relationship bcdb7c22-bd3b-4f2c-bb3b-f4603a6f2dba
+	fromColumn: Atendimentos.Data
+	toColumn: Calendario.Data
+
+relationship dbede118-02ca-4298-8961-4ff0d61bb76a
+	fromColumn: Atendimentos.BeneficiarioID
+	toColumn: Beneficiarios.BeneficiarioID
+
+relationship 8b79a754-e579-42e7-a589-3e2f4b65e5d5
+	fromColumn: Atendimentos.Unidade
+	toColumn: Unidades.Unidade
+

@@ -1,0 +1,44 @@
+/// Cadastro das unidades próprias da rede Vida+ Saúde.
+table Unidades
+	lineageTag: 56c66729-fbcb-422b-9283-13166708d755
+
+	column Unidade
+		dataType: string
+		lineageTag: 24887c16-b5c5-442b-b01f-254b413a3f4e
+		summarizeBy: none
+		sourceColumn: Unidade
+
+	column Cidade
+		dataType: string
+		lineageTag: 76f393c5-46f9-4b2d-9c10-36b55f4bf07c
+		summarizeBy: none
+		sourceColumn: Cidade
+
+	column Porte
+		dataType: string
+		lineageTag: 87f054a7-bca6-45a6-b679-fd32f1e892e0
+		summarizeBy: none
+		sourceColumn: Porte
+
+	column Código
+		dataType: string
+		lineageTag: 5bf61b6c-7268-4e79-966d-114b588ff325
+		summarizeBy: none
+		sourceColumn: Codigo
+
+	column Regional
+		dataType: string
+		lineageTag: bcce563d-a5c1-4fd4-821d-8cb5b1b922ae
+		summarizeBy: none
+		sourceColumn: Regional
+
+	partition Unidades = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "\unidades.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipado = Table.TransformColumnTypes(Cabecalho,{{"Unidade", type text}, {"Cidade", type text}, {"Porte", type text}, {"Codigo", type text}, {"Regional", type text}})
+				in
+				    Tipado
+

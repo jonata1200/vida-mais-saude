@@ -1,0 +1,2601 @@
+ID;Data;BeneficiarioID;Unidade;Especialidade;Tipo;Custo;Satisfacao;EsperaDias
+A00001;2025-08-17;B00857;Vida+ Setor Bueno;Neurologia;Consulta;23754;5;5
+A00002;2025-01-21;B01049;Vida+ Itaigara;Pediatria;Consulta;21578;4;24
+A00003;2026-02-12;B00606;Vida+ Itaigara;Neurologia;Exame;34210;5;34
+A00004;2025-01-10;B01089;Vida+ Itaigara;Ortopedia;Consulta;16807;3;10
+A00005;2026-06-09;B00010;Vida+ Asa Sul;Neurologia;Consulta;13600;5;12
+A00006;2025-12-17;B00506;Vida+ Setor Campinas;Cardiologia;Exame;26674;4;18
+A00007;2026-08-22;B00059;Vida+ Setor Campinas;Ortopedia;Internação;1214187;5;15
+A00008;2025-06-18;B00756;Vida+ Vila Mariana;Clínica Médica;Consulta;16783;5;8
+A00009;2025-12-13;B01384;Vida+ Itaigara;Oftalmologia;Consulta;15625;4;3
+A00010;2025-05-23;B01076;Vida+ Setor Campinas;Pediatria;Exame;10627;2;33
+A00011;2026-02-06;B00377;Vida+ Setor Bueno;Fisioterapia;Exame;17002;4;38
+A00012;2025-05-15;B00055;Vida+ Itaigara;Cardiologia;Exame;31214;4;30
+A00013;2026-01-03;B00494;Vida+ Savassi;Ginecologia;Terapia;16119;4;34
+A00014;2026-02-10;B00454;Vida+ Savassi;Oftalmologia;Internação;1121707;5;4
+A00015;2025-06-10;B01025;Vida+ Asa Sul;Neurologia;Consulta;22632;5;14
+A00016;2025-02-16;B00857;Vida+ Setor Bueno;Clínica Médica;Consulta;14124;4;9
+A00017;2025-08-20;B01003;Vida+ Vila Mariana;Cardiologia;Consulta;24074;1;25
+A00018;2026-08-19;B01328;Vida+ ?guas Claras;Ginecologia;Consulta;13989;3;33
+A00019;2026-11-25;B00576;Vida+ Vila Mariana;Cardiologia;Consulta;22282;4;38
+A00020;2026-04-06;B01187;Vida+ Savassi;Pediatria;Consulta;12009;5;13
+A00021;2025-08-11;B00280;Vida+ Paulista;Cardiologia;Internação;1357857;5;18
+A00022;2026-07-02;B00155;Vida+ Itaigara;Oftalmologia;Terapia;16029;4;11
+A00023;2025-01-14;B00243;Vida+ Itaigara;Oftalmologia;Consulta;15916;5;36
+A00024;2026-11-18;B00925;Vida+ Vila Mariana;Ginecologia;Terapia;25507;5;13
+A00025;2026-11-06;B00965;Vida+ Setor Campinas;Cardiologia;Consulta;14500;5;6
+A00026;2026-10-26;B00658;Vida+ Vila Mariana;Clínica Médica;Consulta;20135;3;28
+A00027;2025-05-16;B00504;Vida+ Setor Bueno;Cardiologia;Consulta;19815;5;27
+A00028;2026-01-31;B01289;Vida+ Vila Mariana;Ginecologia;Consulta;16089;4;6
+A00029;2025-05-07;B01105;Vida+ ?guas Claras;Ortopedia;Exame;12081;3;32
+A00030;2025-10-19;B01326;Vida+ ?guas Claras;Ginecologia;Exame;20578;4;3
+A00031;2026-09-13;B00639;Vida+ Paulista;Clínica Médica;Internação;324847;5;9
+A00032;2025-09-09;B01167;Vida+ Savassi;Pediatria;Internação;1067403;3;5
+A00033;2026-09-06;B01350;Vida+ Setor Campinas;Ginecologia;Consulta;24252;3;19
+A00034;2025-09-22;B00212;Vida+ Vila Mariana;Pediatria;Terapia;22823;4;13
+A00035;2025-12-16;B00431;Vida+ Savassi;Clínica Médica;Consulta;13884;5;26
+A00036;2026-02-02;B00724;Vida+ Savassi;Ginecologia;Consulta;19858;3;17
+A00037;2025-08-14;B00756;Vida+ Setor Bueno;Ortopedia;Exame;35807;5;12
+A00038;2025-09-12;B01002;Vida+ ?guas Claras;Ginecologia;Consulta;18280;5;24
+A00039;2025-09-24;B01084;Vida+ Vila Mariana;Neurologia;Terapia;19418;3;11
+A00040;2025-10-22;B00753;Vida+ Setor Bueno;Clínica Médica;Internação;623646;5;12
+A00041;2026-08-16;B00266;Vida+ Setor Campinas;Oftalmologia;Terapia;16129;5;34
+A00042;2026-11-20;B00112;Vida+ Setor Campinas;Ortopedia;Consulta;27013;5;28
+A00043;2025-08-25;B00655;Vida+ Asa Sul;Fisioterapia;Consulta;23686;4;27
+A00044;2025-05-22;B00150;Vida+ Savassi;Cardiologia;Consulta;18023;5;26
+A00045;2025-07-10;B00302;Vida+ Paulista;Neurologia;Terapia;24287;4;39
+A00046;2026-11-16;B00013;Vida+ Itaigara;Oftalmologia;Exame;63430;5;18
+A00047;2026-01-18;B00239;Vida+ Itaigara;Clínica Médica;Internação;794030;4;25
+A00048;2025-04-06;B00600;Vida+ Vila Mariana;Ortopedia;Exame;52127;3;25
+A00049;2025-02-27;B01163;Vida+ Itaigara;Oftalmologia;Terapia;11024;5;19
+A00050;2026-04-01;B00025;Vida+ Setor Campinas;Pediatria;Exame;31198;4;5
+A00051;2026-06-17;B00874;Vida+ Paulista;Clínica Médica;Internação;406362;5;35
+A00052;2025-01-28;B00101;Vida+ Itaigara;Neurologia;Internação;421680;5;30
+A00053;2025-07-28;B00420;Vida+ Paulista;Ginecologia;Internação;1231009;5;15
+A00054;2026-06-06;B00341;Vida+ Setor Campinas;Fisioterapia;Terapia;21580;5;27
+A00055;2025-12-10;B01311;Vida+ Itaigara;Neurologia;Consulta;29813;5;23
+A00056;2026-01-15;B00859;Vida+ Itaigara;Clínica Médica;Consulta;14274;3;10
+A00057;2025-04-06;B01155;Vida+ Paulista;Oftalmologia;Consulta;12998;5;35
+A00058;2025-04-21;B00680;Vida+ Itaigara;Ginecologia;Consulta;14194;4;35
+A00059;2026-10-20;B00123;Vida+ Asa Sul;Pediatria;Exame;62244;5;23
+A00060;2025-02-06;B00586;Vida+ Itaigara;Cardiologia;Exame;11491;2;9
+A00061;2026-01-30;B01043;Vida+ ?guas Claras;Cardiologia;Consulta;25742;5;7
+A00062;2025-04-16;B00563;Vida+ Paulista;Fisioterapia;Exame;25686;4;20
+A00063;2026-10-02;B01310;Vida+ Asa Sul;Cardiologia;Consulta;30443;4;12
+A00064;2025-04-23;B00998;Vida+ Vila Mariana;Neurologia;Consulta;12721;5;24
+A00065;2026-04-19;B01346;Vida+ Setor Bueno;Ginecologia;Consulta;29949;4;22
+A00066;2026-05-11;B00211;Vida+ Setor Campinas;Cardiologia;Exame;14082;4;15
+A00067;2026-06-14;B00866;Vida+ Setor Bueno;Cardiologia;Terapia;19100;4;33
+A00068;2026-08-17;B01068;Vida+ Paulista;Pediatria;Consulta;15196;2;34
+A00069;2025-01-29;B00682;Vida+ Paulista;Oftalmologia;Exame;18806;4;21
+A00070;2026-03-09;B00671;Vida+ Vila Mariana;Ortopedia;Exame;39089;4;38
+A00071;2026-08-16;B01344;Vida+ Savassi;Neurologia;Terapia;12547;4;5
+A00072;2026-05-09;B00687;Vida+ Asa Sul;Cardiologia;Consulta;25626;4;10
+A00073;2026-07-16;B00994;Vida+ Paulista;Clínica Médica;Consulta;28295;5;0
+A00074;2025-12-16;B00419;Vida+ Savassi;Fisioterapia;Exame;18189;5;17
+A00075;2026-10-25;B00455;Vida+ Itaigara;Oftalmologia;Exame;11969;4;29
+A00076;2025-11-24;B00258;Vida+ ?guas Claras;Neurologia;Consulta;20529;5;0
+A00077;2025-07-15;B00016;Vida+ Vila Mariana;Ortopedia;Exame;58502;5;25
+A00078;2025-08-18;B01138;Vida+ Savassi;Fisioterapia;Exame;53221;4;36
+A00079;2025-04-29;B00248;Vida+ Itaigara;Ortopedia;Terapia;15104;5;19
+A00080;2026-02-04;B00407;Vida+ Asa Sul;Clínica Médica;Exame;8491;5;5
+A00081;2025-05-25;B00571;Vida+ Savassi;Pediatria;Consulta;17904;4;8
+A00082;2025-02-23;B00715;Vida+ Vila Mariana;Fisioterapia;Exame;64170;3;24
+A00083;2026-03-14;B00247;Vida+ Vila Mariana;Cardiologia;Terapia;16019;5;17
+A00084;2026-02-17;B00933;Vida+ Setor Campinas;Neurologia;Exame;10319;5;27
+A00085;2025-08-29;B00399;Vida+ Itaigara;Neurologia;Exame;8916;5;14
+A00086;2025-10-16;B00284;Vida+ Setor Campinas;Oftalmologia;Consulta;15925;4;8
+A00087;2025-05-11;B00181;Vida+ Setor Bueno;Neurologia;Exame;21901;5;0
+A00088;2025-10-19;B00980;Vida+ Paulista;Ginecologia;Consulta;13001;3;19
+A00089;2025-04-28;B00170;Vida+ ?guas Claras;Clínica Médica;Exame;50477;3;2
+A00090;2025-06-05;B00859;Vida+ Asa Sul;Clínica Médica;Exame;36723;3;13
+A00091;2025-08-02;B01371;Vida+ Itaigara;Fisioterapia;Exame;59854;5;34
+A00092;2025-07-28;B00452;Vida+ ?guas Claras;Neurologia;Terapia;18121;5;14
+A00093;2026-09-07;B00383;Vida+ Setor Bueno;Neurologia;Terapia;19127;4;3
+A00094;2025-09-06;B01035;Vida+ Setor Campinas;Ginecologia;Consulta;29061;5;9
+A00095;2025-08-01;B00188;Vida+ Vila Mariana;Ortopedia;Consulta;28345;4;14
+A00096;2025-05-26;B00636;Vida+ Setor Campinas;Oftalmologia;Exame;23040;5;36
+A00097;2026-05-26;B01372;Vida+ Savassi;Neurologia;Terapia;10041;5;27
+A00098;2026-11-05;B00290;Vida+ Asa Sul;Ginecologia;Exame;45852;3;26
+A00099;2025-01-18;B00655;Vida+ Setor Bueno;Clínica Médica;Consulta;23189;4;8
+A00100;2025-04-28;B00821;Vida+ Paulista;Clínica Médica;Consulta;29582;5;7
+A00101;2026-03-07;B01343;Vida+ Paulista;Ginecologia;Consulta;23965;5;35
+A00102;2025-04-02;B00120;Vida+ Asa Sul;Clínica Médica;Internação;940052;4;23
+A00103;2026-07-21;B00909;Vida+ Setor Bueno;Clínica Médica;Consulta;28190;4;32
+A00104;2025-06-27;B01079;Vida+ Paulista;Oftalmologia;Terapia;21184;4;13
+A00105;2026-09-07;B00369;Vida+ Asa Sul;Pediatria;Terapia;10789;4;8
+A00106;2026-03-11;B00182;Vida+ Paulista;Ginecologia;Consulta;19878;4;25
+A00107;2025-03-26;B00288;Vida+ Savassi;Ginecologia;Exame;37635;4;39
+A00108;2025-11-07;B00940;Vida+ Itaigara;Fisioterapia;Exame;56267;5;36
+A00109;2025-04-01;B00075;Vida+ ?guas Claras;Pediatria;Consulta;25486;5;0
+A00110;2026-05-25;B00416;Vida+ Vila Mariana;Neurologia;Exame;63787;3;23
+A00111;2025-11-12;B00287;Vida+ Setor Campinas;Pediatria;Consulta;21487;4;34
+A00112;2025-04-17;B00831;Vida+ Vila Mariana;Ginecologia;Exame;35299;5;20
+A00113;2025-05-09;B01348;Vida+ Paulista;Ginecologia;Consulta;30536;4;21
+A00114;2026-01-02;B00051;Vida+ Setor Bueno;Ginecologia;Exame;58108;5;6
+A00115;2025-06-26;B01213;Vida+ Savassi;Ortopedia;Terapia;16801;4;20
+A00116;2025-01-12;B01168;Vida+ Paulista;Fisioterapia;Exame;44684;3;15
+A00117;2025-06-23;B00384;Vida+ Asa Sul;Fisioterapia;Internação;606405;5;32
+A00118;2025-04-19;B00278;Vida+ ?guas Claras;Oftalmologia;Exame;43481;4;6
+A00119;2026-09-10;B01016;Vida+ Setor Campinas;Neurologia;Consulta;12498;5;36
+A00120;2026-06-29;B00051;Vida+ ?guas Claras;Clínica Médica;Consulta;30485;5;37
+A00121;2026-03-28;B00224;Vida+ Setor Campinas;Oftalmologia;Consulta;21656;5;22
+A00122;2025-05-23;B01209;Vida+ ?guas Claras;Ginecologia;Terapia;15614;3;21
+A00123;2025-04-27;B00632;Vida+ Setor Campinas;Clínica Médica;Consulta;13121;5;30
+A00124;2026-09-10;B00377;Vida+ Itaigara;Neurologia;Consulta;23887;5;20
+A00125;2026-05-19;B00716;Vida+ Vila Mariana;Clínica Médica;Consulta;24529;5;30
+A00126;2025-01-19;B00253;Vida+ Setor Bueno;Ortopedia;Exame;27374;1;25
+A00127;2026-10-03;B00074;Vida+ Vila Mariana;Neurologia;Consulta;15418;5;0
+A00128;2026-09-08;B00706;Vida+ Savassi;Ortopedia;Exame;17236;5;16
+A00129;2025-05-02;B01299;Vida+ Asa Sul;Ginecologia;Consulta;15362;2;31
+A00130;2025-07-20;B00041;Vida+ Savassi;Neurologia;Exame;52773;5;26
+A00131;2025-09-23;B01176;Vida+ Vila Mariana;Oftalmologia;Consulta;16784;5;29
+A00132;2025-01-26;B00669;Vida+ Vila Mariana;Cardiologia;Consulta;28135;5;12
+A00133;2026-09-04;B00753;Vida+ Setor Campinas;Fisioterapia;Terapia;14091;5;21
+A00134;2025-08-02;B00742;Vida+ Itaigara;Neurologia;Exame;61565;4;13
+A00135;2026-01-25;B01343;Vida+ Setor Campinas;Ginecologia;Consulta;19078;5;7
+A00136;2025-10-02;B01038;Vida+ Paulista;Neurologia;Exame;40009;5;26
+A00137;2026-11-02;B01121;Vida+ Setor Campinas;Ortopedia;Terapia;23674;5;8
+A00138;2025-11-03;B01061;Vida+ ?guas Claras;Pediatria;Terapia;12468;5;32
+A00139;2026-06-22;B00965;Vida+ Asa Sul;Neurologia;Consulta;16874;5;26
+A00140;2026-09-17;B01149;Vida+ Paulista;Neurologia;Exame;25143;5;29
+A00141;2025-12-12;B01097;Vida+ Asa Sul;Oftalmologia;Terapia;10380;5;12
+A00142;2026-01-05;B00066;Vida+ Savassi;Neurologia;Exame;30850;3;32
+A00143;2025-07-21;B00575;Vida+ Savassi;Pediatria;Consulta;23342;5;17
+A00144;2026-05-17;B00291;Vida+ ?guas Claras;Neurologia;Terapia;20158;5;26
+A00145;2025-01-05;B00495;Vida+ Asa Sul;Cardiologia;Terapia;16747;4;39
+A00146;2025-02-09;B01386;Vida+ Savassi;Clínica Médica;Consulta;17997;4;26
+A00147;2025-04-07;B00639;Vida+ Paulista;Oftalmologia;Terapia;13631;2;36
+A00148;2026-11-20;B00477;Vida+ Paulista;Fisioterapia;Exame;43365;5;13
+A00149;2025-04-13;B00229;Vida+ Savassi;Pediatria;Consulta;25136;5;10
+A00150;2026-02-15;B00734;Vida+ Savassi;Fisioterapia;Internação;1195168;3;17
+A00151;2025-07-07;B01368;Vida+ ?guas Claras;Cardiologia;Exame;47438;4;19
+A00152;2026-07-22;B01387;Vida+ ?guas Claras;Oftalmologia;Exame;24675;5;10
+A00153;2025-02-11;B01237;Vida+ Setor Bueno;Pediatria;Exame;26478;3;26
+A00154;2025-12-19;B00733;Vida+ ?guas Claras;Pediatria;Terapia;21018;5;36
+A00155;2026-05-01;B00382;Vida+ Setor Bueno;Ginecologia;Consulta;21112;4;10
+A00156;2025-05-24;B00178;Vida+ ?guas Claras;Fisioterapia;Consulta;19491;4;28
+A00157;2025-06-20;B00872;Vida+ Itaigara;Cardiologia;Internação;474655;4;20
+A00158;2026-06-08;B01342;Vida+ Vila Mariana;Ginecologia;Exame;17107;5;37
+A00159;2025-08-28;B00172;Vida+ Setor Campinas;Pediatria;Consulta;12403;5;36
+A00160;2025-03-17;B00893;Vida+ Vila Mariana;Clínica Médica;Exame;25713;2;13
+A00161;2026-08-28;B01106;Vida+ Savassi;Ortopedia;Exame;60119;5;16
+A00162;2025-04-13;B00355;Vida+ Paulista;Neurologia;Consulta;27632;5;21
+A00163;2025-02-09;B00632;Vida+ ?guas Claras;Cardiologia;Exame;45481;5;2
+A00164;2025-09-06;B00821;Vida+ Itaigara;Oftalmologia;Consulta;12923;5;22
+A00165;2025-09-01;B00220;Vida+ Paulista;Neurologia;Exame;15553;4;14
+A00166;2025-07-09;B01242;Vida+ Setor Bueno;Cardiologia;Consulta;26366;4;0
+A00167;2025-09-22;B00398;Vida+ Setor Bueno;Pediatria;Consulta;24937;4;35
+A00168;2025-03-28;B00079;Vida+ Savassi;Fisioterapia;Consulta;21672;5;4
+A00169;2025-05-31;B01400;Vida+ Setor Bueno;Fisioterapia;Consulta;24099;4;31
+A00170;2025-03-07;B00926;Vida+ Paulista;Ortopedia;Consulta;22184;5;5
+A00171;2025-02-24;B01032;Vida+ Vila Mariana;Pediatria;Exame;54745;3;3
+A00172;2026-02-11;B01162;Vida+ Setor Bueno;Oftalmologia;Exame;33231;5;17
+A00173;2025-01-28;B00736;Vida+ Savassi;Fisioterapia;Exame;35777;4;11
+A00174;2026-09-26;B00166;Vida+ ?guas Claras;Pediatria;Internação;343257;4;2
+A00175;2025-07-01;B00013;Vida+ Savassi;Ginecologia;Internação;1111489;4;22
+A00176;2025-02-05;B00437;Vida+ Itaigara;Oftalmologia;Exame;58188;3;12
+A00177;2026-02-11;B00097;Vida+ Paulista;Clínica Médica;Consulta;17444;5;28
+A00178;2026-02-22;B00941;Vida+ ?guas Claras;Neurologia;Consulta;24508;4;28
+A00179;2026-03-11;B01110;Vida+ Setor Bueno;Clínica Médica;Consulta;13510;4;21
+A00180;2025-06-26;B00147;Vida+ Asa Sul;Oftalmologia;Consulta;14002;4;15
+A00181;2025-11-14;B00328;Vida+ Savassi;Clínica Médica;Consulta;13970;4;21
+A00182;2025-08-30;B00356;Vida+ Asa Sul;Pediatria;Consulta;25702;3;30
+A00183;2025-05-05;B01305;Vida+ Setor Campinas;Pediatria;Consulta;20306;1;21
+A00184;2026-11-28;B00177;Vida+ Vila Mariana;Pediatria;Exame;50081;5;18
+A00185;2025-11-10;B01328;Vida+ Vila Mariana;Ginecologia;Exame;35482;2;0
+A00186;2025-09-21;B00205;Vida+ Asa Sul;Fisioterapia;Consulta;30266;4;17
+A00187;2026-01-09;B00057;Vida+ ?guas Claras;Cardiologia;Consulta;15606;4;21
+A00188;2025-04-23;B01197;Vida+ Setor Bueno;Neurologia;Consulta;27970;4;10
+A00189;2026-09-13;B00968;Vida+ Savassi;Ginecologia;Consulta;18882;4;4
+A00190;2026-03-15;B01021;Vida+ Setor Bueno;Pediatria;Consulta;20783;5;32
+A00191;2026-11-23;B01027;Vida+ Setor Campinas;Ortopedia;Exame;56248;4;14
+A00192;2026-02-16;B00782;Vida+ Vila Mariana;Pediatria;Consulta;30799;4;19
+A00193;2025-07-20;B01116;Vida+ Vila Mariana;Neurologia;Consulta;28463;2;29
+A00194;2026-11-03;B00592;Vida+ Setor Campinas;Cardiologia;Consulta;18038;5;35
+A00195;2026-03-11;B00420;Vida+ Paulista;Clínica Médica;Consulta;17937;5;2
+A00196;2025-04-10;B00611;Vida+ Savassi;Cardiologia;Consulta;19491;4;9
+A00197;2026-06-29;B00864;Vida+ Paulista;Ginecologia;Exame;22930;2;10
+A00198;2026-07-06;B01158;Vida+ Setor Campinas;Fisioterapia;Consulta;30539;4;22
+A00199;2025-08-25;B00007;Vida+ Asa Sul;Neurologia;Exame;38853;4;24
+A00200;2026-02-16;B00465;Vida+ Setor Bueno;Oftalmologia;Exame;40869;3;38
+A00201;2026-09-01;B00233;Vida+ Savassi;Fisioterapia;Exame;61297;4;23
+A00202;2025-02-14;B00542;Vida+ Asa Sul;Ginecologia;Consulta;26856;5;23
+A00203;2026-04-08;B00349;Vida+ Savassi;Ortopedia;Consulta;17615;3;7
+A00204;2025-04-27;B00915;Vida+ Setor Campinas;Clínica Médica;Consulta;28959;4;27
+A00205;2026-06-18;B01344;Vida+ Itaigara;Fisioterapia;Exame;58980;5;17
+A00206;2025-11-20;B00331;Vida+ Savassi;Cardiologia;Exame;35948;3;21
+A00207;2025-12-10;B00856;Vida+ ?guas Claras;Cardiologia;Consulta;23057;4;4
+A00208;2025-01-10;B00887;Vida+ Setor Bueno;Fisioterapia;Terapia;13380;5;34
+A00209;2025-11-17;B00833;Vida+ Paulista;Cardiologia;Internação;1392331;4;3
+A00210;2026-01-11;B00722;Vida+ Vila Mariana;Ortopedia;Exame;50456;5;4
+A00211;2026-09-16;B00841;Vida+ Paulista;Fisioterapia;Exame;60089;4;3
+A00212;2025-08-05;B01077;Vida+ Asa Sul;Ginecologia;Internação;874049;5;27
+A00213;2025-08-01;B01317;Vida+ Asa Sul;Fisioterapia;Consulta;13537;5;13
+A00214;2025-06-25;B00236;Vida+ Setor Campinas;Pediatria;Exame;53741;5;16
+A00215;2025-09-05;B00158;Vida+ Vila Mariana;Oftalmologia;Consulta;17355;2;33
+A00216;2026-09-09;B00116;Vida+ Paulista;Fisioterapia;Consulta;25451;5;29
+A00217;2025-12-07;B01032;Vida+ Paulista;Oftalmologia;Consulta;25896;5;32
+A00218;2026-09-05;B01201;Vida+ Setor Bueno;Ortopedia;Consulta;21636;4;29
+A00219;2025-06-07;B00298;Vida+ ?guas Claras;Oftalmologia;Exame;14032;5;2
+A00220;2025-07-08;B00661;Vida+ Setor Bueno;Neurologia;Exame;55428;5;35
+A00221;2025-04-19;B00374;Vida+ Paulista;Ginecologia;Terapia;22977;3;21
+A00222;2026-09-05;B00535;Vida+ ?guas Claras;Neurologia;Consulta;13953;4;30
+A00223;2025-08-28;B00193;Vida+ ?guas Claras;Ginecologia;Consulta;16352;2;9
+A00224;2026-04-27;B01225;Vida+ Setor Campinas;Oftalmologia;Terapia;22402;5;26
+A00225;2026-11-09;B00627;Vida+ ?guas Claras;Fisioterapia;Consulta;14712;4;29
+A00226;2026-09-18;B01240;Vida+ Savassi;Cardiologia;Exame;34271;5;35
+A00227;2025-04-06;B00858;Vida+ Setor Campinas;Cardiologia;Consulta;13330;4;38
+A00228;2026-03-16;B00928;Vida+ Asa Sul;Fisioterapia;Consulta;25848;3;26
+A00229;2025-01-12;B00370;Vida+ Itaigara;Ortopedia;Exame;45076;5;29
+A00230;2025-04-07;B01264;Vida+ Paulista;Clínica Médica;Terapia;16588;5;7
+A00231;2025-11-17;B00632;Vida+ Asa Sul;Cardiologia;Consulta;29831;3;31
+A00232;2025-06-22;B00608;Vida+ Itaigara;Ortopedia;Consulta;25388;5;6
+A00233;2026-01-12;B00015;Vida+ Itaigara;Fisioterapia;Consulta;20227;5;37
+A00234;2026-06-12;B00873;Vida+ Setor Bueno;Oftalmologia;Consulta;20330;4;24
+A00235;2025-04-16;B00633;Vida+ Vila Mariana;Oftalmologia;Exame;18967;4;28
+A00236;2026-04-24;B00080;Vida+ ?guas Claras;Neurologia;Terapia;23293;3;33
+A00237;2026-10-11;B01278;Vida+ Asa Sul;Ortopedia;Terapia;16168;3;36
+A00238;2025-01-28;B01317;Vida+ Paulista;Oftalmologia;Exame;29849;5;7
+A00239;2025-06-29;B00073;Vida+ Savassi;Pediatria;Exame;35376;5;17
+A00240;2026-03-10;B01229;Vida+ Savassi;Ortopedia;Exame;40481;4;21
+A00241;2025-09-14;B00191;Vida+ Setor Bueno;Pediatria;Consulta;24176;1;24
+A00242;2025-11-09;B00260;Vida+ Itaigara;Ortopedia;Consulta;17881;4;26
+A00243;2025-07-12;B00554;Vida+ Setor Campinas;Pediatria;Exame;19489;4;20
+A00244;2025-09-01;B00528;Vida+ Paulista;Fisioterapia;Exame;29142;5;29
+A00245;2026-09-19;B00522;Vida+ Asa Sul;Ginecologia;Consulta;27520;4;11
+A00246;2026-07-30;B00362;Vida+ Setor Campinas;Ortopedia;Consulta;23089;4;17
+A00247;2025-01-23;B01183;Vida+ ?guas Claras;Ortopedia;Consulta;31481;5;25
+A00248;2026-09-29;B00765;Vida+ Itaigara;Fisioterapia;Terapia;23496;5;9
+A00249;2026-09-12;B00865;Vida+ Itaigara;Oftalmologia;Consulta;16190;5;33
+A00250;2025-12-03;B00092;Vida+ Itaigara;Fisioterapia;Consulta;14492;4;8
+A00251;2026-08-30;B01206;Vida+ ?guas Claras;Neurologia;Consulta;14727;4;18
+A00252;2025-10-19;B01251;Vida+ Setor Campinas;Ginecologia;Terapia;18261;4;17
+A00253;2026-08-17;B00529;Vida+ Vila Mariana;Clínica Médica;Exame;31289;3;28
+A00254;2025-01-23;B00888;Vida+ Asa Sul;Cardiologia;Internação;1227832;5;36
+A00255;2025-08-09;B01073;Vida+ Itaigara;Fisioterapia;Consulta;14052;4;33
+A00256;2025-11-30;B00001;Vida+ ?guas Claras;Cardiologia;Consulta;22856;4;37
+A00257;2026-01-29;B01007;Vida+ Itaigara;Neurologia;Exame;40089;5;7
+A00258;2025-08-01;B00754;Vida+ Setor Campinas;Oftalmologia;Consulta;12372;5;37
+A00259;2025-01-18;B01323;Vida+ ?guas Claras;Ginecologia;Consulta;20170;5;31
+A00260;2025-12-18;B00637;Vida+ Asa Sul;Ortopedia;Consulta;28496;5;10
+A00261;2026-07-29;B00891;Vida+ Setor Bueno;Fisioterapia;Consulta;28628;4;6
+A00262;2026-04-02;B00255;Vida+ Itaigara;Clínica Médica;Consulta;28889;4;39
+A00263;2025-09-04;B01104;Vida+ ?guas Claras;Fisioterapia;Exame;32386;3;15
+A00264;2026-06-11;B00147;Vida+ Setor Campinas;Pediatria;Internação;859378;4;9
+A00265;2026-07-27;B00107;Vida+ Setor Campinas;Pediatria;Exame;26415;4;0
+A00266;2025-01-23;B00163;Vida+ Savassi;Fisioterapia;Internação;895184;4;13
+A00267;2026-09-18;B01329;Vida+ Paulista;Clínica Médica;Terapia;22145;5;20
+A00268;2026-05-17;B00942;Vida+ ?guas Claras;Ginecologia;Consulta;27179;2;8
+A00269;2025-05-31;B00106;Vida+ Paulista;Ginecologia;Consulta;16312;4;11
+A00270;2025-09-22;B00826;Vida+ Setor Campinas;Pediatria;Exame;21259;4;26
+A00271;2025-08-16;B00760;Vida+ Vila Mariana;Ginecologia;Consulta;13775;5;29
+A00272;2025-08-14;B00255;Vida+ Vila Mariana;Neurologia;Consulta;17598;4;18
+A00273;2026-11-23;B00847;Vida+ Savassi;Ginecologia;Consulta;16900;4;21
+A00274;2026-06-06;B01258;Vida+ Vila Mariana;Fisioterapia;Exame;23103;4;30
+A00275;2025-10-07;B00588;Vida+ Paulista;Neurologia;Consulta;28786;5;5
+A00276;2025-07-14;B00914;Vida+ Vila Mariana;Neurologia;Consulta;29563;5;38
+A00277;2026-05-03;B00798;Vida+ Vila Mariana;Ginecologia;Exame;39781;4;10
+A00278;2026-05-07;B00863;Vida+ Vila Mariana;Oftalmologia;Consulta;13610;5;14
+A00279;2025-03-19;B00650;Vida+ Vila Mariana;Pediatria;Consulta;25034;4;24
+A00280;2025-02-03;B01318;Vida+ Asa Sul;Neurologia;Consulta;26769;5;14
+A00281;2026-06-03;B00308;Vida+ Paulista;Neurologia;Consulta;26447;4;21
+A00282;2025-12-08;B01341;Vida+ Setor Campinas;Oftalmologia;Terapia;13936;5;36
+A00283;2025-05-14;B00843;Vida+ Setor Campinas;Clínica Médica;Internação;987053;5;26
+A00284;2025-02-07;B00533;Vida+ Vila Mariana;Clínica Médica;Consulta;29109;5;3
+A00285;2025-09-09;B00631;Vida+ ?guas Claras;Ginecologia;Consulta;13555;5;30
+A00286;2026-08-29;B00818;Vida+ ?guas Claras;Cardiologia;Exame;12945;3;35
+A00287;2026-04-04;B00567;Vida+ Setor Campinas;Ginecologia;Exame;12360;5;18
+A00288;2025-04-06;B01046;Vida+ Setor Campinas;Fisioterapia;Consulta;25378;4;18
+A00289;2026-02-14;B01375;Vida+ Setor Campinas;Ortopedia;Exame;48365;1;14
+A00290;2026-02-18;B00703;Vida+ ?guas Claras;Clínica Médica;Consulta;22535;5;11
+A00291;2025-08-27;B00475;Vida+ Asa Sul;Ortopedia;Consulta;23485;3;16
+A00292;2025-01-18;B00647;Vida+ Itaigara;Fisioterapia;Consulta;25608;5;16
+A00293;2025-03-10;B00519;Vida+ Asa Sul;Oftalmologia;Terapia;11075;5;21
+A00294;2025-11-12;B00993;Vida+ Itaigara;Fisioterapia;Consulta;29352;4;23
+A00295;2026-04-10;B01025;Vida+ ?guas Claras;Ortopedia;Consulta;17223;4;12
+A00296;2025-07-12;B00671;Vida+ Itaigara;Neurologia;Consulta;14062;5;29
+A00297;2025-08-20;B01034;Vida+ Vila Mariana;Pediatria;Exame;55783;5;21
+A00298;2026-02-21;B00848;Vida+ Itaigara;Fisioterapia;Exame;35306;3;3
+A00299;2026-01-11;B00157;Vida+ Paulista;Clínica Médica;Consulta;14827;4;7
+A00300;2026-03-05;B00652;Vida+ Setor Bueno;Oftalmologia;Terapia;13360;5;21
+A00301;2026-10-16;B00344;Vida+ Setor Bueno;Fisioterapia;Exame;39371;4;35
+A00302;2025-03-01;B01183;Vida+ Itaigara;Cardiologia;Internação;1306674;5;22
+A00303;2026-01-05;B01063;Vida+ Setor Bueno;Ginecologia;Consulta;21214;5;7
+A00304;2025-04-10;B01204;Vida+ Paulista;Neurologia;Exame;38352;5;3
+A00305;2025-02-12;B00114;Vida+ Paulista;Cardiologia;Terapia;23105;5;7
+A00306;2026-09-14;B00355;Vida+ Itaigara;Ortopedia;Consulta;14055;5;14
+A00307;2025-09-05;B00107;Vida+ Setor Bueno;Ortopedia;Consulta;13266;4;18
+A00308;2025-04-03;B00179;Vida+ Itaigara;Ginecologia;Consulta;13762;4;13
+A00309;2026-01-07;B00401;Vida+ Asa Sul;Cardiologia;Exame;26281;2;2
+A00310;2025-01-11;B00922;Vida+ Vila Mariana;Cardiologia;Consulta;25434;3;1
+A00311;2026-02-22;B00739;Vida+ Itaigara;Oftalmologia;Terapia;15116;4;33
+A00312;2025-11-09;B00667;Vida+ Itaigara;Cardiologia;Consulta;27661;5;7
+A00313;2025-05-25;B00833;Vida+ Itaigara;Oftalmologia;Exame;16703;4;27
+A00314;2025-04-16;B00047;Vida+ Setor Campinas;Cardiologia;Terapia;24683;5;39
+A00315;2026-09-23;B00192;Vida+ Asa Sul;Clínica Médica;Consulta;29903;5;33
+A00316;2026-10-14;B00272;Vida+ Savassi;Neurologia;Exame;15637;5;16
+A00317;2026-05-31;B00258;Vida+ Savassi;Cardiologia;Consulta;24656;4;37
+A00318;2026-10-28;B00781;Vida+ Setor Campinas;Ortopedia;Consulta;12609;3;10
+A00319;2025-03-30;B00008;Vida+ Asa Sul;Oftalmologia;Exame;40416;3;31
+A00320;2026-10-11;B00721;Vida+ Vila Mariana;Ortopedia;Exame;51323;5;18
+A00321;2025-06-11;B00299;Vida+ Asa Sul;Clínica Médica;Exame;62729;5;36
+A00322;2025-12-14;B01261;Vida+ Vila Mariana;Ortopedia;Consulta;17081;3;18
+A00323;2026-09-17;B00717;Vida+ Setor Bueno;Neurologia;Consulta;18693;5;32
+A00324;2026-06-09;B01316;Vida+ Asa Sul;Ortopedia;Consulta;30270;5;15
+A00325;2025-02-14;B00590;Vida+ Asa Sul;Ortopedia;Internação;1166250;5;10
+A00326;2026-01-03;B00616;Vida+ Vila Mariana;Neurologia;Consulta;21023;5;27
+A00327;2025-12-16;B00086;Vida+ Asa Sul;Neurologia;Exame;57625;5;38
+A00328;2025-12-05;B00893;Vida+ Setor Campinas;Neurologia;Exame;19641;3;15
+A00329;2025-12-29;B00884;Vida+ Savassi;Pediatria;Exame;37344;4;20
+A00330;2026-01-26;B00712;Vida+ Setor Campinas;Pediatria;Exame;12221;4;38
+A00331;2025-05-12;B00283;Vida+ Asa Sul;Cardiologia;Consulta;31845;5;34
+A00332;2025-01-10;B00573;Vida+ Vila Mariana;Neurologia;Exame;45928;4;35
+A00333;2026-09-23;B00032;Vida+ Paulista;Clínica Médica;Exame;19816;3;28
+A00334;2026-06-18;B01202;Vida+ ?guas Claras;Pediatria;Consulta;23202;5;22
+A00335;2026-08-27;B00250;Vida+ Itaigara;Fisioterapia;Consulta;28177;5;38
+A00336;2026-03-28;B00263;Vida+ Paulista;Oftalmologia;Consulta;29654;5;16
+A00337;2025-02-27;B01156;Vida+ ?guas Claras;Pediatria;Consulta;14521;5;19
+A00338;2025-09-19;B01046;Vida+ Setor Campinas;Ginecologia;Internação;1214878;4;27
+A00339;2025-06-20;B00753;Vida+ Savassi;Ortopedia;Consulta;22510;3;21
+A00340;2025-04-24;B01080;Vida+ Paulista;Ortopedia;Consulta;16909;4;17
+A00341;2025-12-18;B00875;Vida+ Itaigara;Ginecologia;Exame;35642;4;19
+A00342;2026-02-13;B00571;Vida+ ?guas Claras;Pediatria;Consulta;21592;4;11
+A00343;2026-08-12;B00973;Vida+ ?guas Claras;Ortopedia;Consulta;13586;4;8
+A00344;2025-11-27;B00706;Vida+ ?guas Claras;Ortopedia;Terapia;24780;5;19
+A00345;2026-04-14;B00567;Vida+ Setor Bueno;Cardiologia;Exame;48227;4;21
+A00346;2025-06-10;B00878;Vida+ Vila Mariana;Oftalmologia;Exame;51354;5;26
+A00347;2026-09-26;B01010;Vida+ Setor Campinas;Neurologia;Exame;27074;4;16
+A00348;2025-03-15;B00734;Vida+ Setor Campinas;Neurologia;Exame;58543;5;17
+A00349;2025-09-01;B00017;Vida+ Asa Sul;Pediatria;Exame;28004;4;7
+A00350;2026-02-10;B00393;Vida+ Asa Sul;Cardiologia;Internação;1129633;4;19
+A00351;2025-06-26;B00576;Vida+ Savassi;Ortopedia;Exame;37886;5;31
+A00352;2026-11-10;B01230;Vida+ Savassi;Fisioterapia;Consulta;19631;5;22
+A00353;2025-09-18;B00893;Vida+ Asa Sul;Cardiologia;Exame;53854;5;38
+A00354;2025-07-28;B00403;Vida+ Itaigara;Clínica Médica;Consulta;13439;5;34
+A00355;2025-09-05;B00768;Vida+ Setor Campinas;Ginecologia;Consulta;31735;4;37
+A00356;2025-10-07;B00854;Vida+ Asa Sul;Oftalmologia;Consulta;16900;3;15
+A00357;2026-03-24;B00993;Vida+ Itaigara;Ginecologia;Exame;44080;3;5
+A00358;2025-07-31;B00810;Vida+ Itaigara;Cardiologia;Exame;14103;5;28
+A00359;2025-12-24;B00838;Vida+ Vila Mariana;Ortopedia;Internação;1179381;4;1
+A00360;2026-01-01;B00658;Vida+ Paulista;Pediatria;Terapia;23774;5;18
+A00361;2026-07-17;B00285;Vida+ Setor Bueno;Ortopedia;Internação;712630;4;8
+A00362;2026-02-12;B00979;Vida+ Itaigara;Neurologia;Exame;50658;1;22
+A00363;2025-01-23;B00985;Vida+ ?guas Claras;Cardiologia;Exame;45979;5;27
+A00364;2026-09-14;B01034;Vida+ Setor Bueno;Fisioterapia;Terapia;17732;4;6
+A00365;2025-10-11;B00613;Vida+ Setor Bueno;Neurologia;Exame;42428;3;8
+A00366;2025-10-10;B01270;Vida+ Savassi;Pediatria;Consulta;22346;5;26
+A00367;2026-03-27;B00912;Vida+ Setor Campinas;Oftalmologia;Consulta;19584;4;35
+A00368;2026-01-06;B00668;Vida+ Itaigara;Neurologia;Exame;44972;5;25
+A00369;2026-03-19;B01100;Vida+ Vila Mariana;Fisioterapia;Consulta;14036;5;32
+A00370;2025-05-25;B00006;Vida+ Itaigara;Clínica Médica;Consulta;21737;5;27
+A00371;2025-04-26;B00709;Vida+ Paulista;Oftalmologia;Consulta;23874;4;39
+A00372;2025-04-23;B00253;Vida+ ?guas Claras;Neurologia;Exame;34353;5;30
+A00373;2025-09-27;B00493;Vida+ Setor Bueno;Neurologia;Exame;47571;4;6
+A00374;2026-04-25;B01025;Vida+ ?guas Claras;Ginecologia;Terapia;14072;4;10
+A00375;2026-10-12;B01000;Vida+ Itaigara;Cardiologia;Terapia;16296;4;25
+A00376;2026-09-27;B01363;Vida+ ?guas Claras;Ortopedia;Consulta;16755;3;14
+A00377;2026-07-20;B00037;Vida+ ?guas Claras;Fisioterapia;Consulta;26936;4;19
+A00378;2025-04-11;B01339;Vida+ Setor Campinas;Ginecologia;Terapia;10708;5;36
+A00379;2025-09-26;B01287;Vida+ Setor Bueno;Pediatria;Exame;31401;4;29
+A00380;2026-10-16;B00619;Vida+ Vila Mariana;Clínica Médica;Exame;25133;4;10
+A00381;2026-04-01;B01298;Vida+ Setor Bueno;Neurologia;Internação;1097077;4;23
+A00382;2025-09-09;B00596;Vida+ Setor Bueno;Oftalmologia;Exame;48677;5;39
+A00383;2025-08-10;B01023;Vida+ Itaigara;Oftalmologia;Exame;48691;4;4
+A00384;2026-09-16;B00796;Vida+ Setor Bueno;Clínica Médica;Consulta;13556;4;27
+A00385;2025-02-10;B00215;Vida+ Vila Mariana;Clínica Médica;Exame;61586;4;31
+A00386;2025-02-04;B01002;Vida+ Setor Campinas;Ortopedia;Consulta;30883;4;27
+A00387;2025-06-09;B00225;Vida+ ?guas Claras;Pediatria;Consulta;25291;5;36
+A00388;2026-02-16;B01387;Vida+ Paulista;Oftalmologia;Consulta;31964;5;19
+A00389;2026-11-21;B00730;Vida+ Setor Campinas;Clínica Médica;Consulta;21780;4;5
+A00390;2025-10-04;B00175;Vida+ Paulista;Pediatria;Exame;53648;5;30
+A00391;2025-03-18;B00558;Vida+ Paulista;Clínica Médica;Exame;42405;5;12
+A00392;2025-11-14;B01259;Vida+ Paulista;Ginecologia;Exame;31095;5;9
+A00393;2026-08-05;B00848;Vida+ Vila Mariana;Cardiologia;Consulta;31013;4;38
+A00394;2026-11-15;B00023;Vida+ Asa Sul;Fisioterapia;Consulta;25470;4;14
+A00395;2026-01-09;B01149;Vida+ Savassi;Ginecologia;Exame;54988;4;38
+A00396;2026-11-17;B00851;Vida+ Paulista;Fisioterapia;Consulta;28195;5;28
+A00397;2025-05-25;B01038;Vida+ Setor Campinas;Ginecologia;Exame;61521;3;32
+A00398;2025-07-20;B00341;Vida+ Setor Bueno;Neurologia;Exame;43717;3;34
+A00399;2025-03-26;B00222;Vida+ Vila Mariana;Ortopedia;Internação;1224050;5;34
+A00400;2025-11-23;B00925;Vida+ Itaigara;Neurologia;Consulta;19550;4;8
+A00401;2025-11-21;B00574;Vida+ Itaigara;Cardiologia;Consulta;14187;3;30
+A00402;2025-12-17;B00175;Vida+ Paulista;Ginecologia;Exame;60517;3;38
+A00403;2025-05-28;B00119;Vida+ Paulista;Cardiologia;Exame;47330;4;33
+A00404;2026-06-10;B00617;Vida+ Setor Bueno;Neurologia;Exame;57131;5;10
+A00405;2025-06-19;B00058;Vida+ Setor Bueno;Neurologia;Exame;45726;4;9
+A00406;2025-03-03;B00200;Vida+ Setor Bueno;Ortopedia;Consulta;20858;4;36
+A00407;2025-01-02;B01041;Vida+ Vila Mariana;Ginecologia;Consulta;30402;4;19
+A00408;2025-01-11;B00864;Vida+ Vila Mariana;Ginecologia;Exame;14179;4;31
+A00409;2026-09-11;B00765;Vida+ Asa Sul;Fisioterapia;Consulta;20421;4;33
+A00410;2025-07-09;B00193;Vida+ Vila Mariana;Ortopedia;Exame;10382;4;33
+A00411;2025-02-20;B01346;Vida+ Itaigara;Cardiologia;Consulta;22020;5;8
+A00412;2026-11-19;B00332;Vida+ Setor Campinas;Neurologia;Consulta;25086;5;10
+A00413;2025-11-02;B00224;Vida+ Setor Bueno;Ginecologia;Consulta;12740;5;27
+A00414;2026-11-30;B00042;Vida+ Setor Campinas;Neurologia;Consulta;27921;5;38
+A00415;2026-05-14;B01322;Vida+ Asa Sul;Pediatria;Exame;25006;4;26
+A00416;2026-09-03;B00923;Vida+ Asa Sul;Cardiologia;Consulta;23046;5;14
+A00417;2025-07-12;B00814;Vida+ Savassi;Ginecologia;Exame;34479;1;11
+A00418;2025-12-07;B00506;Vida+ Setor Bueno;Pediatria;Consulta;24752;4;5
+A00419;2025-06-25;B00823;Vida+ Asa Sul;Ortopedia;Internação;475140;4;29
+A00420;2026-07-18;B01045;Vida+ Vila Mariana;Oftalmologia;Exame;53182;4;5
+A00421;2026-09-10;B00475;Vida+ Paulista;Oftalmologia;Internação;890664;5;33
+A00422;2026-09-29;B01309;Vida+ Setor Bueno;Clínica Médica;Consulta;20165;4;35
+A00423;2025-03-28;B00984;Vida+ Itaigara;Oftalmologia;Consulta;30365;4;8
+A00424;2025-12-20;B00251;Vida+ Asa Sul;Ortopedia;Exame;49861;4;36
+A00425;2025-06-04;B01113;Vida+ Paulista;Pediatria;Exame;12946;4;20
+A00426;2026-05-09;B01160;Vida+ Asa Sul;Pediatria;Exame;27315;5;24
+A00427;2026-05-20;B00167;Vida+ Vila Mariana;Clínica Médica;Consulta;15844;4;20
+A00428;2026-08-10;B00622;Vida+ Setor Bueno;Ortopedia;Terapia;14058;5;15
+A00429;2026-02-06;B00519;Vida+ Paulista;Oftalmologia;Consulta;16176;4;22
+A00430;2026-07-25;B00929;Vida+ Setor Campinas;Fisioterapia;Consulta;21295;5;34
+A00431;2025-10-14;B00460;Vida+ Itaigara;Oftalmologia;Consulta;30834;5;28
+A00432;2026-04-11;B01386;Vida+ Paulista;Cardiologia;Exame;44426;4;9
+A00433;2025-07-01;B00542;Vida+ Setor Campinas;Fisioterapia;Consulta;18666;5;19
+A00434;2025-12-15;B00239;Vida+ Asa Sul;Neurologia;Terapia;18685;5;34
+A00435;2026-03-26;B00445;Vida+ Setor Bueno;Cardiologia;Exame;64477;4;34
+A00436;2025-06-16;B00991;Vida+ Asa Sul;Fisioterapia;Internação;945673;5;35
+A00437;2026-08-17;B00613;Vida+ Vila Mariana;Ginecologia;Consulta;28639;3;2
+A00438;2026-08-13;B00969;Vida+ Setor Campinas;Neurologia;Terapia;24097;4;26
+A00439;2025-12-16;B00945;Vida+ Savassi;Fisioterapia;Consulta;15034;4;23
+A00440;2025-12-12;B00550;Vida+ Asa Sul;Pediatria;Consulta;23599;5;10
+A00441;2026-06-26;B00715;Vida+ Setor Campinas;Clínica Médica;Exame;56042;4;23
+A00442;2026-10-28;B00836;Vida+ Setor Bueno;Pediatria;Exame;37605;5;31
+A00443;2026-10-02;B00907;Vida+ Vila Mariana;Fisioterapia;Consulta;20780;4;1
+A00444;2026-08-07;B01158;Vida+ Setor Campinas;Ortopedia;Exame;29446;4;23
+A00445;2026-03-31;B00143;Vida+ Setor Bueno;Clínica Médica;Internação;1339914;5;39
+A00446;2026-07-22;B01223;Vida+ Setor Campinas;Ortopedia;Consulta;15748;5;16
+A00447;2026-10-31;B00344;Vida+ Itaigara;Pediatria;Terapia;12623;3;37
+A00448;2025-05-27;B00442;Vida+ Paulista;Neurologia;Consulta;17598;2;16
+A00449;2025-01-29;B00774;Vida+ Itaigara;Pediatria;Exame;46762;1;24
+A00450;2025-07-15;B00699;Vida+ Vila Mariana;Ginecologia;Exame;26417;3;12
+A00451;2025-12-18;B00497;Vida+ Vila Mariana;Clínica Médica;Consulta;12660;4;37
+A00452;2026-07-24;B00689;Vida+ Itaigara;Fisioterapia;Consulta;27597;4;4
+A00453;2026-10-09;B01066;Vida+ Asa Sul;Neurologia;Terapia;12667;4;12
+A00454;2025-01-07;B00664;Vida+ Paulista;Fisioterapia;Consulta;20203;5;38
+A00455;2025-01-31;B00983;Vida+ Setor Campinas;Fisioterapia;Consulta;22887;2;7
+A00456;2026-08-28;B00267;Vida+ Savassi;Cardiologia;Consulta;16982;3;19
+A00457;2025-04-06;B01273;Vida+ ?guas Claras;Ginecologia;Terapia;25431;5;38
+A00458;2026-11-09;B00270;Vida+ Vila Mariana;Fisioterapia;Exame;17090;5;19
+A00459;2025-03-20;B00516;Vida+ Savassi;Neurologia;Internação;915470;5;6
+A00460;2026-05-01;B01366;Vida+ Setor Campinas;Neurologia;Internação;616467;4;9
+A00461;2026-07-09;B01141;Vida+ Asa Sul;Fisioterapia;Exame;8255;4;28
+A00462;2026-05-15;B00640;Vida+ ?guas Claras;Cardiologia;Consulta;15001;2;27
+A00463;2026-11-03;B00008;Vida+ Setor Bueno;Fisioterapia;Exame;28568;4;10
+A00464;2026-06-27;B01021;Vida+ Savassi;Cardiologia;Consulta;13111;5;16
+A00465;2026-04-23;B00655;Vida+ Asa Sul;Cardiologia;Consulta;19110;4;27
+A00466;2025-10-10;B00350;Vida+ Asa Sul;Pediatria;Consulta;29354;4;19
+A00467;2025-12-16;B00599;Vida+ Paulista;Pediatria;Terapia;10214;5;20
+A00468;2025-09-01;B01138;Vida+ Paulista;Ginecologia;Exame;38489;5;17
+A00469;2025-09-23;B00688;Vida+ Vila Mariana;Ortopedia;Exame;21059;4;3
+A00470;2026-06-29;B00701;Vida+ Setor Bueno;Fisioterapia;Exame;8397;4;28
+A00471;2026-05-24;B01248;Vida+ Vila Mariana;Ortopedia;Exame;9579;3;2
+A00472;2025-05-03;B01152;Vida+ Savassi;Oftalmologia;Consulta;14526;4;5
+A00473;2025-01-04;B00551;Vida+ Paulista;Fisioterapia;Exame;41372;4;23
+A00474;2026-07-03;B01294;Vida+ ?guas Claras;Oftalmologia;Consulta;28211;3;33
+A00475;2026-10-24;B00909;Vida+ Setor Bueno;Neurologia;Internação;953727;5;36
+A00476;2026-04-16;B00620;Vida+ Setor Bueno;Neurologia;Consulta;30294;4;32
+A00477;2026-08-20;B00844;Vida+ Savassi;Ginecologia;Internação;425920;5;20
+A00478;2025-03-13;B00365;Vida+ Itaigara;Fisioterapia;Exame;49474;4;36
+A00479;2026-04-18;B00984;Vida+ Savassi;Neurologia;Consulta;17941;5;7
+A00480;2025-11-08;B01276;Vida+ Vila Mariana;Fisioterapia;Terapia;12636;5;15
+A00481;2025-12-12;B00832;Vida+ Itaigara;Pediatria;Consulta;29886;5;25
+A00482;2026-09-21;B01171;Vida+ Asa Sul;Pediatria;Internação;582635;4;0
+A00483;2025-10-28;B00965;Vida+ Setor Campinas;Clínica Médica;Consulta;24529;5;22
+A00484;2025-03-09;B00859;Vida+ ?guas Claras;Fisioterapia;Consulta;16561;4;11
+A00485;2026-01-27;B00284;Vida+ Savassi;Oftalmologia;Consulta;17233;3;1
+A00486;2026-09-06;B00473;Vida+ Asa Sul;Cardiologia;Consulta;26356;4;33
+A00487;2025-04-13;B01391;Vida+ ?guas Claras;Ortopedia;Terapia;17468;3;28
+A00488;2025-07-08;B00374;Vida+ Setor Campinas;Neurologia;Exame;59952;4;38
+A00489;2026-08-09;B00027;Vida+ Asa Sul;Cardiologia;Consulta;22434;3;24
+A00490;2025-12-04;B01251;Vida+ Itaigara;Fisioterapia;Consulta;28022;3;23
+A00491;2026-10-25;B00662;Vida+ Setor Campinas;Ginecologia;Exame;59960;4;19
+A00492;2025-12-28;B00511;Vida+ Asa Sul;Ortopedia;Terapia;12658;5;6
+A00493;2025-08-30;B00825;Vida+ ?guas Claras;Clínica Médica;Consulta;12854;4;24
+A00494;2025-02-08;B01303;Vida+ Asa Sul;Ginecologia;Consulta;18012;4;2
+A00495;2025-11-16;B00617;Vida+ Savassi;Fisioterapia;Internação;843626;4;29
+A00496;2025-09-24;B01349;Vida+ Asa Sul;Neurologia;Consulta;15520;4;16
+A00497;2025-05-28;B00126;Vida+ Setor Campinas;Fisioterapia;Exame;62170;5;10
+A00498;2026-09-29;B00403;Vida+ Itaigara;Pediatria;Exame;46982;4;0
+A00499;2025-08-06;B01376;Vida+ Savassi;Oftalmologia;Consulta;15490;4;27
+A00500;2025-07-22;B00509;Vida+ Setor Bueno;Pediatria;Consulta;16925;5;9
+A00501;2026-10-07;B01392;Vida+ Paulista;Clínica Médica;Consulta;15615;4;12
+A00502;2025-06-06;B00601;Vida+ Vila Mariana;Neurologia;Internação;304235;5;14
+A00503;2026-04-15;B00323;Vida+ Asa Sul;Pediatria;Exame;21118;2;36
+A00504;2025-05-09;B00510;Vida+ Savassi;Oftalmologia;Consulta;13916;2;28
+A00505;2026-01-01;B00665;Vida+ Vila Mariana;Clínica Médica;Consulta;28079;5;10
+A00506;2025-02-23;B00560;Vida+ Savassi;Ortopedia;Terapia;24325;5;27
+A00507;2026-02-07;B00626;Vida+ Setor Bueno;Cardiologia;Terapia;19499;3;32
+A00508;2025-05-15;B00657;Vida+ Paulista;Clínica Médica;Internação;1334345;5;3
+A00509;2025-09-13;B00708;Vida+ Asa Sul;Oftalmologia;Consulta;26309;4;27
+A00510;2025-09-18;B00141;Vida+ Vila Mariana;Cardiologia;Exame;26991;4;30
+A00511;2025-05-05;B00804;Vida+ Setor Campinas;Pediatria;Consulta;15473;4;25
+A00512;2026-02-24;B00504;Vida+ Asa Sul;Ginecologia;Terapia;11925;4;33
+A00513;2026-11-17;B01099;Vida+ ?guas Claras;Ginecologia;Consulta;16748;3;34
+A00514;2026-03-23;B00150;Vida+ ?guas Claras;Clínica Médica;Consulta;17783;2;24
+A00515;2026-05-28;B00735;Vida+ Setor Campinas;Fisioterapia;Exame;34253;3;7
+A00516;2026-03-09;B00050;Vida+ Asa Sul;Clínica Médica;Consulta;14186;3;11
+A00517;2025-04-09;B00103;Vida+ Paulista;Ortopedia;Exame;35678;4;20
+A00518;2026-09-01;B00425;Vida+ Asa Sul;Neurologia;Consulta;27984;5;26
+A00519;2025-09-06;B01137;Vida+ Setor Bueno;Ginecologia;Consulta;31337;4;21
+A00520;2026-06-25;B00724;Vida+ Setor Campinas;Clínica Médica;Consulta;31860;5;26
+A00521;2026-02-14;B01141;Vida+ Savassi;Ginecologia;Consulta;21572;4;0
+A00522;2026-05-15;B00321;Vida+ Asa Sul;Cardiologia;Terapia;20771;5;11
+A00523;2025-07-17;B00939;Vida+ Paulista;Oftalmologia;Consulta;20399;1;20
+A00524;2025-01-30;B01093;Vida+ Paulista;Clínica Médica;Exame;51812;5;38
+A00525;2026-09-05;B01197;Vida+ ?guas Claras;Cardiologia;Exame;44567;4;11
+A00526;2026-02-26;B00946;Vida+ Setor Bueno;Neurologia;Exame;30089;4;1
+A00527;2026-06-24;B01055;Vida+ Setor Campinas;Fisioterapia;Consulta;19451;5;13
+A00528;2025-04-14;B00173;Vida+ Setor Campinas;Neurologia;Exame;28196;2;26
+A00529;2026-02-16;B00425;Vida+ Itaigara;Pediatria;Exame;60789;3;1
+A00530;2026-03-26;B00430;Vida+ Savassi;Clínica Médica;Exame;49026;3;21
+A00531;2026-03-15;B00679;Vida+ Paulista;Pediatria;Terapia;22328;5;19
+A00532;2026-11-25;B00410;Vida+ Setor Bueno;Ginecologia;Consulta;21902;5;4
+A00533;2026-03-02;B00221;Vida+ ?guas Claras;Neurologia;Exame;39207;5;0
+A00534;2025-09-26;B01362;Vida+ Asa Sul;Ortopedia;Consulta;31078;5;11
+A00535;2026-11-05;B00119;Vida+ ?guas Claras;Neurologia;Consulta;23797;2;39
+A00536;2026-11-13;B01155;Vida+ Paulista;Fisioterapia;Exame;30883;4;20
+A00537;2025-11-14;B00774;Vida+ Setor Bueno;Ginecologia;Consulta;16291;4;31
+A00538;2026-06-23;B00451;Vida+ Asa Sul;Clínica Médica;Consulta;12598;3;8
+A00539;2025-11-11;B01267;Vida+ Paulista;Clínica Médica;Consulta;21834;5;11
+A00540;2026-08-05;B01160;Vida+ Setor Campinas;Oftalmologia;Consulta;31807;4;15
+A00541;2026-05-24;B00399;Vida+ ?guas Claras;Cardiologia;Exame;37746;5;6
+A00542;2026-04-09;B00671;Vida+ Setor Campinas;Clínica Médica;Consulta;12083;3;1
+A00543;2025-10-21;B00080;Vida+ ?guas Claras;Ginecologia;Consulta;26871;4;33
+A00544;2025-07-08;B00737;Vida+ Setor Bueno;Oftalmologia;Terapia;18298;5;33
+A00545;2026-06-13;B01289;Vida+ Savassi;Clínica Médica;Consulta;18736;4;17
+A00546;2025-04-28;B00369;Vida+ Paulista;Ortopedia;Exame;35804;5;30
+A00547;2026-09-21;B00069;Vida+ Setor Campinas;Pediatria;Exame;31728;4;18
+A00548;2026-07-19;B00578;Vida+ Itaigara;Neurologia;Exame;16851;3;31
+A00549;2026-07-23;B00306;Vida+ Itaigara;Ginecologia;Consulta;15827;3;34
+A00550;2025-03-20;B00615;Vida+ ?guas Claras;Clínica Médica;Consulta;16527;3;33
+A00551;2026-06-30;B00065;Vida+ Savassi;Ginecologia;Consulta;25580;5;32
+A00552;2025-05-05;B01238;Vida+ Paulista;Ginecologia;Terapia;10102;3;10
+A00553;2025-04-05;B01027;Vida+ Setor Bueno;Cardiologia;Terapia;23033;5;24
+A00554;2026-01-23;B01348;Vida+ Savassi;Neurologia;Exame;49398;4;22
+A00555;2025-10-24;B00130;Vida+ Asa Sul;Pediatria;Exame;22924;4;7
+A00556;2025-04-17;B00228;Vida+ Setor Bueno;Neurologia;Consulta;12194;5;36
+A00557;2025-08-26;B00321;Vida+ ?guas Claras;Cardiologia;Exame;33361;5;0
+A00558;2025-02-09;B01029;Vida+ ?guas Claras;Ginecologia;Consulta;12027;5;31
+A00559;2026-01-31;B00929;Vida+ Setor Bueno;Neurologia;Internação;1019852;4;21
+A00560;2025-07-22;B00215;Vida+ Itaigara;Oftalmologia;Consulta;27258;4;12
+A00561;2025-06-06;B00938;Vida+ ?guas Claras;Fisioterapia;Consulta;23992;5;18
+A00562;2025-08-16;B00440;Vida+ Vila Mariana;Neurologia;Consulta;17165;5;24
+A00563;2026-04-06;B00008;Vida+ Paulista;Pediatria;Terapia;19735;5;15
+A00564;2026-09-22;B00592;Vida+ Setor Bueno;Ortopedia;Terapia;23053;4;12
+A00565;2026-01-30;B00035;Vida+ Paulista;Ortopedia;Consulta;20532;5;14
+A00566;2026-10-24;B01140;Vida+ Asa Sul;Oftalmologia;Terapia;17822;5;9
+A00567;2025-02-07;B00167;Vida+ Asa Sul;Ginecologia;Exame;44708;4;31
+A00568;2025-08-20;B00812;Vida+ Asa Sul;Ginecologia;Consulta;30620;2;11
+A00569;2026-06-18;B00820;Vida+ Vila Mariana;Neurologia;Consulta;29536;4;25
+A00570;2026-06-16;B01211;Vida+ Itaigara;Neurologia;Exame;37455;4;35
+A00571;2025-04-20;B00052;Vida+ Asa Sul;Fisioterapia;Consulta;27958;1;2
+A00572;2025-08-16;B01340;Vida+ Vila Mariana;Oftalmologia;Exame;40724;4;7
+A00573;2025-02-07;B00910;Vida+ Setor Bueno;Cardiologia;Consulta;30631;3;4
+A00574;2026-03-10;B00107;Vida+ Asa Sul;Neurologia;Exame;43116;3;3
+A00575;2025-03-30;B00731;Vida+ ?guas Claras;Ginecologia;Consulta;20954;4;9
+A00576;2025-11-07;B01360;Vida+ Setor Campinas;Oftalmologia;Exame;29319;3;22
+A00577;2026-11-28;B00055;Vida+ Paulista;Pediatria;Consulta;19203;5;35
+A00578;2025-11-15;B01265;Vida+ Savassi;Ginecologia;Exame;43710;5;8
+A00579;2025-04-25;B01257;Vida+ Vila Mariana;Fisioterapia;Consulta;16707;5;8
+A00580;2025-11-07;B00876;Vida+ Savassi;Neurologia;Exame;36874;5;6
+A00581;2026-07-28;B00715;Vida+ Setor Campinas;Oftalmologia;Terapia;25515;4;24
+A00582;2026-11-06;B00795;Vida+ Vila Mariana;Cardiologia;Internação;572067;3;37
+A00583;2026-08-14;B00412;Vida+ Setor Bueno;Fisioterapia;Consulta;30348;4;37
+A00584;2026-01-10;B00746;Vida+ Setor Bueno;Fisioterapia;Consulta;29454;5;18
+A00585;2025-05-05;B00796;Vida+ Savassi;Oftalmologia;Consulta;12489;5;23
+A00586;2026-01-15;B00539;Vida+ Setor Campinas;Neurologia;Exame;30836;5;21
+A00587;2025-01-16;B00209;Vida+ Itaigara;Oftalmologia;Exame;28555;1;34
+A00588;2025-09-01;B00514;Vida+ Savassi;Fisioterapia;Exame;47649;5;28
+A00589;2026-02-12;B01195;Vida+ Savassi;Oftalmologia;Terapia;15154;5;34
+A00590;2025-01-25;B01273;Vida+ Savassi;Ginecologia;Consulta;31698;1;26
+A00591;2025-04-24;B01367;Vida+ Asa Sul;Cardiologia;Exame;54624;4;16
+A00592;2026-04-16;B00395;Vida+ Itaigara;Neurologia;Internação;1364096;5;25
+A00593;2025-03-31;B00474;Vida+ Asa Sul;Clínica Médica;Consulta;25451;5;5
+A00594;2026-06-28;B00621;Vida+ Setor Campinas;Clínica Médica;Exame;51557;5;35
+A00595;2026-07-29;B00830;Vida+ Vila Mariana;Ortopedia;Exame;19208;5;2
+A00596;2025-09-26;B01084;Vida+ Setor Bueno;Fisioterapia;Consulta;25525;5;18
+A00597;2026-10-06;B00846;Vida+ ?guas Claras;Oftalmologia;Exame;49304;3;5
+A00598;2026-06-28;B01121;Vida+ Savassi;Ortopedia;Terapia;10335;4;3
+A00599;2026-02-12;B00589;Vida+ Setor Bueno;Fisioterapia;Exame;29911;5;25
+A00600;2025-01-30;B00319;Vida+ Paulista;Ginecologia;Exame;22922;3;25
+A00601;2026-03-10;B01038;Vida+ Paulista;Oftalmologia;Exame;60044;5;2
+A00602;2026-03-21;B00561;Vida+ Asa Sul;Pediatria;Internação;445022;5;26
+A00603;2025-08-22;B01349;Vida+ Savassi;Oftalmologia;Exame;15974;5;5
+A00604;2026-02-16;B00931;Vida+ Setor Bueno;Ortopedia;Terapia;16088;5;18
+A00605;2026-10-02;B01163;Vida+ ?guas Claras;Ortopedia;Consulta;30725;4;36
+A00606;2025-09-21;B00529;Vida+ Itaigara;Neurologia;Consulta;27202;4;36
+A00607;2026-07-10;B00891;Vida+ Setor Bueno;Cardiologia;Exame;12239;5;8
+A00608;2025-09-21;B00050;Vida+ Asa Sul;Oftalmologia;Consulta;23238;4;33
+A00609;2025-12-23;B01217;Vida+ Asa Sul;Ginecologia;Consulta;25972;3;19
+A00610;2026-09-17;B00107;Vida+ Savassi;Oftalmologia;Consulta;23542;5;0
+A00611;2026-02-04;B00483;Vida+ Vila Mariana;Ortopedia;Exame;14625;3;28
+A00612;2025-01-24;B00444;Vida+ Savassi;Pediatria;Consulta;18480;4;21
+A00613;2026-09-30;B00655;Vida+ ?guas Claras;Fisioterapia;Consulta;21368;4;18
+A00614;2026-08-08;B00401;Vida+ ?guas Claras;Fisioterapia;Terapia;23643;4;13
+A00615;2026-10-21;B00300;Vida+ Itaigara;Fisioterapia;Exame;23357;3;2
+A00616;2026-02-05;B00934;Vida+ Asa Sul;Pediatria;Exame;48497;4;38
+A00617;2026-10-31;B00949;Vida+ Setor Campinas;Cardiologia;Consulta;14068;4;22
+A00618;2025-06-14;B00421;Vida+ Paulista;Clínica Médica;Exame;53399;4;14
+A00619;2025-02-02;B01041;Vida+ Savassi;Ortopedia;Terapia;20052;5;22
+A00620;2025-08-17;B00351;Vida+ Setor Bueno;Clínica Médica;Exame;58614;5;20
+A00621;2025-06-25;B01304;Vida+ Vila Mariana;Pediatria;Consulta;26325;5;30
+A00622;2025-12-24;B00306;Vida+ Savassi;Clínica Médica;Consulta;21438;1;24
+A00623;2026-07-18;B00605;Vida+ Savassi;Fisioterapia;Internação;563790;5;17
+A00624;2026-05-17;B01256;Vida+ Setor Campinas;Pediatria;Exame;43866;4;6
+A00625;2025-12-02;B00724;Vida+ ?guas Claras;Cardiologia;Exame;47012;1;38
+A00626;2025-02-03;B01052;Vida+ Setor Bueno;Neurologia;Terapia;21018;5;28
+A00627;2025-06-27;B00426;Vida+ Asa Sul;Clínica Médica;Consulta;16196;1;18
+A00628;2025-11-26;B00079;Vida+ Savassi;Pediatria;Consulta;12056;5;26
+A00629;2026-10-18;B00563;Vida+ Paulista;Fisioterapia;Exame;26860;4;4
+A00630;2026-08-10;B00290;Vida+ Asa Sul;Cardiologia;Consulta;29424;5;8
+A00631;2026-03-13;B01254;Vida+ Setor Campinas;Fisioterapia;Consulta;26537;4;9
+A00632;2025-09-18;B00766;Vida+ Itaigara;Neurologia;Internação;351990;1;3
+A00633;2026-08-18;B00951;Vida+ Asa Sul;Clínica Médica;Consulta;25715;4;31
+A00634;2025-01-29;B00205;Vida+ ?guas Claras;Cardiologia;Consulta;21796;4;23
+A00635;2025-06-24;B01057;Vida+ Asa Sul;Ortopedia;Consulta;17914;3;0
+A00636;2026-11-01;B01249;Vida+ Setor Campinas;Ginecologia;Internação;390561;5;7
+A00637;2025-06-16;B00679;Vida+ ?guas Claras;Ortopedia;Consulta;25962;5;5
+A00638;2026-07-20;B00099;Vida+ ?guas Claras;Pediatria;Exame;64094;5;25
+A00639;2025-10-05;B00118;Vida+ Itaigara;Fisioterapia;Consulta;31901;3;13
+A00640;2025-07-23;B01221;Vida+ ?guas Claras;Clínica Médica;Internação;1144178;3;36
+A00641;2025-11-29;B00655;Vida+ Setor Campinas;Ortopedia;Exame;34391;5;22
+A00642;2025-02-11;B00453;Vida+ Setor Bueno;Fisioterapia;Consulta;17527;5;38
+A00643;2026-01-03;B01093;Vida+ Asa Sul;Fisioterapia;Consulta;14354;4;2
+A00644;2025-11-13;B00269;Vida+ Savassi;Pediatria;Terapia;15887;5;38
+A00645;2026-11-08;B00747;Vida+ Savassi;Clínica Médica;Exame;26581;5;22
+A00646;2026-04-01;B01016;Vida+ Setor Bueno;Cardiologia;Consulta;25612;5;39
+A00647;2025-08-17;B00038;Vida+ Itaigara;Oftalmologia;Exame;34660;5;17
+A00648;2025-04-17;B00180;Vida+ Setor Campinas;Clínica Médica;Consulta;22989;5;33
+A00649;2026-08-08;B00952;Vida+ Asa Sul;Cardiologia;Terapia;24051;5;38
+A00650;2025-07-30;B00413;Vida+ Setor Campinas;Ginecologia;Consulta;13215;5;7
+A00651;2026-11-29;B00145;Vida+ Savassi;Pediatria;Consulta;12140;5;19
+A00652;2025-04-19;B00240;Vida+ Paulista;Fisioterapia;Consulta;23546;5;23
+A00653;2026-10-11;B00673;Vida+ Setor Campinas;Clínica Médica;Consulta;30247;5;8
+A00654;2026-05-13;B01108;Vida+ ?guas Claras;Ortopedia;Exame;37261;5;38
+A00655;2026-09-22;B01049;Vida+ Setor Campinas;Cardiologia;Exame;39127;5;31
+A00656;2026-04-24;B00811;Vida+ Paulista;Clínica Médica;Terapia;21388;5;0
+A00657;2025-08-31;B01017;Vida+ Itaigara;Neurologia;Consulta;27636;4;27
+A00658;2025-09-16;B00635;Vida+ Itaigara;Cardiologia;Exame;56449;2;16
+A00659;2025-06-24;B00873;Vida+ Savassi;Ginecologia;Terapia;20243;5;11
+A00660;2026-04-08;B00727;Vida+ Setor Bueno;Ginecologia;Consulta;12619;5;10
+A00661;2026-10-30;B01056;Vida+ Paulista;Oftalmologia;Consulta;31096;5;34
+A00662;2026-04-19;B01242;Vida+ Setor Campinas;Oftalmologia;Exame;36858;4;20
+A00663;2026-11-20;B01018;Vida+ ?guas Claras;Ginecologia;Consulta;25319;5;2
+A00664;2025-11-13;B00447;Vida+ Itaigara;Clínica Médica;Consulta;21776;5;8
+A00665;2026-10-30;B01373;Vida+ Setor Bueno;Fisioterapia;Terapia;17451;4;35
+A00666;2025-07-17;B00648;Vida+ Asa Sul;Clínica Médica;Exame;36039;4;15
+A00667;2025-07-15;B00405;Vida+ ?guas Claras;Neurologia;Consulta;12273;5;16
+A00668;2025-12-15;B00267;Vida+ ?guas Claras;Clínica Médica;Exame;49498;4;30
+A00669;2026-02-07;B00646;Vida+ Paulista;Ortopedia;Terapia;17337;4;26
+A00670;2025-05-02;B00584;Vida+ Vila Mariana;Ortopedia;Consulta;17249;5;7
+A00671;2025-09-09;B00549;Vida+ Vila Mariana;Fisioterapia;Terapia;11197;4;24
+A00672;2026-08-23;B00498;Vida+ ?guas Claras;Oftalmologia;Terapia;15890;5;39
+A00673;2025-06-02;B00076;Vida+ Asa Sul;Ginecologia;Consulta;14270;4;7
+A00674;2025-09-29;B00739;Vida+ Itaigara;Fisioterapia;Terapia;22787;3;6
+A00675;2025-09-13;B01358;Vida+ Setor Bueno;Ortopedia;Exame;35223;5;31
+A00676;2025-11-29;B00061;Vida+ Vila Mariana;Ginecologia;Internação;395772;3;34
+A00677;2026-07-09;B01330;Vida+ Paulista;Clínica Médica;Terapia;15834;4;16
+A00678;2025-09-12;B01375;Vida+ Asa Sul;Neurologia;Exame;29145;4;37
+A00679;2025-02-22;B00259;Vida+ Setor Campinas;Pediatria;Exame;48224;4;19
+A00680;2026-07-06;B01241;Vida+ Itaigara;Pediatria;Exame;21228;3;16
+A00681;2026-08-14;B01231;Vida+ Asa Sul;Neurologia;Terapia;20853;4;1
+A00682;2025-09-08;B00820;Vida+ Setor Campinas;Ortopedia;Consulta;30960;4;37
+A00683;2025-07-08;B00307;Vida+ Asa Sul;Fisioterapia;Consulta;19490;4;0
+A00684;2026-09-13;B00077;Vida+ Setor Campinas;Fisioterapia;Consulta;12475;5;38
+A00685;2025-06-26;B00080;Vida+ Asa Sul;Pediatria;Exame;41289;4;12
+A00686;2026-03-23;B01228;Vida+ Vila Mariana;Ortopedia;Consulta;30247;4;29
+A00687;2025-07-18;B00487;Vida+ Paulista;Cardiologia;Exame;50216;3;36
+A00688;2026-09-17;B00301;Vida+ Setor Bueno;Clínica Médica;Exame;56455;4;19
+A00689;2026-03-04;B00087;Vida+ Asa Sul;Ortopedia;Consulta;29689;4;26
+A00690;2025-10-14;B00373;Vida+ Vila Mariana;Clínica Médica;Consulta;18311;5;12
+A00691;2026-07-03;B00912;Vida+ Savassi;Ortopedia;Exame;11541;3;6
+A00692;2025-01-27;B00163;Vida+ Savassi;Ginecologia;Exame;63634;5;36
+A00693;2026-03-06;B00749;Vida+ ?guas Claras;Ortopedia;Consulta;26813;4;16
+A00694;2026-03-03;B00040;Vida+ Setor Campinas;Neurologia;Internação;772755;5;10
+A00695;2025-12-17;B00363;Vida+ ?guas Claras;Fisioterapia;Internação;523621;5;27
+A00696;2026-07-15;B01099;Vida+ Itaigara;Clínica Médica;Consulta;20830;5;27
+A00697;2025-11-22;B00981;Vida+ Vila Mariana;Fisioterapia;Consulta;27508;2;17
+A00698;2026-09-22;B01053;Vida+ Vila Mariana;Ortopedia;Consulta;22915;3;20
+A00699;2025-05-20;B01050;Vida+ Savassi;Ginecologia;Exame;47159;3;25
+A00700;2025-05-03;B00897;Vida+ Asa Sul;Clínica Médica;Consulta;18832;5;2
+A00701;2026-03-11;B00069;Vida+ ?guas Claras;Ginecologia;Exame;49532;4;20
+A00702;2025-03-18;B01314;Vida+ Setor Campinas;Ginecologia;Exame;25420;4;34
+A00703;2026-10-14;B00132;Vida+ Savassi;Fisioterapia;Internação;932549;3;4
+A00704;2025-09-26;B00274;Vida+ ?guas Claras;Pediatria;Consulta;31659;5;10
+A00705;2025-01-19;B00174;Vida+ Setor Bueno;Neurologia;Internação;902904;4;0
+A00706;2026-04-28;B00003;Vida+ Setor Campinas;Fisioterapia;Exame;57716;3;6
+A00707;2026-10-27;B00212;Vida+ Asa Sul;Fisioterapia;Consulta;28540;2;9
+A00708;2026-07-16;B01186;Vida+ ?guas Claras;Fisioterapia;Consulta;23942;4;6
+A00709;2026-02-27;B00171;Vida+ Asa Sul;Oftalmologia;Terapia;25591;3;37
+A00710;2025-01-01;B00105;Vida+ Vila Mariana;Clínica Médica;Exame;54468;4;29
+A00711;2025-06-30;B00025;Vida+ ?guas Claras;Clínica Médica;Consulta;14971;5;22
+A00712;2026-10-04;B00471;Vida+ Savassi;Clínica Médica;Consulta;13638;5;6
+A00713;2026-04-27;B00747;Vida+ Vila Mariana;Neurologia;Terapia;20374;5;26
+A00714;2025-12-08;B01311;Vida+ Paulista;Ginecologia;Internação;639846;5;39
+A00715;2025-09-18;B00343;Vida+ ?guas Claras;Ortopedia;Exame;29863;5;24
+A00716;2026-11-17;B01329;Vida+ Savassi;Clínica Médica;Exame;24032;4;4
+A00717;2025-08-05;B00903;Vida+ Itaigara;Clínica Médica;Exame;61645;5;34
+A00718;2025-07-12;B00489;Vida+ Vila Mariana;Pediatria;Consulta;29367;5;31
+A00719;2026-08-11;B01246;Vida+ Vila Mariana;Ginecologia;Consulta;22671;5;36
+A00720;2025-01-05;B01086;Vida+ ?guas Claras;Oftalmologia;Exame;36295;3;31
+A00721;2026-11-05;B00096;Vida+ ?guas Claras;Neurologia;Consulta;24307;4;20
+A00722;2026-08-26;B01254;Vida+ Asa Sul;Clínica Médica;Consulta;16228;5;13
+A00723;2025-10-18;B00093;Vida+ ?guas Claras;Fisioterapia;Consulta;17109;4;22
+A00724;2026-03-24;B00429;Vida+ Savassi;Neurologia;Exame;29311;4;5
+A00725;2026-08-29;B00224;Vida+ Setor Bueno;Cardiologia;Consulta;13810;5;36
+A00726;2025-03-14;B01095;Vida+ Itaigara;Ginecologia;Exame;46613;5;24
+A00727;2025-11-26;B01222;Vida+ Paulista;Ortopedia;Exame;12353;4;23
+A00728;2026-11-13;B00430;Vida+ Asa Sul;Fisioterapia;Consulta;26464;3;10
+A00729;2026-06-29;B00018;Vida+ Asa Sul;Ortopedia;Terapia;12364;5;10
+A00730;2026-05-23;B01358;Vida+ Savassi;Clínica Médica;Consulta;18698;4;21
+A00731;2026-08-12;B01059;Vida+ Vila Mariana;Cardiologia;Consulta;26365;3;2
+A00732;2025-10-16;B00964;Vida+ Itaigara;Neurologia;Exame;33470;4;11
+A00733;2026-04-12;B00213;Vida+ Vila Mariana;Neurologia;Exame;46884;5;35
+A00734;2026-03-17;B00161;Vida+ Vila Mariana;Ortopedia;Consulta;21980;4;32
+A00735;2025-05-28;B01273;Vida+ Savassi;Ginecologia;Consulta;20920;5;17
+A00736;2026-06-15;B01330;Vida+ Vila Mariana;Fisioterapia;Terapia;25051;4;11
+A00737;2026-04-08;B00604;Vida+ Setor Bueno;Pediatria;Exame;23825;3;24
+A00738;2026-08-19;B00437;Vida+ Setor Campinas;Clínica Médica;Terapia;21060;5;17
+A00739;2025-12-07;B01359;Vida+ Setor Bueno;Pediatria;Exame;22316;5;20
+A00740;2025-06-06;B00571;Vida+ Itaigara;Neurologia;Consulta;21570;4;28
+A00741;2026-02-21;B00244;Vida+ Setor Bueno;Oftalmologia;Exame;31346;5;5
+A00742;2025-09-03;B00128;Vida+ Vila Mariana;Clínica Médica;Consulta;25144;4;10
+A00743;2025-11-20;B00476;Vida+ Setor Bueno;Ginecologia;Consulta;12702;5;17
+A00744;2025-09-05;B00509;Vida+ Asa Sul;Pediatria;Terapia;23391;5;7
+A00745;2026-10-29;B01008;Vida+ Setor Bueno;Ginecologia;Terapia;20171;3;11
+A00746;2025-12-27;B00857;Vida+ Paulista;Cardiologia;Internação;1175776;3;25
+A00747;2025-01-15;B01007;Vida+ Savassi;Fisioterapia;Consulta;22791;5;36
+A00748;2025-11-23;B00612;Vida+ ?guas Claras;Oftalmologia;Consulta;22271;4;14
+A00749;2025-10-31;B00164;Vida+ Asa Sul;Ortopedia;Consulta;24569;5;20
+A00750;2025-03-19;B00351;Vida+ Setor Campinas;Ginecologia;Consulta;23679;5;12
+A00751;2025-10-07;B00799;Vida+ Itaigara;Ortopedia;Terapia;18589;5;39
+A00752;2025-10-21;B00920;Vida+ Asa Sul;Oftalmologia;Internação;452609;4;26
+A00753;2025-06-21;B01264;Vida+ Vila Mariana;Cardiologia;Internação;1167789;5;6
+A00754;2025-01-18;B00426;Vida+ Setor Campinas;Ginecologia;Exame;37808;5;5
+A00755;2026-05-08;B01117;Vida+ Setor Campinas;Ortopedia;Consulta;20549;4;26
+A00756;2026-04-28;B00295;Vida+ Vila Mariana;Ginecologia;Consulta;31631;5;5
+A00757;2026-05-10;B00920;Vida+ Paulista;Neurologia;Exame;32944;3;29
+A00758;2026-11-13;B01100;Vida+ Paulista;Pediatria;Consulta;17319;5;32
+A00759;2026-10-14;B00755;Vida+ Vila Mariana;Pediatria;Exame;27501;4;7
+A00760;2026-04-09;B01024;Vida+ Asa Sul;Clínica Médica;Exame;22517;4;21
+A00761;2026-04-27;B00448;Vida+ Asa Sul;Ortopedia;Exame;52229;4;25
+A00762;2025-06-24;B01128;Vida+ ?guas Claras;Fisioterapia;Internação;1313514;2;28
+A00763;2025-02-12;B00313;Vida+ ?guas Claras;Oftalmologia;Exame;27251;5;20
+A00764;2025-08-17;B01186;Vida+ Vila Mariana;Fisioterapia;Exame;45006;4;4
+A00765;2026-07-26;B01101;Vida+ Setor Bueno;Oftalmologia;Consulta;27774;4;31
+A00766;2026-10-23;B00943;Vida+ Paulista;Ginecologia;Consulta;28828;5;13
+A00767;2025-11-01;B00571;Vida+ Itaigara;Ginecologia;Exame;36469;4;7
+A00768;2025-03-14;B00334;Vida+ Itaigara;Oftalmologia;Consulta;19044;4;27
+A00769;2026-11-07;B00867;Vida+ Savassi;Pediatria;Consulta;25547;4;12
+A00770;2026-11-25;B00572;Vida+ Savassi;Ginecologia;Internação;587537;4;0
+A00771;2025-11-27;B00423;Vida+ Asa Sul;Cardiologia;Exame;15340;5;9
+A00772;2026-08-13;B01048;Vida+ Asa Sul;Cardiologia;Terapia;13861;5;19
+A00773;2026-01-20;B00295;Vida+ Paulista;Pediatria;Internação;678556;4;2
+A00774;2026-07-16;B00156;Vida+ Asa Sul;Clínica Médica;Terapia;25146;4;8
+A00775;2025-07-22;B00668;Vida+ Setor Campinas;Fisioterapia;Consulta;12423;5;17
+A00776;2026-04-17;B00146;Vida+ ?guas Claras;Ginecologia;Consulta;19316;4;24
+A00777;2026-08-19;B01368;Vida+ Itaigara;Oftalmologia;Consulta;31214;4;13
+A00778;2026-01-12;B00053;Vida+ ?guas Claras;Oftalmologia;Exame;59103;4;25
+A00779;2026-10-09;B00170;Vida+ Vila Mariana;Cardiologia;Consulta;18007;4;35
+A00780;2025-03-18;B01146;Vida+ Paulista;Oftalmologia;Internação;1335106;5;5
+A00781;2026-01-11;B00294;Vida+ Asa Sul;Fisioterapia;Internação;1281526;5;25
+A00782;2025-03-18;B00808;Vida+ ?guas Claras;Cardiologia;Exame;57798;5;28
+A00783;2026-01-19;B01007;Vida+ Itaigara;Neurologia;Consulta;18393;2;8
+A00784;2026-11-12;B00278;Vida+ Vila Mariana;Ginecologia;Exame;51606;5;18
+A00785;2026-07-15;B00290;Vida+ Itaigara;Clínica Médica;Consulta;15771;5;27
+A00786;2025-04-04;B00346;Vida+ Itaigara;Neurologia;Consulta;12192;5;23
+A00787;2026-03-23;B00479;Vida+ Itaigara;Clínica Médica;Terapia;19213;3;31
+A00788;2026-07-19;B00080;Vida+ ?guas Claras;Ortopedia;Consulta;19071;5;23
+A00789;2025-01-28;B00579;Vida+ Vila Mariana;Neurologia;Consulta;13770;5;26
+A00790;2025-11-29;B00620;Vida+ Setor Campinas;Clínica Médica;Terapia;11381;5;3
+A00791;2025-04-27;B00418;Vida+ Itaigara;Pediatria;Terapia;14191;4;14
+A00792;2025-08-08;B01231;Vida+ Setor Campinas;Ortopedia;Consulta;29849;4;16
+A00793;2025-09-02;B00595;Vida+ Savassi;Cardiologia;Consulta;27360;3;30
+A00794;2025-07-28;B01030;Vida+ Setor Bueno;Pediatria;Exame;10247;4;34
+A00795;2025-06-16;B01266;Vida+ Asa Sul;Cardiologia;Exame;40968;5;12
+A00796;2025-07-12;B00240;Vida+ Setor Bueno;Clínica Médica;Consulta;22262;3;8
+A00797;2026-07-30;B00424;Vida+ Setor Bueno;Fisioterapia;Consulta;31182;4;17
+A00798;2026-02-13;B01002;Vida+ Asa Sul;Neurologia;Internação;1370655;5;27
+A00799;2026-05-11;B00175;Vida+ Asa Sul;Pediatria;Consulta;25815;5;3
+A00800;2026-06-03;B00982;Vida+ Itaigara;Clínica Médica;Consulta;18421;5;4
+A00801;2025-06-12;B00047;Vida+ Paulista;Neurologia;Exame;62303;4;14
+A00802;2026-05-20;B00157;Vida+ Itaigara;Fisioterapia;Consulta;27398;4;33
+A00803;2025-12-22;B00315;Vida+ ?guas Claras;Fisioterapia;Exame;16665;3;15
+A00804;2025-05-01;B00808;Vida+ Asa Sul;Pediatria;Exame;45741;5;20
+A00805;2026-10-30;B01376;Vida+ Asa Sul;Oftalmologia;Consulta;27410;5;17
+A00806;2025-02-01;B00385;Vida+ Setor Campinas;Pediatria;Internação;347678;4;18
+A00807;2026-09-01;B01245;Vida+ Itaigara;Ginecologia;Consulta;30279;5;38
+A00808;2026-09-12;B00503;Vida+ Savassi;Pediatria;Consulta;16364;4;1
+A00809;2026-11-29;B00652;Vida+ Asa Sul;Clínica Médica;Consulta;23599;5;2
+A00810;2026-07-27;B00862;Vida+ Paulista;Pediatria;Exame;18408;4;33
+A00811;2026-02-20;B00692;Vida+ Vila Mariana;Neurologia;Exame;24262;5;27
+A00812;2026-10-01;B01334;Vida+ Savassi;Pediatria;Exame;34682;5;0
+A00813;2025-07-10;B00292;Vida+ ?guas Claras;Ortopedia;Exame;47096;5;13
+A00814;2025-11-20;B00231;Vida+ Paulista;Cardiologia;Consulta;29883;5;31
+A00815;2025-11-15;B01064;Vida+ Savassi;Pediatria;Terapia;16853;4;36
+A00816;2026-05-16;B00401;Vida+ Setor Campinas;Pediatria;Exame;16286;4;0
+A00817;2025-08-30;B00843;Vida+ Itaigara;Fisioterapia;Consulta;19281;4;16
+A00818;2026-06-14;B00883;Vida+ Vila Mariana;Neurologia;Exame;13601;4;30
+A00819;2026-02-14;B00467;Vida+ Setor Bueno;Fisioterapia;Consulta;18658;5;23
+A00820;2025-02-08;B00250;Vida+ Itaigara;Oftalmologia;Exame;37262;1;4
+A00821;2025-10-03;B00519;Vida+ Setor Bueno;Oftalmologia;Exame;33046;4;28
+A00822;2026-01-24;B00141;Vida+ Setor Bueno;Ginecologia;Exame;38723;3;12
+A00823;2025-07-23;B00769;Vida+ Setor Bueno;Cardiologia;Terapia;18262;3;29
+A00824;2025-12-07;B00700;Vida+ ?guas Claras;Neurologia;Consulta;19581;4;10
+A00825;2026-05-28;B00506;Vida+ Setor Campinas;Neurologia;Exame;60719;5;38
+A00826;2026-05-27;B00926;Vida+ Setor Bueno;Neurologia;Terapia;22911;3;35
+A00827;2026-10-10;B00645;Vida+ Itaigara;Oftalmologia;Exame;56313;4;16
+A00828;2025-01-10;B00473;Vida+ Asa Sul;Cardiologia;Consulta;13854;5;25
+A00829;2026-05-24;B00307;Vida+ Paulista;Ginecologia;Consulta;27997;4;10
+A00830;2025-04-12;B01335;Vida+ Vila Mariana;Pediatria;Consulta;19811;4;21
+A00831;2025-02-26;B01190;Vida+ ?guas Claras;Fisioterapia;Exame;9224;5;7
+A00832;2026-09-12;B01175;Vida+ Setor Bueno;Ginecologia;Consulta;25659;5;1
+A00833;2025-07-13;B00844;Vida+ Itaigara;Clínica Médica;Consulta;16810;5;25
+A00834;2025-07-13;B00971;Vida+ Vila Mariana;Clínica Médica;Exame;8888;4;32
+A00835;2025-12-05;B01354;Vida+ ?guas Claras;Cardiologia;Terapia;14878;3;38
+A00836;2026-09-20;B00793;Vida+ Setor Campinas;Oftalmologia;Consulta;17873;5;39
+A00837;2026-05-03;B00725;Vida+ Setor Campinas;Ortopedia;Exame;35055;3;0
+A00838;2026-03-01;B00137;Vida+ Vila Mariana;Pediatria;Consulta;17418;4;26
+A00839;2025-11-23;B01199;Vida+ Savassi;Pediatria;Consulta;18260;3;16
+A00840;2025-08-22;B00333;Vida+ Setor Campinas;Neurologia;Consulta;30188;4;19
+A00841;2025-02-17;B00109;Vida+ Setor Bueno;Fisioterapia;Consulta;12255;5;37
+A00842;2026-09-30;B00582;Vida+ ?guas Claras;Fisioterapia;Consulta;20100;3;29
+A00843;2025-10-05;B01160;Vida+ Itaigara;Neurologia;Consulta;13797;5;11
+A00844;2026-10-15;B00503;Vida+ ?guas Claras;Oftalmologia;Exame;52110;5;35
+A00845;2025-07-26;B01311;Vida+ Paulista;Fisioterapia;Terapia;12703;4;18
+A00846;2026-02-20;B01349;Vida+ Vila Mariana;Cardiologia;Consulta;25190;2;5
+A00847;2026-01-23;B00561;Vida+ Vila Mariana;Fisioterapia;Terapia;11533;3;20
+A00848;2025-03-08;B01075;Vida+ Vila Mariana;Clínica Médica;Consulta;25502;4;23
+A00849;2025-01-03;B00999;Vida+ Setor Bueno;Cardiologia;Consulta;31776;3;12
+A00850;2025-09-18;B00782;Vida+ Setor Bueno;Cardiologia;Consulta;31987;5;9
+A00851;2026-04-14;B00744;Vida+ Itaigara;Ortopedia;Exame;49692;4;36
+A00852;2026-11-18;B01058;Vida+ ?guas Claras;Ortopedia;Consulta;16823;5;26
+A00853;2026-07-27;B01382;Vida+ Vila Mariana;Fisioterapia;Terapia;10075;4;22
+A00854;2025-05-31;B00698;Vida+ Paulista;Ortopedia;Consulta;18686;3;3
+A00855;2026-07-23;B00064;Vida+ Savassi;Ortopedia;Exame;31152;5;23
+A00856;2026-11-13;B00832;Vida+ Setor Campinas;Clínica Médica;Exame;16458;4;36
+A00857;2026-07-17;B00441;Vida+ ?guas Claras;Fisioterapia;Internação;350758;4;30
+A00858;2025-05-17;B00223;Vida+ Asa Sul;Clínica Médica;Exame;18767;5;18
+A00859;2026-08-31;B00044;Vida+ Vila Mariana;Clínica Médica;Internação;1188031;4;31
+A00860;2026-06-09;B00854;Vida+ Setor Campinas;Pediatria;Exame;17360;4;33
+A00861;2025-02-05;B01169;Vida+ Paulista;Neurologia;Exame;36762;5;26
+A00862;2026-05-19;B00624;Vida+ Vila Mariana;Ginecologia;Exame;61230;3;16
+A00863;2026-05-02;B00587;Vida+ Itaigara;Oftalmologia;Consulta;19899;4;17
+A00864;2026-11-25;B00566;Vida+ Setor Bueno;Ortopedia;Consulta;22042;4;23
+A00865;2026-08-15;B00717;Vida+ Asa Sul;Clínica Médica;Exame;19048;4;5
+A00866;2025-07-10;B00896;Vida+ Savassi;Ginecologia;Consulta;24229;5;2
+A00867;2026-02-03;B01359;Vida+ Itaigara;Oftalmologia;Consulta;15436;5;38
+A00868;2025-01-11;B01253;Vida+ Asa Sul;Fisioterapia;Consulta;27069;5;31
+A00869;2026-01-26;B00466;Vida+ ?guas Claras;Cardiologia;Consulta;20653;4;25
+A00870;2026-02-14;B00981;Vida+ ?guas Claras;Cardiologia;Consulta;14502;5;8
+A00871;2026-08-12;B01216;Vida+ Asa Sul;Clínica Médica;Exame;49046;4;33
+A00872;2026-02-22;B01230;Vida+ Paulista;Pediatria;Consulta;14720;4;8
+A00873;2025-06-03;B01092;Vida+ ?guas Claras;Ginecologia;Consulta;15186;5;20
+A00874;2025-08-13;B01019;Vida+ Savassi;Ortopedia;Consulta;18740;5;4
+A00875;2025-08-23;B00966;Vida+ Asa Sul;Clínica Médica;Consulta;22864;5;5
+A00876;2025-02-04;B00419;Vida+ Vila Mariana;Clínica Médica;Consulta;17341;3;35
+A00877;2025-05-07;B01295;Vida+ Paulista;Neurologia;Consulta;19342;5;38
+A00878;2026-10-24;B00998;Vida+ Asa Sul;Neurologia;Consulta;21294;4;23
+A00879;2026-10-20;B01283;Vida+ ?guas Claras;Cardiologia;Internação;814820;4;26
+A00880;2026-10-31;B01286;Vida+ Setor Campinas;Neurologia;Exame;29063;5;12
+A00881;2025-05-28;B00197;Vida+ ?guas Claras;Fisioterapia;Exame;45944;4;8
+A00882;2025-06-11;B00892;Vida+ Itaigara;Clínica Médica;Exame;26422;5;25
+A00883;2026-10-26;B01234;Vida+ Setor Campinas;Oftalmologia;Consulta;24334;4;38
+A00884;2026-07-24;B00438;Vida+ Asa Sul;Pediatria;Exame;42384;5;24
+A00885;2026-11-25;B01377;Vida+ Paulista;Pediatria;Terapia;11284;4;9
+A00886;2026-06-07;B00767;Vida+ Setor Campinas;Oftalmologia;Consulta;27957;5;27
+A00887;2025-05-11;B00680;Vida+ Asa Sul;Ginecologia;Exame;32846;5;29
+A00888;2026-10-16;B01375;Vida+ Asa Sul;Ginecologia;Exame;44835;4;11
+A00889;2025-04-06;B00610;Vida+ Setor Campinas;Pediatria;Consulta;14846;5;28
+A00890;2025-01-01;B00474;Vida+ ?guas Claras;Ortopedia;Consulta;18208;5;15
+A00891;2025-11-30;B00722;Vida+ Setor Campinas;Pediatria;Consulta;30150;4;8
+A00892;2026-03-01;B00467;Vida+ Itaigara;Oftalmologia;Exame;60266;4;8
+A00893;2025-11-25;B00586;Vida+ Setor Campinas;Oftalmologia;Exame;32822;5;14
+A00894;2025-03-01;B01052;Vida+ Vila Mariana;Pediatria;Consulta;12626;3;34
+A00895;2025-05-30;B00958;Vida+ Paulista;Ginecologia;Consulta;25429;4;29
+A00896;2026-02-04;B01346;Vida+ Vila Mariana;Pediatria;Consulta;26396;5;6
+A00897;2025-10-19;B01035;Vida+ Vila Mariana;Neurologia;Exame;40163;5;2
+A00898;2025-01-06;B00197;Vida+ Setor Bueno;Clínica Médica;Exame;42382;4;20
+A00899;2025-01-24;B00906;Vida+ Paulista;Ortopedia;Consulta;20267;4;30
+A00900;2026-07-26;B01170;Vida+ Paulista;Fisioterapia;Exame;37303;5;25
+A00901;2026-05-11;B00883;Vida+ Asa Sul;Clínica Médica;Consulta;23989;4;36
+A00902;2026-11-04;B01356;Vida+ ?guas Claras;Cardiologia;Consulta;12289;4;19
+A00903;2025-10-06;B00858;Vida+ Setor Campinas;Neurologia;Consulta;17098;4;8
+A00904;2025-08-28;B01106;Vida+ Vila Mariana;Clínica Médica;Terapia;21907;5;37
+A00905;2026-05-29;B01173;Vida+ Asa Sul;Oftalmologia;Consulta;19779;4;39
+A00906;2026-03-30;B01111;Vida+ Itaigara;Fisioterapia;Exame;33224;5;36
+A00907;2025-08-31;B00912;Vida+ Itaigara;Pediatria;Exame;54471;4;24
+A00908;2025-11-23;B01268;Vida+ Paulista;Clínica Médica;Consulta;19901;5;2
+A00909;2026-06-08;B01169;Vida+ Setor Campinas;Neurologia;Consulta;19865;5;25
+A00910;2025-08-16;B00611;Vida+ Paulista;Oftalmologia;Consulta;17022;4;13
+A00911;2025-07-11;B00210;Vida+ ?guas Claras;Ginecologia;Terapia;10515;4;18
+A00912;2026-07-14;B00093;Vida+ Paulista;Oftalmologia;Consulta;29355;4;11
+A00913;2025-11-03;B01204;Vida+ Asa Sul;Pediatria;Consulta;21538;4;11
+A00914;2026-08-20;B00251;Vida+ Setor Bueno;Ginecologia;Consulta;13621;3;32
+A00915;2025-09-01;B01177;Vida+ Setor Campinas;Oftalmologia;Consulta;31580;5;16
+A00916;2025-03-13;B01308;Vida+ Asa Sul;Clínica Médica;Exame;52906;4;12
+A00917;2025-08-09;B00444;Vida+ ?guas Claras;Ortopedia;Exame;56170;4;28
+A00918;2025-04-13;B00458;Vida+ ?guas Claras;Oftalmologia;Consulta;26984;5;1
+A00919;2026-05-09;B00396;Vida+ Asa Sul;Cardiologia;Exame;64516;5;2
+A00920;2025-12-29;B00954;Vida+ Setor Bueno;Cardiologia;Internação;1300567;5;15
+A00921;2025-04-03;B01225;Vida+ Itaigara;Cardiologia;Terapia;13035;4;31
+A00922;2025-12-31;B00689;Vida+ Setor Bueno;Cardiologia;Consulta;25436;5;23
+A00923;2026-08-14;B00844;Vida+ Vila Mariana;Cardiologia;Internação;841866;5;19
+A00924;2026-07-04;B00024;Vida+ Itaigara;Ortopedia;Exame;42054;4;6
+A00925;2026-07-26;B00749;Vida+ Asa Sul;Fisioterapia;Internação;1308618;5;24
+A00926;2026-08-29;B00451;Vida+ Paulista;Ortopedia;Consulta;13484;3;23
+A00927;2025-05-19;B00087;Vida+ Itaigara;Clínica Médica;Consulta;25314;5;33
+A00928;2026-11-24;B00150;Vida+ Vila Mariana;Fisioterapia;Consulta;19264;5;15
+A00929;2025-09-19;B01108;Vida+ Asa Sul;Ginecologia;Exame;30767;2;36
+A00930;2025-07-05;B00849;Vida+ Savassi;Clínica Médica;Terapia;20394;5;39
+A00931;2026-01-15;B00151;Vida+ Setor Campinas;Oftalmologia;Exame;35952;3;4
+A00932;2025-02-19;B01318;Vida+ Setor Bueno;Cardiologia;Exame;59255;5;5
+A00933;2026-10-23;B00472;Vida+ Paulista;Pediatria;Exame;11379;4;23
+A00934;2026-05-23;B01190;Vida+ Savassi;Clínica Médica;Exame;32463;3;4
+A00935;2026-11-10;B00699;Vida+ Setor Campinas;Cardiologia;Consulta;28916;5;28
+A00936;2026-08-08;B00829;Vida+ Asa Sul;Neurologia;Exame;28480;4;3
+A00937;2025-02-20;B00445;Vida+ Setor Campinas;Clínica Médica;Consulta;22377;4;10
+A00938;2026-07-25;B00028;Vida+ Itaigara;Neurologia;Consulta;26943;5;33
+A00939;2025-03-19;B01252;Vida+ Vila Mariana;Cardiologia;Internação;567452;5;22
+A00940;2026-03-12;B01155;Vida+ ?guas Claras;Neurologia;Consulta;17609;5;1
+A00941;2026-08-28;B01393;Vida+ ?guas Claras;Clínica Médica;Consulta;20279;3;37
+A00942;2026-02-12;B00886;Vida+ Paulista;Oftalmologia;Consulta;23429;2;10
+A00943;2025-10-08;B00161;Vida+ Itaigara;Ortopedia;Exame;45913;5;11
+A00944;2026-10-29;B00908;Vida+ Setor Campinas;Ortopedia;Consulta;18323;3;30
+A00945;2026-04-11;B00832;Vida+ Setor Campinas;Cardiologia;Exame;58053;5;7
+A00946;2025-10-20;B01015;Vida+ Savassi;Ginecologia;Consulta;14469;5;26
+A00947;2026-06-16;B00656;Vida+ Asa Sul;Ortopedia;Consulta;31321;5;15
+A00948;2026-04-02;B00795;Vida+ Setor Bueno;Cardiologia;Exame;51237;4;30
+A00949;2026-03-22;B00017;Vida+ Paulista;Neurologia;Exame;42015;3;32
+A00950;2026-07-16;B01218;Vida+ Setor Campinas;Fisioterapia;Consulta;25009;3;14
+A00951;2026-05-25;B01006;Vida+ Itaigara;Clínica Médica;Consulta;15162;5;32
+A00952;2025-05-16;B00423;Vida+ Setor Bueno;Ortopedia;Exame;26370;4;38
+A00953;2025-12-16;B00800;Vida+ Asa Sul;Clínica Médica;Consulta;22419;5;20
+A00954;2026-09-07;B00800;Vida+ Setor Bueno;Fisioterapia;Exame;18245;4;33
+A00955;2025-06-03;B00017;Vida+ ?guas Claras;Pediatria;Consulta;18609;5;7
+A00956;2025-10-06;B00761;Vida+ Setor Campinas;Clínica Médica;Consulta;18587;5;24
+A00957;2025-06-02;B00497;Vida+ Savassi;Ortopedia;Consulta;26512;5;0
+A00958;2025-05-31;B01186;Vida+ Itaigara;Neurologia;Consulta;29782;4;4
+A00959;2026-10-19;B00154;Vida+ Itaigara;Clínica Médica;Internação;1184339;4;31
+A00960;2025-09-29;B00404;Vida+ Vila Mariana;Fisioterapia;Exame;41729;4;27
+A00961;2025-06-02;B00198;Vida+ Setor Bueno;Ginecologia;Consulta;30611;3;3
+A00962;2026-08-03;B01396;Vida+ Setor Bueno;Cardiologia;Exame;45229;5;32
+A00963;2025-06-04;B00637;Vida+ Savassi;Ginecologia;Exame;27596;4;30
+A00964;2026-03-22;B00445;Vida+ ?guas Claras;Oftalmologia;Exame;36724;4;11
+A00965;2025-12-22;B00262;Vida+ Setor Campinas;Pediatria;Terapia;22275;4;20
+A00966;2025-07-20;B01012;Vida+ Savassi;Oftalmologia;Exame;25716;5;5
+A00967;2025-12-01;B00240;Vida+ Setor Bueno;Fisioterapia;Consulta;31399;5;30
+A00968;2025-12-06;B00095;Vida+ Paulista;Neurologia;Exame;27175;4;29
+A00969;2026-04-29;B00326;Vida+ Asa Sul;Neurologia;Consulta;20827;4;15
+A00970;2025-02-15;B01091;Vida+ Savassi;Fisioterapia;Consulta;17984;5;33
+A00971;2026-11-13;B00265;Vida+ Asa Sul;Fisioterapia;Consulta;18268;3;33
+A00972;2026-02-04;B01138;Vida+ ?guas Claras;Pediatria;Consulta;14054;5;28
+A00973;2025-04-08;B01345;Vida+ Asa Sul;Fisioterapia;Consulta;28827;5;37
+A00974;2025-09-27;B00451;Vida+ Asa Sul;Cardiologia;Consulta;12304;4;11
+A00975;2025-05-26;B01211;Vida+ Setor Campinas;Neurologia;Consulta;19050;4;10
+A00976;2025-03-12;B01219;Vida+ Vila Mariana;Cardiologia;Consulta;28215;5;14
+A00977;2025-09-06;B00567;Vida+ Vila Mariana;Ortopedia;Consulta;24444;5;18
+A00978;2025-02-16;B00422;Vida+ Itaigara;Pediatria;Consulta;17889;5;19
+A00979;2026-07-10;B00729;Vida+ Setor Campinas;Cardiologia;Exame;49818;4;3
+A00980;2026-06-09;B00827;Vida+ Asa Sul;Ortopedia;Terapia;11849;5;6
+A00981;2025-08-11;B00935;Vida+ Setor Campinas;Pediatria;Exame;37353;4;11
+A00982;2025-08-04;B00440;Vida+ Setor Bueno;Ortopedia;Internação;467464;4;24
+A00983;2025-02-11;B00900;Vida+ Asa Sul;Neurologia;Consulta;21009;5;39
+A00984;2026-06-22;B00448;Vida+ Setor Campinas;Fisioterapia;Exame;25650;4;34
+A00985;2026-04-16;B00037;Vida+ Paulista;Ginecologia;Consulta;19699;5;39
+A00986;2025-01-13;B00008;Vida+ Vila Mariana;Ginecologia;Consulta;31247;3;34
+A00987;2025-06-08;B00247;Vida+ Savassi;Ortopedia;Exame;14892;5;8
+A00988;2026-03-02;B01101;Vida+ Savassi;Fisioterapia;Internação;902268;4;17
+A00989;2025-08-09;B01227;Vida+ Paulista;Pediatria;Consulta;29009;5;28
+A00990;2026-08-24;B00883;Vida+ Savassi;Clínica Médica;Consulta;30002;4;38
+A00991;2025-10-07;B01113;Vida+ ?guas Claras;Pediatria;Consulta;13890;4;26
+A00992;2025-12-15;B01068;Vida+ Itaigara;Cardiologia;Consulta;14249;4;12
+A00993;2026-03-20;B00720;Vida+ Setor Bueno;Ortopedia;Internação;1362896;3;1
+A00994;2025-08-29;B00958;Vida+ Setor Bueno;Fisioterapia;Consulta;27142;1;22
+A00995;2025-08-19;B00771;Vida+ Itaigara;Cardiologia;Exame;12740;4;13
+A00996;2026-01-06;B01132;Vida+ ?guas Claras;Neurologia;Consulta;15338;5;19
+A00997;2025-04-17;B00428;Vida+ Setor Campinas;Pediatria;Exame;59846;4;23
+A00998;2026-02-14;B00945;Vida+ Setor Campinas;Fisioterapia;Consulta;21524;4;8
+A00999;2026-03-12;B00148;Vida+ Paulista;Neurologia;Exame;13090;4;23
+A01000;2025-08-14;B01138;Vida+ Asa Sul;Neurologia;Exame;18211;5;34
+A01001;2026-09-15;B01243;Vida+ Asa Sul;Fisioterapia;Consulta;28990;3;34
+A01002;2025-03-18;B00168;Vida+ Paulista;Cardiologia;Consulta;18686;4;0
+A01003;2025-07-23;B00846;Vida+ Itaigara;Fisioterapia;Consulta;24369;5;10
+A01004;2025-01-14;B00179;Vida+ Asa Sul;Ginecologia;Exame;13543;5;31
+A01005;2025-09-14;B00943;Vida+ Asa Sul;Neurologia;Terapia;23427;5;26
+A01006;2025-04-02;B00702;Vida+ Vila Mariana;Pediatria;Exame;38227;5;15
+A01007;2026-08-10;B00781;Vida+ Vila Mariana;Pediatria;Exame;30064;3;1
+A01008;2025-05-02;B00093;Vida+ Savassi;Pediatria;Exame;34109;4;8
+A01009;2026-01-08;B01043;Vida+ Setor Campinas;Fisioterapia;Consulta;31618;5;36
+A01010;2026-04-26;B00213;Vida+ ?guas Claras;Oftalmologia;Exame;60155;4;7
+A01011;2026-05-16;B00957;Vida+ Asa Sul;Cardiologia;Exame;14590;4;27
+A01012;2026-04-23;B01385;Vida+ Vila Mariana;Pediatria;Consulta;24507;3;33
+A01013;2026-08-24;B00869;Vida+ ?guas Claras;Ginecologia;Consulta;22167;5;34
+A01014;2026-03-07;B00129;Vida+ Asa Sul;Oftalmologia;Exame;46392;4;37
+A01015;2026-05-06;B01211;Vida+ Itaigara;Pediatria;Exame;62086;5;39
+A01016;2025-10-06;B01017;Vida+ Asa Sul;Ortopedia;Consulta;19653;3;15
+A01017;2026-03-11;B00719;Vida+ Setor Campinas;Neurologia;Exame;49915;4;26
+A01018;2026-09-26;B00532;Vida+ Itaigara;Fisioterapia;Consulta;26891;4;33
+A01019;2025-09-02;B00564;Vida+ Vila Mariana;Neurologia;Internação;1247158;5;28
+A01020;2025-01-25;B00747;Vida+ Paulista;Fisioterapia;Consulta;21903;5;0
+A01021;2026-11-27;B01074;Vida+ Setor Campinas;Oftalmologia;Exame;58074;5;10
+A01022;2025-08-31;B00904;Vida+ ?guas Claras;Neurologia;Internação;900441;5;30
+A01023;2025-01-08;B00768;Vida+ Paulista;Pediatria;Exame;19327;4;36
+A01024;2025-07-11;B01244;Vida+ Setor Bueno;Pediatria;Exame;31203;4;39
+A01025;2025-10-11;B00060;Vida+ Vila Mariana;Pediatria;Exame;34140;2;32
+A01026;2025-12-27;B00003;Vida+ Setor Campinas;Pediatria;Consulta;15533;5;10
+A01027;2025-04-16;B00094;Vida+ Savassi;Ginecologia;Consulta;19219;4;21
+A01028;2026-03-19;B00422;Vida+ Paulista;Neurologia;Exame;60697;4;25
+A01029;2026-02-08;B00885;Vida+ Asa Sul;Pediatria;Consulta;16368;5;5
+A01030;2026-08-08;B01269;Vida+ Vila Mariana;Neurologia;Exame;14353;5;31
+A01031;2026-08-13;B00581;Vida+ Setor Bueno;Clínica Médica;Exame;57996;2;25
+A01032;2026-05-10;B01093;Vida+ Setor Bueno;Oftalmologia;Consulta;14299;4;20
+A01033;2026-04-18;B00975;Vida+ Vila Mariana;Pediatria;Exame;37547;5;34
+A01034;2025-03-31;B00540;Vida+ Itaigara;Pediatria;Consulta;29788;4;26
+A01035;2026-04-30;B01082;Vida+ Paulista;Oftalmologia;Consulta;12458;5;13
+A01036;2026-10-19;B00376;Vida+ Setor Campinas;Clínica Médica;Exame;18586;4;29
+A01037;2026-04-27;B00685;Vida+ Setor Campinas;Fisioterapia;Internação;347718;3;33
+A01038;2026-11-28;B00246;Vida+ Savassi;Ortopedia;Exame;21631;5;36
+A01039;2026-08-07;B00225;Vida+ Savassi;Pediatria;Internação;831022;4;23
+A01040;2025-11-01;B01377;Vida+ Setor Bueno;Pediatria;Exame;59825;4;16
+A01041;2025-01-10;B00685;Vida+ Asa Sul;Fisioterapia;Exame;40990;5;25
+A01042;2026-10-19;B00745;Vida+ Setor Bueno;Clínica Médica;Exame;54664;4;19
+A01043;2026-06-25;B00420;Vida+ Itaigara;Fisioterapia;Terapia;18494;4;38
+A01044;2025-08-22;B00521;Vida+ ?guas Claras;Fisioterapia;Internação;518634;5;13
+A01045;2026-11-26;B00015;Vida+ Itaigara;Neurologia;Consulta;24403;4;20
+A01046;2025-07-13;B00242;Vida+ Vila Mariana;Pediatria;Exame;53136;5;32
+A01047;2025-03-26;B00877;Vida+ Vila Mariana;Oftalmologia;Consulta;26922;4;10
+A01048;2025-10-01;B00086;Vida+ ?guas Claras;Pediatria;Consulta;12479;5;38
+A01049;2026-10-04;B00762;Vida+ Setor Campinas;Clínica Médica;Consulta;28894;5;6
+A01050;2025-02-25;B00255;Vida+ ?guas Claras;Ortopedia;Exame;19783;5;1
+A01051;2026-09-05;B01349;Vida+ Setor Campinas;Ginecologia;Consulta;15916;2;24
+A01052;2025-09-09;B00734;Vida+ Setor Campinas;Oftalmologia;Terapia;14235;1;9
+A01053;2026-10-21;B01215;Vida+ Setor Bueno;Oftalmologia;Consulta;17503;5;2
+A01054;2026-04-20;B00427;Vida+ Savassi;Clínica Médica;Consulta;14349;5;25
+A01055;2025-04-06;B01144;Vida+ ?guas Claras;Clínica Médica;Consulta;12439;3;3
+A01056;2025-05-24;B00080;Vida+ Setor Campinas;Ortopedia;Terapia;22923;2;21
+A01057;2025-02-03;B01161;Vida+ Paulista;Clínica Médica;Consulta;30190;4;21
+A01058;2025-08-11;B01058;Vida+ ?guas Claras;Fisioterapia;Exame;51119;4;17
+A01059;2026-06-23;B00308;Vida+ Itaigara;Oftalmologia;Consulta;24761;4;21
+A01060;2025-03-28;B01098;Vida+ Savassi;Fisioterapia;Consulta;14906;5;30
+A01061;2026-03-24;B00563;Vida+ Savassi;Oftalmologia;Internação;1252242;3;13
+A01062;2026-01-09;B01325;Vida+ Vila Mariana;Ginecologia;Internação;1146885;5;26
+A01063;2025-12-13;B01212;Vida+ Asa Sul;Pediatria;Consulta;13072;4;23
+A01064;2026-09-28;B00673;Vida+ Itaigara;Neurologia;Exame;50279;4;4
+A01065;2025-01-16;B00603;Vida+ Itaigara;Cardiologia;Exame;58432;5;29
+A01066;2025-05-20;B01341;Vida+ Itaigara;Neurologia;Exame;31211;4;9
+A01067;2026-03-31;B00846;Vida+ ?guas Claras;Oftalmologia;Consulta;27677;5;31
+A01068;2026-01-13;B00682;Vida+ Setor Bueno;Clínica Médica;Terapia;18124;5;26
+A01069;2025-12-04;B00615;Vida+ Vila Mariana;Fisioterapia;Consulta;24551;5;10
+A01070;2025-07-04;B00758;Vida+ Itaigara;Cardiologia;Exame;15192;4;5
+A01071;2026-08-24;B00509;Vida+ Vila Mariana;Fisioterapia;Consulta;24313;1;2
+A01072;2025-12-05;B00746;Vida+ Itaigara;Neurologia;Consulta;23383;5;18
+A01073;2025-04-19;B00894;Vida+ Setor Campinas;Ortopedia;Consulta;15949;5;31
+A01074;2026-05-16;B00241;Vida+ Savassi;Oftalmologia;Exame;28748;4;36
+A01075;2026-04-07;B00883;Vida+ Vila Mariana;Neurologia;Terapia;19985;5;15
+A01076;2025-06-08;B00314;Vida+ Vila Mariana;Ortopedia;Consulta;25590;4;7
+A01077;2025-10-17;B00754;Vida+ Setor Bueno;Pediatria;Consulta;17526;4;37
+A01078;2025-02-27;B00695;Vida+ Itaigara;Oftalmologia;Internação;656756;4;11
+A01079;2025-12-11;B00745;Vida+ Setor Campinas;Ortopedia;Consulta;31164;4;22
+A01080;2025-08-08;B00417;Vida+ ?guas Claras;Fisioterapia;Terapia;21189;5;16
+A01081;2026-07-28;B01255;Vida+ ?guas Claras;Clínica Médica;Exame;25186;5;23
+A01082;2026-03-04;B00105;Vida+ Itaigara;Pediatria;Consulta;13589;3;36
+A01083;2026-07-27;B00658;Vida+ Savassi;Cardiologia;Exame;43667;5;23
+A01084;2026-07-24;B00786;Vida+ Asa Sul;Pediatria;Consulta;29406;5;16
+A01085;2026-06-15;B01037;Vida+ ?guas Claras;Clínica Médica;Exame;63832;2;14
+A01086;2025-07-21;B01224;Vida+ Setor Bueno;Cardiologia;Exame;14157;5;6
+A01087;2025-10-19;B00100;Vida+ Asa Sul;Pediatria;Consulta;25719;5;28
+A01088;2026-03-20;B00498;Vida+ Vila Mariana;Clínica Médica;Terapia;12959;1;26
+A01089;2026-07-28;B01304;Vida+ Vila Mariana;Ortopedia;Consulta;30872;5;2
+A01090;2025-08-05;B01082;Vida+ Itaigara;Neurologia;Exame;62297;4;3
+A01091;2026-04-09;B00886;Vida+ Setor Campinas;Pediatria;Exame;50620;4;33
+A01092;2025-01-09;B01114;Vida+ Paulista;Neurologia;Consulta;22250;3;11
+A01093;2026-02-19;B00891;Vida+ Itaigara;Fisioterapia;Exame;23851;5;16
+A01094;2025-01-31;B00528;Vida+ Vila Mariana;Pediatria;Consulta;27329;5;30
+A01095;2026-03-21;B00833;Vida+ Paulista;Fisioterapia;Exame;41851;5;20
+A01096;2026-07-17;B00972;Vida+ Vila Mariana;Neurologia;Exame;23539;5;12
+A01097;2026-11-11;B00181;Vida+ Itaigara;Neurologia;Exame;29889;5;39
+A01098;2025-12-09;B00511;Vida+ Setor Bueno;Oftalmologia;Exame;26826;4;12
+A01099;2026-09-22;B00572;Vida+ Asa Sul;Ortopedia;Consulta;24532;5;23
+A01100;2026-07-23;B01158;Vida+ Setor Campinas;Neurologia;Consulta;27313;5;15
+A01101;2026-06-16;B00131;Vida+ Setor Bueno;Ortopedia;Exame;55867;5;31
+A01102;2026-10-28;B01291;Vida+ Savassi;Neurologia;Consulta;19674;4;7
+A01103;2026-04-24;B00426;Vida+ Paulista;Fisioterapia;Consulta;26140;5;2
+A01104;2025-03-07;B00418;Vida+ Setor Campinas;Fisioterapia;Consulta;30398;5;39
+A01105;2026-05-23;B01027;Vida+ Paulista;Clínica Médica;Terapia;24851;5;13
+A01106;2025-11-30;B01384;Vida+ Vila Mariana;Ginecologia;Consulta;25034;5;31
+A01107;2026-04-17;B01029;Vida+ Setor Campinas;Clínica Médica;Consulta;13082;4;2
+A01108;2026-02-10;B01305;Vida+ Vila Mariana;Ginecologia;Exame;22884;4;24
+A01109;2026-03-01;B00460;Vida+ Savassi;Fisioterapia;Consulta;12728;4;10
+A01110;2025-07-17;B00515;Vida+ Itaigara;Ortopedia;Consulta;12846;4;3
+A01111;2026-03-18;B00908;Vida+ Itaigara;Fisioterapia;Exame;48775;5;5
+A01112;2025-03-26;B01294;Vida+ Setor Bueno;Oftalmologia;Consulta;25413;5;32
+A01113;2026-10-05;B00208;Vida+ Paulista;Pediatria;Consulta;18331;5;12
+A01114;2026-10-03;B00539;Vida+ Paulista;Ortopedia;Exame;55478;5;20
+A01115;2026-03-10;B00842;Vida+ Paulista;Ortopedia;Terapia;23667;5;27
+A01116;2025-10-13;B00264;Vida+ Paulista;Pediatria;Consulta;22959;1;1
+A01117;2026-06-02;B01261;Vida+ Setor Bueno;Fisioterapia;Terapia;10691;4;5
+A01118;2025-10-01;B00716;Vida+ Vila Mariana;Neurologia;Consulta;23607;5;14
+A01119;2025-12-08;B00272;Vida+ Vila Mariana;Clínica Médica;Exame;48087;4;24
+A01120;2025-04-26;B00594;Vida+ Paulista;Oftalmologia;Consulta;30071;4;7
+A01121;2025-01-07;B01286;Vida+ Vila Mariana;Fisioterapia;Consulta;26631;5;14
+A01122;2026-03-15;B00158;Vida+ Asa Sul;Ortopedia;Consulta;29942;5;4
+A01123;2026-04-12;B00589;Vida+ ?guas Claras;Pediatria;Exame;54917;3;39
+A01124;2025-06-08;B00090;Vida+ Itaigara;Pediatria;Consulta;13653;3;11
+A01125;2025-07-03;B00848;Vida+ Setor Campinas;Ginecologia;Exame;28029;5;7
+A01126;2025-03-30;B00848;Vida+ ?guas Claras;Oftalmologia;Consulta;22203;4;5
+A01127;2025-12-06;B00693;Vida+ Savassi;Ginecologia;Consulta;21138;3;2
+A01128;2026-10-07;B00969;Vida+ Asa Sul;Ortopedia;Consulta;21093;4;0
+A01129;2025-12-31;B00895;Vida+ Vila Mariana;Clínica Médica;Terapia;16820;1;18
+A01130;2025-03-14;B00365;Vida+ Setor Bueno;Cardiologia;Consulta;28987;4;27
+A01131;2025-07-04;B00494;Vida+ ?guas Claras;Pediatria;Consulta;23486;4;27
+A01132;2026-10-07;B00759;Vida+ Itaigara;Neurologia;Consulta;26681;5;38
+A01133;2026-03-05;B00678;Vida+ Vila Mariana;Clínica Médica;Internação;1283950;5;7
+A01134;2026-06-25;B00466;Vida+ Asa Sul;Ortopedia;Internação;583978;4;10
+A01135;2025-12-09;B01287;Vida+ ?guas Claras;Cardiologia;Exame;40691;3;1
+A01136;2026-10-31;B00133;Vida+ ?guas Claras;Neurologia;Consulta;22887;2;12
+A01137;2025-08-15;B00390;Vida+ Itaigara;Ginecologia;Consulta;27493;5;8
+A01138;2025-09-01;B00014;Vida+ ?guas Claras;Fisioterapia;Consulta;26173;4;12
+A01139;2025-02-24;B00006;Vida+ Itaigara;Cardiologia;Consulta;20112;5;9
+A01140;2025-02-03;B01311;Vida+ Savassi;Cardiologia;Terapia;22580;1;38
+A01141;2025-03-04;B00228;Vida+ Savassi;Oftalmologia;Consulta;26075;5;6
+A01142;2025-08-18;B00435;Vida+ Vila Mariana;Cardiologia;Terapia;17185;5;21
+A01143;2025-04-22;B00930;Vida+ Setor Campinas;Fisioterapia;Consulta;19499;4;3
+A01144;2025-08-31;B01153;Vida+ Paulista;Clínica Médica;Terapia;22215;2;2
+A01145;2026-01-07;B01208;Vida+ Setor Bueno;Ginecologia;Consulta;24131;4;9
+A01146;2026-05-15;B01206;Vida+ Paulista;Ginecologia;Exame;24388;4;20
+A01147;2025-09-21;B00615;Vida+ Asa Sul;Ginecologia;Exame;27971;5;25
+A01148;2025-12-30;B00306;Vida+ ?guas Claras;Pediatria;Terapia;24902;4;0
+A01149;2026-01-27;B00756;Vida+ Asa Sul;Neurologia;Exame;30341;5;18
+A01150;2025-11-25;B00872;Vida+ Savassi;Ortopedia;Terapia;17202;5;32
+A01151;2025-05-12;B01294;Vida+ Setor Campinas;Cardiologia;Consulta;14425;4;34
+A01152;2025-05-01;B00055;Vida+ Paulista;Ginecologia;Consulta;28768;5;2
+A01153;2026-08-09;B00008;Vida+ Setor Bueno;Fisioterapia;Consulta;12979;5;39
+A01154;2026-02-20;B01366;Vida+ Savassi;Clínica Médica;Exame;27649;5;26
+A01155;2026-04-18;B00953;Vida+ Vila Mariana;Fisioterapia;Exame;52739;3;26
+A01156;2026-01-30;B01038;Vida+ Savassi;Cardiologia;Consulta;14103;4;25
+A01157;2026-09-07;B00822;Vida+ Itaigara;Ginecologia;Exame;9605;4;8
+A01158;2026-09-01;B00742;Vida+ Setor Campinas;Cardiologia;Consulta;31809;5;5
+A01159;2025-05-04;B00420;Vida+ ?guas Claras;Ginecologia;Consulta;16803;5;33
+A01160;2026-11-10;B00942;Vida+ Itaigara;Ortopedia;Terapia;15627;2;14
+A01161;2025-09-30;B01076;Vida+ Setor Campinas;Fisioterapia;Consulta;15782;4;22
+A01162;2026-05-17;B01018;Vida+ Itaigara;Fisioterapia;Exame;61800;4;18
+A01163;2026-09-21;B01276;Vida+ ?guas Claras;Neurologia;Consulta;16323;4;15
+A01164;2026-04-26;B00255;Vida+ Savassi;Oftalmologia;Exame;16241;2;3
+A01165;2026-01-25;B00521;Vida+ Setor Campinas;Cardiologia;Consulta;14974;5;4
+A01166;2026-03-07;B01199;Vida+ Paulista;Pediatria;Consulta;19391;5;8
+A01167;2026-07-23;B00980;Vida+ Paulista;Clínica Médica;Consulta;18418;4;5
+A01168;2026-05-04;B00766;Vida+ Paulista;Pediatria;Exame;26777;4;16
+A01169;2025-05-20;B01226;Vida+ Itaigara;Fisioterapia;Consulta;17071;4;4
+A01170;2026-02-17;B01211;Vida+ Paulista;Neurologia;Exame;50522;3;9
+A01171;2025-05-11;B00282;Vida+ Paulista;Cardiologia;Terapia;17047;4;17
+A01172;2025-01-09;B00501;Vida+ Itaigara;Fisioterapia;Terapia;15976;5;25
+A01173;2026-05-09;B01353;Vida+ Vila Mariana;Fisioterapia;Consulta;27619;5;18
+A01174;2025-05-09;B01371;Vida+ Itaigara;Pediatria;Consulta;18036;4;13
+A01175;2025-03-20;B00141;Vida+ ?guas Claras;Fisioterapia;Exame;28047;5;5
+A01176;2025-06-11;B00103;Vida+ Itaigara;Clínica Médica;Terapia;21729;3;23
+A01177;2026-04-07;B01319;Vida+ ?guas Claras;Ginecologia;Internação;488827;5;7
+A01178;2026-02-21;B01098;Vida+ Setor Campinas;Fisioterapia;Exame;63659;5;21
+A01179;2026-02-14;B01173;Vida+ Itaigara;Pediatria;Consulta;27480;5;36
+A01180;2025-04-19;B00124;Vida+ Setor Bueno;Clínica Médica;Consulta;17996;5;31
+A01181;2025-09-24;B01275;Vida+ Paulista;Oftalmologia;Exame;23869;5;4
+A01182;2025-04-20;B01075;Vida+ Setor Bueno;Ginecologia;Terapia;19780;5;25
+A01183;2025-06-09;B01286;Vida+ Paulista;Oftalmologia;Consulta;20965;5;8
+A01184;2026-05-30;B01299;Vida+ Setor Bueno;Cardiologia;Consulta;13783;5;1
+A01185;2026-04-15;B00757;Vida+ Setor Campinas;Clínica Médica;Consulta;24860;5;33
+A01186;2025-06-15;B00788;Vida+ Savassi;Neurologia;Consulta;28643;4;12
+A01187;2025-06-16;B00007;Vida+ Savassi;Cardiologia;Consulta;28610;4;10
+A01188;2025-06-23;B00296;Vida+ Paulista;Neurologia;Consulta;12079;5;3
+A01189;2026-11-14;B00605;Vida+ Paulista;Neurologia;Consulta;19698;5;36
+A01190;2025-12-15;B00531;Vida+ Vila Mariana;Clínica Médica;Internação;1087231;2;2
+A01191;2026-08-08;B01077;Vida+ Setor Bueno;Clínica Médica;Exame;33165;5;14
+A01192;2025-12-12;B00274;Vida+ Setor Bueno;Neurologia;Consulta;24648;5;29
+A01193;2025-06-24;B00339;Vida+ Itaigara;Cardiologia;Consulta;21752;4;15
+A01194;2026-09-14;B00692;Vida+ Setor Campinas;Neurologia;Consulta;25289;3;29
+A01195;2025-10-04;B00250;Vida+ Paulista;Pediatria;Terapia;20785;4;14
+A01196;2025-05-24;B01061;Vida+ ?guas Claras;Cardiologia;Internação;648187;4;30
+A01197;2025-04-30;B00900;Vida+ Setor Bueno;Oftalmologia;Consulta;26540;4;22
+A01198;2025-07-01;B00623;Vida+ Savassi;Ortopedia;Exame;12881;5;4
+A01199;2026-10-29;B00580;Vida+ Savassi;Neurologia;Exame;36715;4;11
+A01200;2025-08-10;B01052;Vida+ ?guas Claras;Ginecologia;Exame;59372;5;23
+A01201;2025-06-22;B00845;Vida+ ?guas Claras;Ortopedia;Consulta;12114;3;6
+A01202;2025-04-21;B00923;Vida+ Itaigara;Clínica Médica;Exame;16672;5;20
+A01203;2025-11-11;B00893;Vida+ Setor Campinas;Ginecologia;Consulta;19279;4;2
+A01204;2026-04-20;B00383;Vida+ Setor Bueno;Pediatria;Exame;45738;4;26
+A01205;2025-04-15;B00853;Vida+ Itaigara;Neurologia;Terapia;21101;5;39
+A01206;2025-07-15;B00307;Vida+ Setor Bueno;Clínica Médica;Terapia;24278;3;2
+A01207;2025-05-21;B00446;Vida+ Setor Bueno;Oftalmologia;Consulta;20052;5;30
+A01208;2025-08-30;B00594;Vida+ Savassi;Neurologia;Terapia;24945;5;29
+A01209;2025-09-15;B00809;Vida+ Savassi;Ginecologia;Consulta;21532;3;9
+A01210;2025-01-11;B00286;Vida+ ?guas Claras;Pediatria;Exame;61425;5;35
+A01211;2026-07-04;B00869;Vida+ Vila Mariana;Clínica Médica;Consulta;28270;4;1
+A01212;2026-09-26;B00406;Vida+ Vila Mariana;Ginecologia;Exame;48374;5;12
+A01213;2026-05-27;B00997;Vida+ Savassi;Cardiologia;Terapia;10635;5;7
+A01214;2025-02-23;B00042;Vida+ Paulista;Pediatria;Consulta;25979;5;14
+A01215;2026-11-21;B01226;Vida+ Vila Mariana;Ortopedia;Consulta;17673;4;38
+A01216;2025-07-07;B00886;Vida+ ?guas Claras;Neurologia;Consulta;29707;4;32
+A01217;2026-08-30;B01375;Vida+ Paulista;Ortopedia;Terapia;17766;5;30
+A01218;2025-08-28;B01190;Vida+ ?guas Claras;Ortopedia;Terapia;13512;5;32
+A01219;2026-06-08;B01181;Vida+ Paulista;Ginecologia;Consulta;24962;5;25
+A01220;2026-04-16;B01125;Vida+ Setor Campinas;Clínica Médica;Exame;35251;5;36
+A01221;2026-10-29;B00476;Vida+ ?guas Claras;Fisioterapia;Consulta;27465;4;20
+A01222;2026-08-16;B00482;Vida+ Setor Bueno;Cardiologia;Exame;49351;5;23
+A01223;2026-10-29;B00392;Vida+ ?guas Claras;Pediatria;Exame;25810;4;2
+A01224;2026-04-26;B01343;Vida+ Asa Sul;Fisioterapia;Consulta;21589;1;22
+A01225;2025-11-01;B01160;Vida+ Itaigara;Ginecologia;Terapia;13165;4;15
+A01226;2026-03-01;B00257;Vida+ Setor Bueno;Pediatria;Consulta;22936;1;13
+A01227;2025-03-16;B01252;Vida+ Itaigara;Neurologia;Exame;50171;4;6
+A01228;2026-08-20;B00682;Vida+ ?guas Claras;Cardiologia;Terapia;13138;5;7
+A01229;2025-12-02;B01255;Vida+ Setor Bueno;Oftalmologia;Consulta;17882;5;8
+A01230;2025-04-23;B00204;Vida+ Asa Sul;Ginecologia;Exame;36379;4;26
+A01231;2026-03-16;B00470;Vida+ Setor Campinas;Oftalmologia;Terapia;21746;1;34
+A01232;2025-09-15;B00133;Vida+ Vila Mariana;Pediatria;Exame;36307;5;5
+A01233;2025-05-18;B00860;Vida+ Vila Mariana;Fisioterapia;Consulta;29367;5;39
+A01234;2026-11-26;B00354;Vida+ Paulista;Cardiologia;Consulta;14798;3;2
+A01235;2026-06-23;B01275;Vida+ Paulista;Oftalmologia;Exame;61838;4;17
+A01236;2025-11-24;B00285;Vida+ Setor Bueno;Cardiologia;Exame;59480;4;12
+A01237;2025-09-08;B01020;Vida+ Paulista;Cardiologia;Exame;12997;5;38
+A01238;2025-04-18;B00034;Vida+ Setor Campinas;Ortopedia;Consulta;31479;2;17
+A01239;2026-08-19;B00532;Vida+ Asa Sul;Clínica Médica;Exame;21387;5;3
+A01240;2025-09-07;B00856;Vida+ Itaigara;Oftalmologia;Internação;1081094;5;36
+A01241;2026-05-28;B00314;Vida+ Itaigara;Cardiologia;Consulta;26128;2;3
+A01242;2026-06-15;B00537;Vida+ Setor Campinas;Cardiologia;Consulta;20492;5;21
+A01243;2026-10-10;B00393;Vida+ Savassi;Cardiologia;Exame;24048;5;19
+A01244;2025-01-12;B00430;Vida+ Savassi;Clínica Médica;Terapia;14481;5;26
+A01245;2025-07-29;B00629;Vida+ Itaigara;Ortopedia;Consulta;14089;4;2
+A01246;2025-01-22;B00603;Vida+ Setor Campinas;Clínica Médica;Consulta;13312;5;4
+A01247;2025-12-11;B00751;Vida+ ?guas Claras;Fisioterapia;Consulta;23424;3;28
+A01248;2025-05-31;B01395;Vida+ Savassi;Pediatria;Exame;42017;4;30
+A01249;2026-04-21;B00268;Vida+ Setor Bueno;Fisioterapia;Terapia;16044;5;28
+A01250;2026-09-07;B01146;Vida+ Vila Mariana;Fisioterapia;Internação;830039;4;17
+A01251;2025-03-07;B00446;Vida+ Vila Mariana;Fisioterapia;Consulta;25125;3;8
+A01252;2026-06-30;B01176;Vida+ Paulista;Fisioterapia;Exame;44663;5;1
+A01253;2025-08-19;B00080;Vida+ Itaigara;Oftalmologia;Exame;14663;4;13
+A01254;2026-06-07;B00174;Vida+ Vila Mariana;Pediatria;Exame;23991;4;35
+A01255;2026-08-16;B01347;Vida+ Setor Campinas;Neurologia;Consulta;26558;2;25
+A01256;2025-12-23;B00993;Vida+ ?guas Claras;Oftalmologia;Exame;43329;5;4
+A01257;2026-10-15;B00667;Vida+ Paulista;Ginecologia;Terapia;21524;2;36
+A01258;2026-09-08;B00392;Vida+ Paulista;Ortopedia;Internação;781825;5;12
+A01259;2026-02-25;B00467;Vida+ ?guas Claras;Ginecologia;Consulta;29928;1;39
+A01260;2026-10-13;B00153;Vida+ ?guas Claras;Pediatria;Exame;34142;5;7
+A01261;2025-12-21;B00736;Vida+ ?guas Claras;Oftalmologia;Exame;51078;5;10
+A01262;2025-02-06;B00922;Vida+ Setor Campinas;Fisioterapia;Terapia;17487;5;34
+A01263;2026-08-25;B00338;Vida+ Savassi;Cardiologia;Exame;51450;2;1
+A01264;2026-11-27;B01365;Vida+ Asa Sul;Neurologia;Exame;9234;5;12
+A01265;2025-03-11;B00256;Vida+ Savassi;Neurologia;Exame;30944;5;14
+A01266;2025-01-16;B00573;Vida+ Setor Bueno;Clínica Médica;Exame;62296;5;22
+A01267;2025-03-25;B01069;Vida+ Setor Campinas;Neurologia;Consulta;31020;3;17
+A01268;2025-11-04;B01020;Vida+ Asa Sul;Neurologia;Exame;40088;4;3
+A01269;2025-05-01;B01029;Vida+ Vila Mariana;Fisioterapia;Internação;1152018;4;6
+A01270;2025-02-18;B00585;Vida+ Itaigara;Pediatria;Consulta;27716;2;9
+A01271;2026-01-21;B01351;Vida+ Setor Campinas;Fisioterapia;Consulta;25145;4;32
+A01272;2025-08-07;B01309;Vida+ Asa Sul;Neurologia;Exame;53491;4;39
+A01273;2026-03-29;B01279;Vida+ Savassi;Neurologia;Internação;732416;5;11
+A01274;2026-06-25;B00249;Vida+ Setor Bueno;Pediatria;Consulta;13183;4;30
+A01275;2025-05-20;B00507;Vida+ Setor Bueno;Neurologia;Consulta;30446;5;32
+A01276;2025-05-08;B00341;Vida+ Vila Mariana;Oftalmologia;Consulta;23893;5;18
+A01277;2025-10-05;B00496;Vida+ Vila Mariana;Neurologia;Consulta;15956;5;14
+A01278;2026-04-26;B00607;Vida+ Asa Sul;Oftalmologia;Consulta;16199;3;3
+A01279;2025-06-08;B00421;Vida+ Setor Bueno;Cardiologia;Exame;54832;4;25
+A01280;2025-01-28;B01311;Vida+ Savassi;Clínica Médica;Consulta;19583;4;9
+A01281;2026-08-21;B00418;Vida+ Asa Sul;Clínica Médica;Consulta;19209;3;3
+A01282;2025-09-29;B00336;Vida+ Setor Campinas;Fisioterapia;Exame;45277;5;29
+A01283;2025-07-24;B01148;Vida+ Itaigara;Ortopedia;Consulta;18319;4;4
+A01284;2025-11-17;B01369;Vida+ Itaigara;Neurologia;Consulta;26691;4;28
+A01285;2025-12-04;B00645;Vida+ Paulista;Fisioterapia;Exame;51501;5;12
+A01286;2026-02-16;B01086;Vida+ Savassi;Oftalmologia;Terapia;10960;3;34
+A01287;2026-11-04;B00637;Vida+ Asa Sul;Ortopedia;Exame;53547;3;13
+A01288;2025-08-24;B00713;Vida+ Asa Sul;Pediatria;Consulta;30980;5;25
+A01289;2025-06-25;B01041;Vida+ Asa Sul;Oftalmologia;Internação;311380;5;12
+A01290;2026-11-13;B01042;Vida+ Setor Bueno;Fisioterapia;Internação;1185290;4;31
+A01291;2025-05-15;B00734;Vida+ Savassi;Neurologia;Internação;1068193;4;19
+A01292;2025-10-08;B01159;Vida+ Setor Campinas;Neurologia;Consulta;27886;4;12
+A01293;2025-02-24;B00100;Vida+ Setor Campinas;Clínica Médica;Consulta;19730;4;20
+A01294;2025-11-01;B01119;Vida+ Setor Campinas;Ortopedia;Consulta;31205;5;14
+A01295;2025-08-01;B01018;Vida+ Vila Mariana;Pediatria;Consulta;27703;5;22
+A01296;2025-10-25;B01338;Vida+ Setor Campinas;Clínica Médica;Terapia;19324;3;0
+A01297;2025-01-25;B00959;Vida+ Savassi;Oftalmologia;Internação;563674;5;29
+A01298;2025-02-14;B00190;Vida+ Setor Campinas;Clínica Médica;Exame;40689;5;34
+A01299;2025-05-25;B01295;Vida+ Itaigara;Fisioterapia;Internação;314811;5;15
+A01300;2026-11-16;B00214;Vida+ Vila Mariana;Neurologia;Consulta;16025;5;30
+A01301;2026-01-16;B00121;Vida+ Paulista;Neurologia;Consulta;16930;5;20
+A01302;2025-10-01;B00317;Vida+ Vila Mariana;Oftalmologia;Exame;16851;5;17
+A01303;2026-05-27;B01212;Vida+ Itaigara;Ginecologia;Exame;49376;4;31
+A01304;2025-12-29;B01277;Vida+ ?guas Claras;Fisioterapia;Exame;49783;5;6
+A01305;2025-04-22;B01010;Vida+ Itaigara;Ortopedia;Exame;33048;3;9
+A01306;2025-10-14;B00049;Vida+ Savassi;Pediatria;Internação;951665;4;34
+A01307;2026-05-03;B00794;Vida+ Setor Bueno;Fisioterapia;Terapia;16538;5;28
+A01308;2025-10-11;B00083;Vida+ Itaigara;Ginecologia;Exame;27172;4;3
+A01309;2025-08-25;B01034;Vida+ Setor Bueno;Cardiologia;Exame;62994;4;37
+A01310;2025-05-15;B01090;Vida+ Savassi;Clínica Médica;Exame;35179;5;27
+A01311;2026-01-01;B00348;Vida+ Savassi;Fisioterapia;Consulta;27596;5;19
+A01312;2025-07-06;B00423;Vida+ Paulista;Oftalmologia;Exame;47855;4;30
+A01313;2026-04-13;B00397;Vida+ Savassi;Fisioterapia;Internação;862433;4;16
+A01314;2025-07-11;B00164;Vida+ ?guas Claras;Cardiologia;Exame;10340;3;0
+A01315;2025-06-19;B00139;Vida+ Itaigara;Pediatria;Consulta;29880;5;38
+A01316;2026-01-30;B01166;Vida+ Setor Campinas;Oftalmologia;Exame;20344;4;14
+A01317;2025-09-12;B00229;Vida+ Asa Sul;Oftalmologia;Consulta;15630;5;22
+A01318;2026-04-10;B00455;Vida+ Asa Sul;Oftalmologia;Consulta;13034;5;33
+A01319;2025-08-22;B00216;Vida+ Savassi;Fisioterapia;Consulta;31778;5;11
+A01320;2025-11-15;B01060;Vida+ ?guas Claras;Clínica Médica;Consulta;29874;5;27
+A01321;2026-01-18;B01243;Vida+ Asa Sul;Ortopedia;Consulta;20239;5;0
+A01322;2025-06-04;B00354;Vida+ Asa Sul;Fisioterapia;Consulta;13707;3;30
+A01323;2025-10-13;B00712;Vida+ Savassi;Pediatria;Exame;41983;5;12
+A01324;2025-02-08;B00270;Vida+ Paulista;Pediatria;Consulta;13507;4;24
+A01325;2026-10-01;B01057;Vida+ Vila Mariana;Oftalmologia;Exame;14554;4;31
+A01326;2025-06-21;B00403;Vida+ Asa Sul;Clínica Médica;Consulta;27887;5;35
+A01327;2025-03-10;B00953;Vida+ ?guas Claras;Clínica Médica;Consulta;15386;5;11
+A01328;2025-01-25;B00097;Vida+ Vila Mariana;Ginecologia;Terapia;17897;4;28
+A01329;2025-12-15;B01399;Vida+ ?guas Claras;Clínica Médica;Exame;41498;5;3
+A01330;2025-10-31;B01267;Vida+ Vila Mariana;Ortopedia;Consulta;30025;4;24
+A01331;2025-05-12;B00913;Vida+ Savassi;Ginecologia;Exame;62459;3;36
+A01332;2025-05-18;B00081;Vida+ Itaigara;Pediatria;Consulta;25026;4;26
+A01333;2026-11-30;B00531;Vida+ Setor Campinas;Ortopedia;Terapia;11696;5;10
+A01334;2025-10-30;B01239;Vida+ Paulista;Neurologia;Consulta;14132;5;36
+A01335;2026-01-22;B00920;Vida+ Itaigara;Clínica Médica;Exame;33172;5;22
+A01336;2026-03-06;B01155;Vida+ ?guas Claras;Oftalmologia;Internação;780100;5;38
+A01337;2026-02-09;B01323;Vida+ Setor Campinas;Fisioterapia;Consulta;24822;5;11
+A01338;2026-04-04;B01280;Vida+ Paulista;Fisioterapia;Consulta;22759;5;8
+A01339;2025-03-16;B00328;Vida+ Itaigara;Pediatria;Consulta;29576;3;29
+A01340;2026-11-18;B01224;Vida+ Savassi;Neurologia;Consulta;31643;5;17
+A01341;2026-03-27;B00006;Vida+ Itaigara;Clínica Médica;Consulta;21649;5;15
+A01342;2026-06-06;B00916;Vida+ ?guas Claras;Ginecologia;Consulta;27727;3;17
+A01343;2026-08-27;B00286;Vida+ Asa Sul;Pediatria;Exame;46089;5;6
+A01344;2025-12-17;B01017;Vida+ Setor Bueno;Ortopedia;Terapia;15827;5;39
+A01345;2025-06-08;B00511;Vida+ Asa Sul;Clínica Médica;Terapia;18841;4;26
+A01346;2025-12-24;B01203;Vida+ Setor Bueno;Oftalmologia;Internação;542223;5;7
+A01347;2026-01-25;B00041;Vida+ Asa Sul;Clínica Médica;Exame;57901;4;19
+A01348;2026-02-22;B01339;Vida+ Asa Sul;Pediatria;Exame;9757;5;10
+A01349;2025-09-09;B01305;Vida+ Setor Campinas;Oftalmologia;Internação;1012744;3;20
+A01350;2026-07-03;B00547;Vida+ Vila Mariana;Fisioterapia;Consulta;28327;2;19
+A01351;2025-02-15;B00051;Vida+ Vila Mariana;Neurologia;Consulta;30772;3;11
+A01352;2026-04-01;B00065;Vida+ Asa Sul;Neurologia;Consulta;26665;3;34
+A01353;2025-11-13;B00582;Vida+ Paulista;Ginecologia;Exame;39909;3;29
+A01354;2026-01-26;B00489;Vida+ Vila Mariana;Ginecologia;Internação;488833;3;14
+A01355;2026-05-17;B00617;Vida+ Asa Sul;Oftalmologia;Consulta;17099;4;20
+A01356;2026-06-21;B00306;Vida+ Itaigara;Fisioterapia;Consulta;18152;4;19
+A01357;2025-08-28;B01286;Vida+ Setor Bueno;Neurologia;Consulta;14176;5;20
+A01358;2026-03-05;B00425;Vida+ Itaigara;Ortopedia;Consulta;13643;3;8
+A01359;2026-08-23;B01074;Vida+ Savassi;Cardiologia;Consulta;18280;5;0
+A01360;2025-05-06;B00434;Vida+ Savassi;Clínica Médica;Exame;24499;4;20
+A01361;2025-12-26;B00860;Vida+ Vila Mariana;Fisioterapia;Terapia;11137;5;26
+A01362;2026-04-21;B01332;Vida+ Setor Campinas;Ginecologia;Consulta;12141;4;21
+A01363;2026-08-14;B00174;Vida+ Setor Bueno;Ginecologia;Internação;1047896;5;14
+A01364;2026-05-19;B01367;Vida+ Vila Mariana;Ginecologia;Exame;61136;5;28
+A01365;2025-09-15;B00985;Vida+ Setor Campinas;Clínica Médica;Consulta;23242;3;20
+A01366;2025-12-17;B01313;Vida+ Savassi;Ginecologia;Exame;25718;5;37
+A01367;2026-01-08;B00128;Vida+ Itaigara;Fisioterapia;Consulta;22584;5;20
+A01368;2026-04-25;B00739;Vida+ Itaigara;Neurologia;Terapia;12267;1;3
+A01369;2026-01-06;B00084;Vida+ Setor Campinas;Ortopedia;Exame;41909;4;31
+A01370;2026-06-23;B00885;Vida+ Itaigara;Clínica Médica;Consulta;13234;5;5
+A01371;2026-03-19;B00415;Vida+ Asa Sul;Pediatria;Consulta;15244;5;10
+A01372;2025-04-02;B01115;Vida+ Paulista;Pediatria;Consulta;16836;1;3
+A01373;2026-06-05;B00539;Vida+ Asa Sul;Ginecologia;Terapia;15658;4;12
+A01374;2025-11-24;B00761;Vida+ Savassi;Neurologia;Exame;28262;5;4
+A01375;2025-07-17;B00844;Vida+ Vila Mariana;Neurologia;Consulta;18928;5;20
+A01376;2026-04-09;B01172;Vida+ Paulista;Fisioterapia;Consulta;26252;3;9
+A01377;2026-02-11;B00869;Vida+ Setor Campinas;Pediatria;Consulta;25141;4;33
+A01378;2026-08-12;B00728;Vida+ Setor Campinas;Neurologia;Exame;11892;5;36
+A01379;2026-11-30;B00793;Vida+ Asa Sul;Cardiologia;Consulta;24000;5;39
+A01380;2026-03-19;B00265;Vida+ Itaigara;Ginecologia;Exame;61253;4;18
+A01381;2025-06-22;B01213;Vida+ Paulista;Ginecologia;Exame;53697;5;21
+A01382;2026-06-22;B00742;Vida+ Setor Bueno;Fisioterapia;Consulta;31322;4;17
+A01383;2026-09-13;B00100;Vida+ Setor Bueno;Clínica Médica;Exame;15473;5;32
+A01384;2025-03-20;B01243;Vida+ Asa Sul;Oftalmologia;Exame;56795;5;34
+A01385;2025-07-12;B01106;Vida+ Vila Mariana;Ortopedia;Internação;392962;3;31
+A01386;2026-10-15;B00155;Vida+ Asa Sul;Neurologia;Internação;1286921;5;15
+A01387;2025-10-05;B00855;Vida+ Savassi;Ortopedia;Internação;319929;4;17
+A01388;2025-08-30;B01233;Vida+ Paulista;Oftalmologia;Consulta;12729;3;7
+A01389;2025-05-12;B00662;Vida+ Paulista;Cardiologia;Consulta;31088;1;2
+A01390;2025-11-17;B01220;Vida+ Itaigara;Cardiologia;Exame;46336;5;2
+A01391;2026-06-26;B00610;Vida+ Paulista;Oftalmologia;Terapia;10788;4;0
+A01392;2026-09-07;B00435;Vida+ Paulista;Ortopedia;Terapia;18247;5;25
+A01393;2026-09-15;B00954;Vida+ Asa Sul;Ortopedia;Terapia;14239;1;37
+A01394;2025-01-25;B01270;Vida+ Asa Sul;Fisioterapia;Consulta;21684;5;6
+A01395;2025-09-05;B00265;Vida+ Vila Mariana;Fisioterapia;Exame;43887;4;17
+A01396;2026-03-28;B00815;Vida+ Setor Bueno;Fisioterapia;Consulta;14545;4;37
+A01397;2025-11-14;B01142;Vida+ Setor Bueno;Neurologia;Consulta;21363;3;36
+A01398;2025-04-19;B00696;Vida+ Paulista;Pediatria;Consulta;27972;5;34
+A01399;2025-07-03;B00948;Vida+ Asa Sul;Ortopedia;Exame;62818;4;37
+A01400;2025-09-18;B00456;Vida+ Paulista;Clínica Médica;Consulta;20733;4;34
+A01401;2026-09-20;B01319;Vida+ ?guas Claras;Ortopedia;Exame;58823;5;18
+A01402;2026-08-02;B00144;Vida+ Savassi;Clínica Médica;Consulta;16420;5;27
+A01403;2026-03-29;B00710;Vida+ Paulista;Oftalmologia;Consulta;18301;5;3
+A01404;2025-07-05;B00173;Vida+ Setor Bueno;Ginecologia;Consulta;30808;3;7
+A01405;2026-02-05;B01339;Vida+ ?guas Claras;Cardiologia;Internação;331361;5;33
+A01406;2025-09-15;B00442;Vida+ Setor Campinas;Neurologia;Consulta;17802;4;6
+A01407;2026-03-05;B01205;Vida+ Setor Bueno;Neurologia;Exame;16399;5;39
+A01408;2026-10-09;B00116;Vida+ Vila Mariana;Ortopedia;Exame;17413;5;17
+A01409;2025-09-02;B00654;Vida+ Savassi;Fisioterapia;Exame;36990;5;20
+A01410;2026-04-02;B01117;Vida+ ?guas Claras;Fisioterapia;Terapia;11702;5;8
+A01411;2026-01-17;B00447;Vida+ Asa Sul;Clínica Médica;Exame;10485;2;2
+A01412;2026-10-12;B00288;Vida+ ?guas Claras;Ginecologia;Consulta;24907;4;17
+A01413;2026-02-17;B00758;Vida+ Setor Campinas;Cardiologia;Consulta;21588;5;12
+A01414;2025-01-29;B00495;Vida+ Itaigara;Neurologia;Consulta;28068;5;8
+A01415;2026-01-23;B00725;Vida+ Setor Campinas;Neurologia;Exame;61481;5;13
+A01416;2025-07-25;B00682;Vida+ Setor Bueno;Fisioterapia;Exame;25818;4;38
+A01417;2026-06-12;B00751;Vida+ Setor Bueno;Fisioterapia;Exame;30565;5;14
+A01418;2026-01-05;B01188;Vida+ Setor Campinas;Oftalmologia;Internação;1163757;1;31
+A01419;2025-08-23;B00449;Vida+ Vila Mariana;Oftalmologia;Exame;16746;5;15
+A01420;2025-09-20;B01306;Vida+ Savassi;Cardiologia;Consulta;12174;3;38
+A01421;2025-04-05;B00544;Vida+ ?guas Claras;Oftalmologia;Consulta;21599;5;14
+A01422;2026-04-10;B01314;Vida+ Savassi;Pediatria;Exame;35626;4;10
+A01423;2026-03-16;B00629;Vida+ Paulista;Clínica Médica;Consulta;15697;5;1
+A01424;2026-05-14;B00318;Vida+ Savassi;Ortopedia;Consulta;14437;5;8
+A01425;2025-06-02;B00638;Vida+ Paulista;Ortopedia;Exame;17473;5;1
+A01426;2026-11-21;B01367;Vida+ Itaigara;Ginecologia;Exame;59172;5;1
+A01427;2026-11-25;B01324;Vida+ ?guas Claras;Pediatria;Internação;955872;5;18
+A01428;2026-11-07;B01345;Vida+ Itaigara;Fisioterapia;Terapia;16445;5;0
+A01429;2026-03-25;B01036;Vida+ Savassi;Neurologia;Terapia;14855;4;15
+A01430;2026-07-30;B00455;Vida+ Setor Campinas;Clínica Médica;Exame;46760;5;12
+A01431;2026-06-02;B00326;Vida+ ?guas Claras;Clínica Médica;Exame;38174;4;7
+A01432;2026-03-14;B00339;Vida+ Vila Mariana;Ortopedia;Exame;29489;5;34
+A01433;2025-05-27;B00671;Vida+ Vila Mariana;Ortopedia;Consulta;21756;5;12
+A01434;2026-02-27;B01107;Vida+ Savassi;Fisioterapia;Internação;1356256;5;10
+A01435;2026-11-20;B01393;Vida+ Paulista;Neurologia;Consulta;24760;5;39
+A01436;2025-04-18;B00095;Vida+ ?guas Claras;Cardiologia;Consulta;30746;4;29
+A01437;2026-07-14;B00099;Vida+ Setor Campinas;Ginecologia;Consulta;15376;5;15
+A01438;2026-06-17;B01069;Vida+ Vila Mariana;Ortopedia;Exame;23494;4;35
+A01439;2025-01-20;B00504;Vida+ ?guas Claras;Cardiologia;Consulta;22402;4;28
+A01440;2025-03-30;B00471;Vida+ Itaigara;Neurologia;Consulta;12940;5;21
+A01441;2025-08-29;B00208;Vida+ Paulista;Clínica Médica;Exame;14914;5;7
+A01442;2026-08-23;B00140;Vida+ Savassi;Pediatria;Consulta;21879;4;38
+A01443;2026-09-17;B01129;Vida+ Asa Sul;Cardiologia;Consulta;27517;5;6
+A01444;2025-03-20;B00790;Vida+ Paulista;Cardiologia;Exame;36566;4;1
+A01445;2025-09-04;B01188;Vida+ Setor Bueno;Oftalmologia;Exame;16658;3;7
+A01446;2026-02-09;B01305;Vida+ Paulista;Cardiologia;Internação;606019;1;22
+A01447;2026-05-12;B00094;Vida+ Savassi;Pediatria;Consulta;14443;5;17
+A01448;2025-04-26;B00375;Vida+ ?guas Claras;Clínica Médica;Consulta;29951;5;3
+A01449;2026-05-13;B01302;Vida+ ?guas Claras;Ginecologia;Exame;59530;5;0
+A01450;2025-04-18;B01344;Vida+ Setor Bueno;Fisioterapia;Exame;29444;4;38
+A01451;2025-06-28;B00603;Vida+ Itaigara;Pediatria;Consulta;17143;4;34
+A01452;2026-05-08;B00233;Vida+ ?guas Claras;Cardiologia;Terapia;15001;5;12
+A01453;2025-04-27;B00953;Vida+ Asa Sul;Fisioterapia;Exame;8615;4;21
+A01454;2025-02-03;B00522;Vida+ Asa Sul;Clínica Médica;Consulta;24464;5;29
+A01455;2026-07-13;B00414;Vida+ Itaigara;Cardiologia;Exame;18187;4;4
+A01456;2025-01-13;B00052;Vida+ ?guas Claras;Pediatria;Exame;18143;5;21
+A01457;2025-12-25;B00383;Vida+ Vila Mariana;Ginecologia;Consulta;15203;3;34
+A01458;2025-04-01;B00452;Vida+ Setor Bueno;Cardiologia;Terapia;16986;5;29
+A01459;2025-08-09;B00343;Vida+ Setor Campinas;Fisioterapia;Consulta;25592;3;30
+A01460;2026-06-02;B00227;Vida+ Setor Bueno;Ginecologia;Consulta;31744;4;33
+A01461;2025-05-19;B01225;Vida+ Asa Sul;Ortopedia;Exame;26231;4;20
+A01462;2025-06-23;B00886;Vida+ Vila Mariana;Pediatria;Internação;1153279;3;1
+A01463;2025-03-27;B00990;Vida+ ?guas Claras;Pediatria;Exame;44520;2;37
+A01464;2025-07-22;B00159;Vida+ Itaigara;Cardiologia;Consulta;13212;4;17
+A01465;2025-01-03;B01081;Vida+ Itaigara;Oftalmologia;Exame;17337;4;37
+A01466;2025-08-27;B01017;Vida+ Itaigara;Ginecologia;Consulta;21041;4;29
+A01467;2025-08-21;B00049;Vida+ Vila Mariana;Ginecologia;Exame;23538;4;1
+A01468;2025-08-26;B00660;Vida+ ?guas Claras;Clínica Médica;Terapia;11347;5;17
+A01469;2026-09-02;B00907;Vida+ Paulista;Ortopedia;Consulta;22969;5;4
+A01470;2025-08-30;B00268;Vida+ Asa Sul;Oftalmologia;Exame;14152;5;2
+A01471;2025-01-29;B00875;Vida+ Paulista;Ginecologia;Consulta;22683;3;24
+A01472;2025-01-31;B00367;Vida+ Itaigara;Clínica Médica;Consulta;20024;2;26
+A01473;2025-10-07;B00973;Vida+ Setor Bueno;Cardiologia;Exame;34270;5;10
+A01474;2026-03-27;B01161;Vida+ Setor Campinas;Ginecologia;Consulta;31042;5;3
+A01475;2025-09-18;B00115;Vida+ Vila Mariana;Clínica Médica;Terapia;14926;4;27
+A01476;2026-07-10;B01347;Vida+ Setor Bueno;Clínica Médica;Terapia;24622;3;30
+A01477;2025-12-10;B00834;Vida+ Vila Mariana;Ginecologia;Internação;800488;4;2
+A01478;2025-05-13;B00549;Vida+ Setor Campinas;Clínica Médica;Internação;388005;2;6
+A01479;2026-03-09;B00628;Vida+ ?guas Claras;Cardiologia;Consulta;30639;4;37
+A01480;2025-02-11;B00265;Vida+ Savassi;Pediatria;Exame;39641;4;39
+A01481;2025-11-09;B00926;Vida+ Savassi;Fisioterapia;Terapia;17367;3;34
+A01482;2025-03-02;B01265;Vida+ ?guas Claras;Ortopedia;Exame;38330;4;22
+A01483;2026-01-05;B01029;Vida+ Vila Mariana;Ortopedia;Exame;63772;5;24
+A01484;2025-07-14;B00441;Vida+ ?guas Claras;Fisioterapia;Internação;1278759;5;6
+A01485;2025-01-31;B01255;Vida+ Paulista;Ginecologia;Terapia;20655;3;24
+A01486;2026-01-29;B00587;Vida+ Itaigara;Neurologia;Exame;15712;4;23
+A01487;2026-02-07;B01387;Vida+ ?guas Claras;Ortopedia;Consulta;26202;5;22
+A01488;2026-11-09;B00930;Vida+ Setor Campinas;Ortopedia;Exame;52974;3;9
+A01489;2025-08-20;B00481;Vida+ Itaigara;Clínica Médica;Terapia;25025;5;2
+A01490;2026-03-11;B00399;Vida+ Paulista;Neurologia;Consulta;27590;3;27
+A01491;2026-01-19;B00816;Vida+ Paulista;Neurologia;Consulta;29644;5;7
+A01492;2025-08-05;B00822;Vida+ Savassi;Ginecologia;Internação;483781;4;14
+A01493;2025-10-10;B00546;Vida+ ?guas Claras;Oftalmologia;Consulta;27984;3;36
+A01494;2025-11-10;B00417;Vida+ Itaigara;Neurologia;Exame;61238;3;4
+A01495;2026-08-13;B00543;Vida+ Itaigara;Oftalmologia;Consulta;21561;4;30
+A01496;2026-07-22;B01089;Vida+ Itaigara;Ortopedia;Consulta;29125;5;15
+A01497;2026-01-11;B00153;Vida+ Savassi;Cardiologia;Exame;15011;5;10
+A01498;2026-09-18;B00356;Vida+ Itaigara;Ginecologia;Exame;24431;5;35
+A01499;2025-06-27;B00519;Vida+ Vila Mariana;Pediatria;Terapia;15171;5;24
+A01500;2026-05-23;B00768;Vida+ Setor Bueno;Oftalmologia;Exame;21672;1;18
+A01501;2025-09-25;B00755;Vida+ Setor Bueno;Pediatria;Internação;1239427;4;22
+A01502;2025-08-29;B00100;Vida+ ?guas Claras;Fisioterapia;Terapia;23004;5;10
+A01503;2025-03-20;B00053;Vida+ Setor Bueno;Ortopedia;Exame;22306;5;36
+A01504;2026-05-05;B01096;Vida+ Setor Campinas;Ortopedia;Consulta;18170;5;39
+A01505;2025-10-03;B01295;Vida+ Setor Campinas;Clínica Médica;Exame;32269;5;23
+A01506;2025-01-28;B00774;Vida+ Setor Campinas;Pediatria;Consulta;26999;5;24
+A01507;2025-05-31;B00131;Vida+ Vila Mariana;Clínica Médica;Terapia;16172;1;3
+A01508;2026-03-25;B00172;Vida+ ?guas Claras;Clínica Médica;Exame;13835;5;12
+A01509;2025-07-15;B00167;Vida+ Setor Campinas;Clínica Médica;Consulta;12032;4;2
+A01510;2026-05-08;B00339;Vida+ Setor Campinas;Pediatria;Terapia;20221;3;6
+A01511;2025-03-23;B00542;Vida+ Itaigara;Ortopedia;Exame;29199;5;24
+A01512;2026-09-25;B01239;Vida+ Vila Mariana;Neurologia;Exame;17343;5;25
+A01513;2025-10-12;B00553;Vida+ Savassi;Neurologia;Consulta;19845;5;8
+A01514;2025-09-10;B01093;Vida+ Setor Campinas;Cardiologia;Exame;48948;4;14
+A01515;2025-11-26;B01227;Vida+ Itaigara;Fisioterapia;Exame;63591;5;27
+A01516;2026-05-17;B01247;Vida+ Savassi;Pediatria;Consulta;12574;4;19
+A01517;2026-09-08;B01314;Vida+ Paulista;Ginecologia;Consulta;20871;1;12
+A01518;2025-02-11;B00756;Vida+ Paulista;Neurologia;Exame;49596;4;12
+A01519;2025-08-24;B01167;Vida+ Asa Sul;Pediatria;Exame;27437;5;29
+A01520;2026-06-28;B00729;Vida+ Setor Campinas;Ginecologia;Internação;756599;1;24
+A01521;2025-11-11;B01386;Vida+ Vila Mariana;Ginecologia;Consulta;12341;4;33
+A01522;2025-03-31;B00117;Vida+ Setor Bueno;Neurologia;Exame;15383;3;5
+A01523;2026-11-03;B00586;Vida+ Setor Bueno;Clínica Médica;Consulta;29528;3;11
+A01524;2025-03-04;B01028;Vida+ ?guas Claras;Pediatria;Exame;26334;4;13
+A01525;2026-10-19;B00501;Vida+ Vila Mariana;Fisioterapia;Internação;1135439;5;13
+A01526;2026-03-04;B01397;Vida+ ?guas Claras;Oftalmologia;Internação;793797;4;35
+A01527;2025-12-28;B00317;Vida+ ?guas Claras;Cardiologia;Consulta;15409;5;37
+A01528;2025-10-25;B00859;Vida+ Vila Mariana;Clínica Médica;Exame;12690;4;12
+A01529;2025-06-11;B00984;Vida+ Savassi;Neurologia;Consulta;23252;5;39
+A01530;2025-06-15;B00429;Vida+ Setor Campinas;Fisioterapia;Consulta;17095;5;38
+A01531;2025-02-24;B00292;Vida+ Asa Sul;Pediatria;Exame;45892;4;1
+A01532;2026-07-28;B00538;Vida+ Setor Bueno;Oftalmologia;Consulta;23407;3;5
+A01533;2026-08-01;B00656;Vida+ Vila Mariana;Oftalmologia;Consulta;16427;5;13
+A01534;2025-07-26;B01384;Vida+ Vila Mariana;Ginecologia;Exame;48209;4;24
+A01535;2025-11-16;B00268;Vida+ Setor Campinas;Ortopedia;Consulta;12435;2;14
+A01536;2025-09-09;B00419;Vida+ Itaigara;Ginecologia;Consulta;13524;4;19
+A01537;2026-04-05;B00295;Vida+ Savassi;Ginecologia;Exame;59410;5;35
+A01538;2025-08-12;B01040;Vida+ Asa Sul;Neurologia;Consulta;14048;5;2
+A01539;2026-01-29;B00099;Vida+ Paulista;Pediatria;Consulta;31708;5;27
+A01540;2026-01-18;B00598;Vida+ Itaigara;Cardiologia;Consulta;22582;4;16
+A01541;2026-03-17;B00112;Vida+ Savassi;Clínica Médica;Internação;986116;5;3
+A01542;2026-07-21;B01107;Vida+ Asa Sul;Ortopedia;Consulta;25683;2;23
+A01543;2026-05-13;B00847;Vida+ Vila Mariana;Fisioterapia;Terapia;22529;4;34
+A01544;2026-04-13;B00774;Vida+ Itaigara;Oftalmologia;Consulta;18971;4;35
+A01545;2026-06-01;B00227;Vida+ ?guas Claras;Neurologia;Consulta;16040;5;28
+A01546;2025-02-21;B00287;Vida+ Setor Campinas;Pediatria;Consulta;23483;4;9
+A01547;2026-09-26;B00278;Vida+ Paulista;Pediatria;Consulta;15771;5;3
+A01548;2025-03-13;B00638;Vida+ ?guas Claras;Oftalmologia;Consulta;26934;2;0
+A01549;2025-01-18;B00886;Vida+ Savassi;Ginecologia;Consulta;12284;4;28
+A01550;2025-05-07;B00609;Vida+ Itaigara;Fisioterapia;Consulta;20739;3;37
+A01551;2025-10-20;B01152;Vida+ Paulista;Neurologia;Terapia;20574;4;35
+A01552;2026-04-10;B00511;Vida+ Asa Sul;Ortopedia;Terapia;19330;2;22
+A01553;2025-06-22;B00707;Vida+ Savassi;Clínica Médica;Internação;456605;5;30
+A01554;2026-09-27;B00423;Vida+ Vila Mariana;Fisioterapia;Consulta;27368;3;21
+A01555;2026-06-28;B01146;Vida+ Setor Bueno;Neurologia;Exame;55318;4;3
+A01556;2025-12-08;B01280;Vida+ Setor Bueno;Neurologia;Exame;25873;5;26
+A01557;2025-11-02;B00886;Vida+ Itaigara;Oftalmologia;Consulta;14887;5;0
+A01558;2026-01-15;B00348;Vida+ Itaigara;Ortopedia;Consulta;31565;5;29
+A01559;2026-07-06;B00749;Vida+ ?guas Claras;Neurologia;Consulta;21874;1;2
+A01560;2026-05-15;B01227;Vida+ ?guas Claras;Clínica Médica;Exame;15121;5;15
+A01561;2026-09-23;B01391;Vida+ Paulista;Ginecologia;Terapia;17841;5;38
+A01562;2025-05-12;B01032;Vida+ Asa Sul;Clínica Médica;Terapia;22759;4;3
+A01563;2025-02-03;B01301;Vida+ Vila Mariana;Pediatria;Exame;23381;5;1
+A01564;2026-02-28;B00201;Vida+ Paulista;Neurologia;Consulta;12251;4;24
+A01565;2025-03-31;B00790;Vida+ Itaigara;Oftalmologia;Internação;819203;5;19
+A01566;2025-07-03;B01030;Vida+ Paulista;Ortopedia;Consulta;27205;5;19
+A01567;2025-12-13;B00185;Vida+ ?guas Claras;Clínica Médica;Terapia;16766;5;20
+A01568;2025-12-22;B00735;Vida+ Vila Mariana;Cardiologia;Exame;47476;4;16
+A01569;2026-03-08;B00850;Vida+ Itaigara;Clínica Médica;Consulta;23313;4;29
+A01570;2026-02-22;B01310;Vida+ Asa Sul;Oftalmologia;Consulta;23373;4;4
+A01571;2025-03-15;B00449;Vida+ Paulista;Oftalmologia;Consulta;20306;3;5
+A01572;2025-03-18;B01047;Vida+ Savassi;Oftalmologia;Terapia;16318;4;23
+A01573;2025-05-29;B01314;Vida+ Setor Campinas;Fisioterapia;Consulta;28913;5;22
+A01574;2026-02-02;B01188;Vida+ Vila Mariana;Neurologia;Exame;37958;5;33
+A01575;2026-02-23;B00406;Vida+ Setor Bueno;Ginecologia;Exame;60993;2;6
+A01576;2025-09-24;B00420;Vida+ Setor Campinas;Ortopedia;Exame;18284;4;22
+A01577;2025-09-14;B00273;Vida+ Paulista;Clínica Médica;Consulta;30825;3;11
+A01578;2025-01-11;B00227;Vida+ Vila Mariana;Ginecologia;Exame;19616;3;24
+A01579;2026-05-30;B00871;Vida+ Paulista;Fisioterapia;Exame;64783;5;33
+A01580;2025-12-21;B00464;Vida+ Setor Campinas;Clínica Médica;Consulta;20401;3;7
+A01581;2025-12-23;B00855;Vida+ Vila Mariana;Pediatria;Consulta;24823;4;18
+A01582;2025-10-24;B00341;Vida+ Itaigara;Cardiologia;Consulta;12037;4;0
+A01583;2025-02-06;B00445;Vida+ Savassi;Fisioterapia;Terapia;13251;4;5
+A01584;2025-06-28;B00911;Vida+ Itaigara;Ginecologia;Exame;19800;5;5
+A01585;2025-12-16;B00847;Vida+ Setor Bueno;Cardiologia;Exame;39736;5;6
+A01586;2026-07-08;B00007;Vida+ Setor Campinas;Oftalmologia;Terapia;18089;5;38
+A01587;2026-07-30;B00686;Vida+ Paulista;Cardiologia;Exame;48479;3;37
+A01588;2025-03-22;B00956;Vida+ Vila Mariana;Clínica Médica;Exame;54143;4;15
+A01589;2025-08-23;B00804;Vida+ Itaigara;Fisioterapia;Consulta;15503;3;9
+A01590;2025-12-01;B01191;Vida+ Itaigara;Oftalmologia;Consulta;12203;4;27
+A01591;2025-06-27;B01368;Vida+ Itaigara;Clínica Médica;Exame;55458;4;8
+A01592;2025-07-22;B01365;Vida+ Setor Bueno;Pediatria;Exame;16852;4;13
+A01593;2026-04-04;B00676;Vida+ Setor Campinas;Fisioterapia;Internação;1210123;5;13
+A01594;2025-09-13;B00112;Vida+ ?guas Claras;Ginecologia;Internação;841484;5;18
+A01595;2026-02-12;B00676;Vida+ Savassi;Neurologia;Consulta;28984;5;31
+A01596;2026-05-28;B00729;Vida+ Savassi;Pediatria;Exame;36937;5;36
+A01597;2025-03-17;B00672;Vida+ Setor Bueno;Neurologia;Terapia;19393;4;16
+A01598;2025-09-09;B00820;Vida+ Setor Bueno;Ginecologia;Exame;56855;4;33
+A01599;2025-06-20;B00275;Vida+ Setor Campinas;Cardiologia;Consulta;28793;5;26
+A01600;2026-08-01;B01365;Vida+ Asa Sul;Ortopedia;Exame;40075;5;10
+A01601;2025-07-14;B01375;Vida+ Itaigara;Oftalmologia;Exame;34107;5;39
+A01602;2025-03-20;B00487;Vida+ Setor Campinas;Oftalmologia;Internação;980374;1;29
+A01603;2025-02-04;B01194;Vida+ Setor Bueno;Oftalmologia;Terapia;19509;5;29
+A01604;2025-05-26;B00427;Vida+ ?guas Claras;Pediatria;Exame;29866;1;4
+A01605;2025-03-31;B00316;Vida+ Vila Mariana;Clínica Médica;Exame;31658;3;31
+A01606;2026-02-24;B00071;Vida+ Vila Mariana;Clínica Médica;Exame;64729;4;0
+A01607;2025-08-17;B01299;Vida+ Paulista;Cardiologia;Consulta;30870;3;30
+A01608;2026-03-14;B00812;Vida+ Vila Mariana;Ginecologia;Exame;63774;4;37
+A01609;2026-03-31;B00458;Vida+ Itaigara;Neurologia;Consulta;22065;5;15
+A01610;2025-01-01;B00943;Vida+ Setor Bueno;Clínica Médica;Consulta;18950;5;13
+A01611;2025-07-18;B01207;Vida+ Setor Campinas;Fisioterapia;Internação;815714;4;15
+A01612;2026-09-08;B00500;Vida+ Setor Bueno;Ginecologia;Consulta;17025;5;23
+A01613;2025-12-16;B00555;Vida+ Setor Campinas;Fisioterapia;Exame;50537;4;26
+A01614;2026-06-14;B01030;Vida+ Setor Campinas;Cardiologia;Exame;11313;3;8
+A01615;2026-08-27;B00361;Vida+ Setor Campinas;Ginecologia;Consulta;14555;4;19
+A01616;2025-02-19;B00067;Vida+ ?guas Claras;Clínica Médica;Exame;25433;5;31
+A01617;2025-11-20;B01246;Vida+ Vila Mariana;Clínica Médica;Consulta;12817;3;23
+A01618;2025-02-05;B00924;Vida+ Paulista;Oftalmologia;Consulta;17152;4;30
+A01619;2025-11-13;B01017;Vida+ Itaigara;Pediatria;Consulta;28890;5;9
+A01620;2025-02-03;B01136;Vida+ Itaigara;Cardiologia;Exame;20008;5;12
+A01621;2026-05-25;B00139;Vida+ Paulista;Ortopedia;Exame;14224;5;14
+A01622;2026-11-08;B01110;Vida+ Itaigara;Ortopedia;Consulta;19169;2;3
+A01623;2026-11-03;B00086;Vida+ Paulista;Oftalmologia;Terapia;19618;5;0
+A01624;2026-11-09;B01183;Vida+ Itaigara;Cardiologia;Consulta;28513;4;17
+A01625;2026-08-27;B00075;Vida+ Paulista;Ortopedia;Exame;22073;4;17
+A01626;2026-04-25;B00798;Vida+ Setor Campinas;Clínica Médica;Consulta;31874;4;6
+A01627;2026-08-15;B00656;Vida+ Setor Bueno;Pediatria;Exame;52522;5;0
+A01628;2026-09-19;B00964;Vida+ Paulista;Fisioterapia;Consulta;17735;5;26
+A01629;2025-04-13;B01046;Vida+ Paulista;Ginecologia;Consulta;16776;5;22
+A01630;2026-10-01;B00917;Vida+ Asa Sul;Ortopedia;Consulta;19696;4;20
+A01631;2026-04-29;B00251;Vida+ ?guas Claras;Neurologia;Internação;906349;5;4
+A01632;2025-04-18;B00160;Vida+ Vila Mariana;Ginecologia;Consulta;13129;4;17
+A01633;2026-05-21;B00147;Vida+ Savassi;Ortopedia;Internação;1134828;5;2
+A01634;2026-03-31;B00655;Vida+ Vila Mariana;Neurologia;Consulta;12669;4;30
+A01635;2026-11-27;B00027;Vida+ Paulista;Ginecologia;Consulta;12259;4;21
+A01636;2026-10-21;B00348;Vida+ Itaigara;Fisioterapia;Consulta;25247;3;12
+A01637;2026-04-22;B00132;Vida+ Paulista;Ginecologia;Exame;24062;5;19
+A01638;2026-01-08;B00195;Vida+ Itaigara;Oftalmologia;Consulta;16577;4;7
+A01639;2025-11-04;B00609;Vida+ Savassi;Oftalmologia;Consulta;14789;4;33
+A01640;2025-02-19;B00231;Vida+ ?guas Claras;Cardiologia;Exame;51428;3;4
+A01641;2026-05-03;B00512;Vida+ Paulista;Oftalmologia;Exame;12250;4;11
+A01642;2025-02-07;B01330;Vida+ ?guas Claras;Clínica Médica;Consulta;25220;5;33
+A01643;2026-09-16;B01116;Vida+ Paulista;Pediatria;Exame;64571;5;8
+A01644;2025-03-03;B00364;Vida+ Vila Mariana;Oftalmologia;Consulta;22182;4;9
+A01645;2025-12-19;B00772;Vida+ Paulista;Pediatria;Exame;56684;5;23
+A01646;2026-10-01;B00737;Vida+ Savassi;Neurologia;Consulta;27386;4;13
+A01647;2025-12-12;B00964;Vida+ Savassi;Ginecologia;Consulta;15847;4;32
+A01648;2025-06-20;B00552;Vida+ Savassi;Fisioterapia;Consulta;13773;3;21
+A01649;2025-06-14;B01048;Vida+ Setor Campinas;Fisioterapia;Exame;62639;4;16
+A01650;2025-08-09;B01296;Vida+ Vila Mariana;Clínica Médica;Internação;514211;5;26
+A01651;2026-07-28;B00910;Vida+ Savassi;Ginecologia;Consulta;22532;5;34
+A01652;2026-09-18;B00318;Vida+ Savassi;Neurologia;Terapia;11444;5;38
+A01653;2025-08-17;B00286;Vida+ Asa Sul;Ginecologia;Terapia;12966;4;23
+A01654;2025-04-08;B01028;Vida+ ?guas Claras;Neurologia;Internação;662733;4;33
+A01655;2025-11-22;B01104;Vida+ Paulista;Cardiologia;Exame;22892;1;35
+A01656;2025-08-19;B00058;Vida+ Paulista;Ortopedia;Consulta;22101;4;7
+A01657;2026-09-20;B00019;Vida+ Itaigara;Fisioterapia;Exame;41035;5;38
+A01658;2025-04-13;B00874;Vida+ Setor Campinas;Ortopedia;Consulta;13847;3;29
+A01659;2026-06-22;B00856;Vida+ Savassi;Ginecologia;Consulta;30144;4;11
+A01660;2025-11-02;B00898;Vida+ Setor Campinas;Clínica Médica;Exame;47057;4;34
+A01661;2025-08-04;B00042;Vida+ Savassi;Oftalmologia;Exame;39029;3;23
+A01662;2025-10-24;B00810;Vida+ Vila Mariana;Pediatria;Exame;30397;3;8
+A01663;2026-07-22;B00602;Vida+ Setor Campinas;Clínica Médica;Consulta;14062;3;15
+A01664;2026-06-11;B00030;Vida+ Paulista;Pediatria;Terapia;21215;4;24
+A01665;2025-10-18;B01368;Vida+ Vila Mariana;Neurologia;Exame;40544;5;17
+A01666;2025-09-18;B01336;Vida+ Paulista;Clínica Médica;Terapia;13659;3;28
+A01667;2026-02-02;B00844;Vida+ Paulista;Ginecologia;Exame;32597;5;38
+A01668;2026-01-07;B00652;Vida+ Itaigara;Cardiologia;Exame;24535;1;25
+A01669;2026-01-23;B00312;Vida+ Savassi;Oftalmologia;Consulta;13519;5;25
+A01670;2026-06-24;B00875;Vida+ Setor Bueno;Clínica Médica;Exame;29811;5;16
+A01671;2026-11-07;B00124;Vida+ Savassi;Ginecologia;Consulta;29820;4;23
+A01672;2026-03-29;B00537;Vida+ ?guas Claras;Pediatria;Exame;37133;5;4
+A01673;2026-01-24;B00275;Vida+ Itaigara;Neurologia;Internação;361302;2;15
+A01674;2026-07-12;B00590;Vida+ ?guas Claras;Fisioterapia;Exame;57797;4;33
+A01675;2026-03-17;B00716;Vida+ Asa Sul;Ortopedia;Terapia;24578;4;35
+A01676;2026-08-09;B00400;Vida+ ?guas Claras;Neurologia;Exame;50324;5;0
+A01677;2025-03-11;B01316;Vida+ Asa Sul;Fisioterapia;Consulta;27118;5;14
+A01678;2026-11-09;B01350;Vida+ Asa Sul;Oftalmologia;Consulta;24773;5;33
+A01679;2025-04-07;B00518;Vida+ ?guas Claras;Pediatria;Consulta;30601;5;31
+A01680;2025-03-24;B00522;Vida+ Vila Mariana;Oftalmologia;Exame;28339;5;2
+A01681;2026-07-20;B00340;Vida+ Itaigara;Ortopedia;Exame;16927;5;7
+A01682;2026-07-17;B00148;Vida+ ?guas Claras;Ortopedia;Terapia;10760;5;39
+A01683;2025-04-24;B00903;Vida+ Setor Campinas;Clínica Médica;Consulta;14403;5;16
+A01684;2025-12-09;B00094;Vida+ ?guas Claras;Clínica Médica;Consulta;21544;4;28
+A01685;2026-09-07;B00130;Vida+ Paulista;Neurologia;Consulta;16772;4;38
+A01686;2026-01-10;B00094;Vida+ Savassi;Fisioterapia;Exame;22284;4;6
+A01687;2026-07-29;B00472;Vida+ Itaigara;Neurologia;Terapia;10756;5;37
+A01688;2025-08-26;B00987;Vida+ Setor Campinas;Oftalmologia;Terapia;14110;5;23
+A01689;2026-07-30;B00730;Vida+ Asa Sul;Pediatria;Consulta;16495;2;16
+A01690;2025-04-09;B00589;Vida+ Setor Campinas;Pediatria;Consulta;28589;5;1
+A01691;2025-01-21;B00682;Vida+ Asa Sul;Neurologia;Consulta;30747;4;19
+A01692;2026-08-22;B00057;Vida+ ?guas Claras;Cardiologia;Consulta;23141;5;18
+A01693;2025-03-02;B01259;Vida+ Asa Sul;Fisioterapia;Consulta;17062;4;22
+A01694;2025-04-20;B00147;Vida+ Vila Mariana;Cardiologia;Consulta;21688;4;28
+A01695;2025-09-20;B00731;Vida+ Setor Campinas;Neurologia;Consulta;30307;4;13
+A01696;2025-08-02;B00981;Vida+ Itaigara;Neurologia;Terapia;19582;4;37
+A01697;2025-08-13;B00807;Vida+ Setor Campinas;Clínica Médica;Consulta;27349;5;31
+A01698;2025-06-01;B00014;Vida+ Setor Bueno;Clínica Médica;Consulta;15859;4;8
+A01699;2025-12-31;B00272;Vida+ Itaigara;Clínica Médica;Exame;25449;5;30
+A01700;2025-01-19;B00281;Vida+ Setor Campinas;Oftalmologia;Consulta;21663;4;5
+A01701;2026-03-05;B01149;Vida+ Itaigara;Clínica Médica;Terapia;13472;5;17
+A01702;2026-06-20;B00143;Vida+ Vila Mariana;Oftalmologia;Consulta;14989;5;22
+A01703;2025-09-07;B00999;Vida+ Setor Campinas;Neurologia;Consulta;15134;5;37
+A01704;2026-09-20;B00451;Vida+ Asa Sul;Pediatria;Consulta;31126;5;14
+A01705;2025-05-19;B00814;Vida+ Asa Sul;Oftalmologia;Exame;18727;5;22
+A01706;2025-08-31;B00595;Vida+ Asa Sul;Cardiologia;Consulta;13681;5;24
+A01707;2025-11-08;B00933;Vida+ ?guas Claras;Neurologia;Internação;1094815;4;34
+A01708;2026-04-20;B00076;Vida+ Itaigara;Clínica Médica;Consulta;23518;4;21
+A01709;2026-01-09;B00798;Vida+ ?guas Claras;Fisioterapia;Exame;61911;4;15
+A01710;2025-02-02;B01359;Vida+ Paulista;Neurologia;Exame;9210;4;36
+A01711;2026-08-18;B00198;Vida+ Asa Sul;Clínica Médica;Consulta;17866;3;26
+A01712;2025-11-18;B00880;Vida+ Itaigara;Pediatria;Terapia;10507;5;36
+A01713;2026-05-30;B01353;Vida+ Vila Mariana;Fisioterapia;Internação;1178101;5;16
+A01714;2026-08-26;B00207;Vida+ Setor Campinas;Oftalmologia;Terapia;18100;3;16
+A01715;2025-03-13;B00244;Vida+ Asa Sul;Neurologia;Consulta;22760;4;39
+A01716;2026-03-06;B00921;Vida+ Setor Bueno;Ortopedia;Terapia;16160;5;27
+A01717;2025-03-10;B01134;Vida+ Savassi;Cardiologia;Exame;17476;4;22
+A01718;2026-07-01;B01043;Vida+ ?guas Claras;Ortopedia;Exame;22720;5;23
+A01719;2026-02-19;B00053;Vida+ Itaigara;Cardiologia;Exame;48985;4;39
+A01720;2026-01-12;B00396;Vida+ Vila Mariana;Pediatria;Exame;11517;5;8
+A01721;2025-07-28;B00254;Vida+ ?guas Claras;Oftalmologia;Terapia;19047;5;0
+A01722;2026-03-22;B01275;Vida+ Itaigara;Neurologia;Internação;893128;5;3
+A01723;2025-01-03;B00010;Vida+ Asa Sul;Neurologia;Exame;10063;4;16
+A01724;2025-05-06;B00105;Vida+ Setor Campinas;Neurologia;Consulta;31379;2;30
+A01725;2025-06-12;B01197;Vida+ Setor Campinas;Ortopedia;Exame;18058;5;26
+A01726;2025-11-09;B00316;Vida+ Vila Mariana;Pediatria;Consulta;26852;4;23
+A01727;2026-09-06;B00306;Vida+ ?guas Claras;Cardiologia;Exame;53426;5;23
+A01728;2026-02-25;B00836;Vida+ ?guas Claras;Neurologia;Exame;33385;5;20
+A01729;2026-07-28;B01367;Vida+ Paulista;Fisioterapia;Internação;1298960;5;33
+A01730;2026-08-25;B00293;Vida+ ?guas Claras;Clínica Médica;Consulta;27921;5;19
+A01731;2025-11-28;B00400;Vida+ Setor Campinas;Clínica Médica;Consulta;27357;3;11
+A01732;2025-01-21;B00527;Vida+ Asa Sul;Ortopedia;Consulta;19003;5;2
+A01733;2025-07-25;B00204;Vida+ Setor Campinas;Ginecologia;Consulta;28934;4;5
+A01734;2025-01-01;B00897;Vida+ Setor Bueno;Ortopedia;Exame;58236;5;28
+A01735;2025-04-16;B00900;Vida+ Setor Campinas;Pediatria;Exame;50253;4;16
+A01736;2025-10-30;B00366;Vida+ Vila Mariana;Ortopedia;Exame;40459;5;0
+A01737;2026-06-09;B01122;Vida+ Setor Bueno;Fisioterapia;Consulta;30168;4;15
+A01738;2025-06-21;B00898;Vida+ Asa Sul;Ortopedia;Terapia;21811;4;38
+A01739;2025-08-26;B01177;Vida+ Setor Bueno;Oftalmologia;Consulta;22205;5;10
+A01740;2025-12-10;B00858;Vida+ Asa Sul;Neurologia;Exame;29885;4;35
+A01741;2026-11-01;B00092;Vida+ Paulista;Ginecologia;Consulta;24407;4;36
+A01742;2025-12-26;B00068;Vida+ Savassi;Ginecologia;Consulta;30205;4;1
+A01743;2026-04-28;B00464;Vida+ Setor Bueno;Ortopedia;Exame;16819;5;2
+A01744;2026-03-19;B00787;Vida+ Vila Mariana;Ginecologia;Internação;734658;4;26
+A01745;2026-10-13;B00367;Vida+ Itaigara;Ortopedia;Consulta;24544;5;27
+A01746;2026-08-02;B00569;Vida+ Paulista;Oftalmologia;Consulta;16473;3;38
+A01747;2025-03-17;B00956;Vida+ Asa Sul;Oftalmologia;Exame;39579;2;39
+A01748;2025-12-07;B00928;Vida+ Paulista;Ortopedia;Exame;14597;4;32
+A01749;2026-11-01;B01148;Vida+ Setor Campinas;Neurologia;Internação;679725;5;5
+A01750;2025-05-03;B00062;Vida+ Vila Mariana;Clínica Médica;Consulta;31858;4;14
+A01751;2026-01-08;B00321;Vida+ ?guas Claras;Clínica Médica;Exame;40041;4;35
+A01752;2025-04-05;B00260;Vida+ Paulista;Oftalmologia;Consulta;30567;5;33
+A01753;2026-07-14;B01207;Vida+ Setor Campinas;Ortopedia;Terapia;24924;4;15
+A01754;2026-02-13;B00505;Vida+ ?guas Claras;Ginecologia;Consulta;12499;4;7
+A01755;2025-03-06;B00750;Vida+ Setor Bueno;Fisioterapia;Exame;53619;5;34
+A01756;2026-01-07;B00155;Vida+ Paulista;Fisioterapia;Consulta;29549;4;13
+A01757;2025-06-26;B00931;Vida+ Paulista;Neurologia;Consulta;27304;4;34
+A01758;2025-01-21;B01371;Vida+ Setor Bueno;Fisioterapia;Exame;32117;3;7
+A01759;2025-04-02;B00813;Vida+ Itaigara;Ginecologia;Consulta;13538;3;27
+A01760;2025-12-10;B00509;Vida+ Savassi;Ortopedia;Terapia;12040;5;10
+A01761;2026-04-06;B00081;Vida+ Setor Bueno;Clínica Médica;Internação;400076;4;4
+A01762;2026-03-30;B00149;Vida+ Itaigara;Clínica Médica;Exame;52140;5;35
+A01763;2025-09-10;B00917;Vida+ Itaigara;Cardiologia;Exame;54141;5;20
+A01764;2026-09-08;B00512;Vida+ Asa Sul;Clínica Médica;Exame;37708;1;20
+A01765;2026-09-15;B00025;Vida+ ?guas Claras;Clínica Médica;Internação;892086;4;7
+A01766;2025-01-26;B00697;Vida+ Asa Sul;Cardiologia;Consulta;25897;5;13
+A01767;2025-08-15;B00699;Vida+ Setor Campinas;Clínica Médica;Terapia;20156;5;31
+A01768;2025-04-10;B00842;Vida+ Setor Campinas;Neurologia;Terapia;16688;5;38
+A01769;2025-10-25;B00881;Vida+ Vila Mariana;Ginecologia;Consulta;27515;3;4
+A01770;2025-12-22;B01160;Vida+ Paulista;Ginecologia;Exame;52307;2;32
+A01771;2026-06-06;B01147;Vida+ Itaigara;Oftalmologia;Consulta;23976;5;15
+A01772;2025-06-02;B00001;Vida+ Paulista;Pediatria;Internação;368519;5;29
+A01773;2025-12-29;B01015;Vida+ Setor Bueno;Ginecologia;Consulta;19814;4;34
+A01774;2025-04-09;B00433;Vida+ Asa Sul;Neurologia;Exame;63858;5;33
+A01775;2026-05-29;B01167;Vida+ Setor Campinas;Neurologia;Consulta;24984;4;14
+A01776;2025-05-28;B01155;Vida+ ?guas Claras;Pediatria;Exame;53275;3;5
+A01777;2026-04-29;B00303;Vida+ Itaigara;Fisioterapia;Consulta;19710;3;7
+A01778;2025-08-11;B01372;Vida+ ?guas Claras;Oftalmologia;Consulta;21800;4;15
+A01779;2025-01-14;B00662;Vida+ Paulista;Pediatria;Exame;25800;5;20
+A01780;2026-10-11;B00572;Vida+ Savassi;Fisioterapia;Consulta;22299;4;21
+A01781;2026-08-27;B00353;Vida+ Asa Sul;Ginecologia;Exame;42879;4;24
+A01782;2026-11-12;B01225;Vida+ Setor Campinas;Ortopedia;Consulta;31037;4;6
+A01783;2026-07-06;B00484;Vida+ Setor Bueno;Ortopedia;Consulta;21400;4;10
+A01784;2026-09-20;B01244;Vida+ ?guas Claras;Oftalmologia;Exame;44182;4;22
+A01785;2025-02-03;B00330;Vida+ Savassi;Clínica Médica;Exame;13012;4;3
+A01786;2026-03-07;B00267;Vida+ Itaigara;Oftalmologia;Terapia;23880;1;29
+A01787;2026-08-09;B00587;Vida+ Itaigara;Fisioterapia;Exame;20722;4;8
+A01788;2026-10-20;B00578;Vida+ Paulista;Cardiologia;Consulta;12613;4;37
+A01789;2025-05-07;B01083;Vida+ Setor Campinas;Ginecologia;Exame;63080;5;25
+A01790;2026-03-09;B01311;Vida+ Vila Mariana;Neurologia;Terapia;17531;5;5
+A01791;2025-04-10;B00163;Vida+ Asa Sul;Neurologia;Consulta;12030;4;10
+A01792;2026-07-26;B00356;Vida+ Setor Campinas;Clínica Médica;Exame;53164;5;17
+A01793;2026-09-28;B00709;Vida+ Paulista;Pediatria;Exame;57389;5;11
+A01794;2025-08-05;B01212;Vida+ Paulista;Ortopedia;Consulta;14678;3;35
+A01795;2026-04-07;B00372;Vida+ Vila Mariana;Fisioterapia;Exame;22378;4;13
+A01796;2025-04-20;B01349;Vida+ ?guas Claras;Ortopedia;Consulta;13864;5;11
+A01797;2025-02-05;B00466;Vida+ Setor Campinas;Pediatria;Consulta;22624;5;15
+A01798;2026-05-16;B01111;Vida+ Itaigara;Ortopedia;Exame;54246;1;29
+A01799;2026-04-19;B00679;Vida+ Paulista;Oftalmologia;Exame;45813;5;12
+A01800;2025-02-27;B00786;Vida+ Paulista;Ortopedia;Exame;37994;4;25
+A01801;2025-11-21;B00636;Vida+ Setor Campinas;Cardiologia;Consulta;29043;5;28
+A01802;2025-10-24;B00843;Vida+ Vila Mariana;Fisioterapia;Consulta;22506;5;20
+A01803;2026-06-14;B00890;Vida+ Paulista;Ginecologia;Exame;50538;3;8
+A01804;2026-09-26;B00596;Vida+ ?guas Claras;Ortopedia;Exame;48142;2;28
+A01805;2026-03-25;B00355;Vida+ Paulista;Oftalmologia;Consulta;31224;2;24
+A01806;2026-05-22;B00999;Vida+ Setor Campinas;Ortopedia;Consulta;20020;3;36
+A01807;2025-12-28;B00599;Vida+ Vila Mariana;Fisioterapia;Exame;40500;5;22
+A01808;2025-05-19;B00042;Vida+ Asa Sul;Cardiologia;Exame;9324;2;29
+A01809;2026-02-22;B01368;Vida+ Setor Campinas;Clínica Médica;Consulta;19902;4;12
+A01810;2025-12-15;B00221;Vida+ Itaigara;Clínica Médica;Consulta;23301;4;3
+A01811;2026-11-18;B00029;Vida+ Asa Sul;Clínica Médica;Exame;48650;5;14
+A01812;2025-07-07;B00559;Vida+ Savassi;Ortopedia;Exame;35574;5;25
+A01813;2026-08-27;B00808;Vida+ Setor Campinas;Oftalmologia;Internação;1068222;3;11
+A01814;2025-02-15;B00708;Vida+ Setor Bueno;Fisioterapia;Exame;15084;4;29
+A01815;2026-10-31;B00445;Vida+ Itaigara;Pediatria;Consulta;27177;4;9
+A01816;2026-01-18;B01384;Vida+ Vila Mariana;Fisioterapia;Consulta;21954;4;36
+A01817;2025-05-14;B00795;Vida+ ?guas Claras;Fisioterapia;Exame;26392;4;2
+A01818;2026-10-25;B01209;Vida+ Vila Mariana;Cardiologia;Consulta;17135;4;19
+A01819;2026-10-05;B00374;Vida+ Asa Sul;Ginecologia;Exame;12864;5;23
+A01820;2025-09-28;B00808;Vida+ Setor Campinas;Ginecologia;Consulta;24084;4;26
+A01821;2025-04-03;B00941;Vida+ Setor Bueno;Ortopedia;Consulta;17796;4;15
+A01822;2025-09-08;B00104;Vida+ Paulista;Ortopedia;Exame;27851;3;37
+A01823;2026-08-10;B00762;Vida+ Savassi;Oftalmologia;Internação;645035;4;29
+A01824;2025-07-31;B00656;Vida+ Asa Sul;Fisioterapia;Consulta;31391;5;29
+A01825;2025-06-30;B01071;Vida+ Paulista;Neurologia;Exame;54266;5;10
+A01826;2026-11-26;B00148;Vida+ Savassi;Ginecologia;Exame;13025;5;25
+A01827;2026-11-04;B00830;Vida+ Paulista;Cardiologia;Exame;51943;4;34
+A01828;2025-12-08;B00808;Vida+ Itaigara;Neurologia;Terapia;13567;5;1
+A01829;2026-10-07;B01240;Vida+ ?guas Claras;Ginecologia;Consulta;29773;4;39
+A01830;2026-02-08;B00412;Vida+ Setor Campinas;Ortopedia;Consulta;26220;3;39
+A01831;2025-03-21;B00797;Vida+ Itaigara;Clínica Médica;Consulta;20906;4;29
+A01832;2026-10-26;B00114;Vida+ Itaigara;Cardiologia;Terapia;11446;5;14
+A01833;2025-07-20;B00976;Vida+ Paulista;Ginecologia;Internação;688677;3;36
+A01834;2026-09-02;B00650;Vida+ Setor Campinas;Fisioterapia;Terapia;17372;5;13
+A01835;2026-08-30;B01198;Vida+ Asa Sul;Fisioterapia;Consulta;13783;3;23
+A01836;2026-09-16;B01232;Vida+ Setor Bueno;Oftalmologia;Exame;24669;4;38
+A01837;2025-01-10;B00102;Vida+ Savassi;Pediatria;Terapia;13470;5;4
+A01838;2026-02-05;B01044;Vida+ Paulista;Fisioterapia;Terapia;23045;4;6
+A01839;2026-07-13;B01098;Vida+ Itaigara;Cardiologia;Consulta;19194;4;27
+A01840;2025-03-11;B01078;Vida+ Itaigara;Ortopedia;Exame;47921;5;2
+A01841;2026-02-28;B00175;Vida+ Vila Mariana;Ginecologia;Exame;45986;5;13
+A01842;2025-06-08;B00451;Vida+ ?guas Claras;Oftalmologia;Exame;58325;5;12
+A01843;2025-01-27;B00896;Vida+ Paulista;Clínica Médica;Exame;52678;3;5
+A01844;2025-07-01;B01246;Vida+ Paulista;Pediatria;Exame;28338;3;34
+A01845;2026-05-25;B00213;Vida+ ?guas Claras;Pediatria;Exame;27992;5;25
+A01846;2025-06-10;B00841;Vida+ Itaigara;Fisioterapia;Consulta;17321;4;14
+A01847;2025-06-04;B01065;Vida+ Paulista;Cardiologia;Consulta;27163;5;4
+A01848;2025-12-28;B00101;Vida+ Asa Sul;Fisioterapia;Exame;26017;5;32
+A01849;2025-01-27;B01388;Vida+ ?guas Claras;Cardiologia;Terapia;20408;4;0
+A01850;2026-10-20;B01139;Vida+ Setor Campinas;Fisioterapia;Consulta;23890;5;10
+A01851;2025-03-23;B01205;Vida+ Paulista;Fisioterapia;Exame;38289;5;21
+A01852;2025-07-18;B00787;Vida+ Itaigara;Ginecologia;Consulta;27255;4;8
+A01853;2026-03-31;B00907;Vida+ Itaigara;Ginecologia;Consulta;31481;3;19
+A01854;2025-06-01;B00320;Vida+ Setor Campinas;Ortopedia;Terapia;18031;5;2
+A01855;2025-08-12;B00994;Vida+ Itaigara;Pediatria;Consulta;22988;5;9
+A01856;2025-02-21;B00662;Vida+ Savassi;Cardiologia;Terapia;19604;1;36
+A01857;2026-04-30;B00268;Vida+ Setor Campinas;Clínica Médica;Consulta;24486;5;25
+A01858;2026-09-02;B00156;Vida+ Itaigara;Oftalmologia;Consulta;30989;4;9
+A01859;2026-01-22;B00033;Vida+ ?guas Claras;Cardiologia;Terapia;19703;3;30
+A01860;2025-08-26;B00797;Vida+ Setor Campinas;Oftalmologia;Exame;19684;4;21
+A01861;2026-04-07;B00614;Vida+ ?guas Claras;Oftalmologia;Consulta;21053;4;31
+A01862;2025-09-17;B00538;Vida+ Itaigara;Ginecologia;Exame;11677;4;33
+A01863;2025-12-14;B00981;Vida+ Itaigara;Fisioterapia;Consulta;21534;4;17
+A01864;2025-05-26;B00456;Vida+ Itaigara;Fisioterapia;Consulta;20887;4;32
+A01865;2026-09-28;B00167;Vida+ Vila Mariana;Oftalmologia;Exame;29278;5;26
+A01866;2025-08-15;B00260;Vida+ Savassi;Clínica Médica;Internação;995960;2;2
+A01867;2025-11-24;B00588;Vida+ ?guas Claras;Cardiologia;Exame;32974;4;22
+A01868;2025-11-27;B01162;Vida+ Setor Bueno;Pediatria;Consulta;17544;5;11
+A01869;2026-11-05;B00962;Vida+ Setor Bueno;Ortopedia;Consulta;15768;4;37
+A01870;2026-02-21;B00689;Vida+ Paulista;Pediatria;Terapia;15949;5;35
+A01871;2026-04-29;B00643;Vida+ Asa Sul;Ginecologia;Consulta;31950;3;7
+A01872;2026-09-01;B00827;Vida+ Asa Sul;Fisioterapia;Exame;39927;5;13
+A01873;2026-10-30;B01131;Vida+ Savassi;Fisioterapia;Consulta;31684;4;37
+A01874;2026-08-26;B00961;Vida+ Vila Mariana;Pediatria;Consulta;23620;5;28
+A01875;2026-01-30;B00844;Vida+ Asa Sul;Fisioterapia;Internação;1016228;5;20
+A01876;2025-12-10;B00023;Vida+ Asa Sul;Neurologia;Consulta;17548;4;1
+A01877;2026-09-08;B00819;Vida+ Savassi;Clínica Médica;Exame;47117;1;17
+A01878;2025-07-06;B00303;Vida+ Setor Campinas;Oftalmologia;Consulta;14954;4;13
+A01879;2025-01-17;B00682;Vida+ Itaigara;Cardiologia;Consulta;26756;4;4
+A01880;2025-11-24;B00417;Vida+ Vila Mariana;Ortopedia;Consulta;17559;5;22
+A01881;2026-08-28;B01133;Vida+ Vila Mariana;Clínica Médica;Exame;63986;5;12
+A01882;2025-11-19;B00411;Vida+ Asa Sul;Oftalmologia;Exame;19160;4;24
+A01883;2026-03-24;B01069;Vida+ Paulista;Oftalmologia;Consulta;12664;4;27
+A01884;2025-03-26;B00389;Vida+ Asa Sul;Ginecologia;Consulta;24120;4;2
+A01885;2025-04-20;B00651;Vida+ Setor Campinas;Pediatria;Consulta;23055;5;33
+A01886;2026-06-18;B00684;Vida+ Paulista;Fisioterapia;Consulta;23383;5;30
+A01887;2026-08-11;B00350;Vida+ Itaigara;Cardiologia;Consulta;16453;3;9
+A01888;2026-03-13;B00394;Vida+ Asa Sul;Oftalmologia;Internação;874378;2;22
+A01889;2026-05-29;B00419;Vida+ Setor Campinas;Cardiologia;Exame;32132;3;21
+A01890;2026-11-14;B00848;Vida+ Asa Sul;Ginecologia;Consulta;21496;4;37
+A01891;2026-04-05;B00499;Vida+ ?guas Claras;Neurologia;Exame;13727;1;37
+A01892;2026-11-17;B00906;Vida+ Vila Mariana;Ortopedia;Exame;28166;1;1
+A01893;2026-06-30;B01334;Vida+ Setor Bueno;Clínica Médica;Consulta;24563;5;32
+A01894;2025-06-04;B00433;Vida+ ?guas Claras;Fisioterapia;Exame;36719;5;31
+A01895;2025-02-17;B01079;Vida+ Asa Sul;Ortopedia;Exame;24423;3;31
+A01896;2025-03-02;B00957;Vida+ Itaigara;Pediatria;Consulta;14338;4;20
+A01897;2026-11-28;B00235;Vida+ Setor Bueno;Oftalmologia;Consulta;24704;5;38
+A01898;2026-10-26;B00583;Vida+ Asa Sul;Neurologia;Consulta;20809;5;1
+A01899;2025-11-16;B00688;Vida+ Itaigara;Clínica Médica;Consulta;30979;5;5
+A01900;2025-01-24;B00832;Vida+ Asa Sul;Ginecologia;Exame;25679;5;24
+A01901;2026-10-27;B00714;Vida+ Asa Sul;Pediatria;Consulta;27770;4;22
+A01902;2026-05-14;B00287;Vida+ Savassi;Neurologia;Consulta;19256;5;36
+A01903;2025-02-09;B01074;Vida+ Paulista;Pediatria;Consulta;18989;5;30
+A01904;2026-11-15;B00377;Vida+ Itaigara;Neurologia;Internação;1004532;5;24
+A01905;2026-02-21;B00823;Vida+ Paulista;Clínica Médica;Internação;1142863;5;10
+A01906;2026-07-16;B00038;Vida+ Itaigara;Ginecologia;Consulta;21916;3;12
+A01907;2026-08-13;B00772;Vida+ Setor Bueno;Fisioterapia;Consulta;13018;5;37
+A01908;2026-05-25;B00029;Vida+ Setor Bueno;Ginecologia;Consulta;31392;5;36
+A01909;2025-01-19;B00471;Vida+ Itaigara;Ginecologia;Consulta;24054;5;21
+A01910;2025-04-14;B00781;Vida+ Itaigara;Oftalmologia;Consulta;17222;4;39
+A01911;2025-08-26;B00229;Vida+ Savassi;Oftalmologia;Consulta;16380;3;17
+A01912;2026-04-09;B00809;Vida+ Savassi;Ortopedia;Exame;52838;5;23
+A01913;2026-10-17;B01197;Vida+ Itaigara;Fisioterapia;Terapia;14481;2;2
+A01914;2026-06-02;B01264;Vida+ Vila Mariana;Cardiologia;Exame;34576;4;8
+A01915;2026-05-23;B00193;Vida+ Setor Campinas;Clínica Médica;Exame;58946;3;37
+A01916;2025-09-29;B00518;Vida+ Vila Mariana;Cardiologia;Internação;1284252;4;33
+A01917;2025-04-18;B00758;Vida+ Savassi;Ginecologia;Consulta;17224;5;27
+A01918;2026-10-11;B00294;Vida+ Setor Campinas;Neurologia;Exame;49518;4;3
+A01919;2026-08-11;B00235;Vida+ Paulista;Fisioterapia;Exame;39789;4;20
+A01920;2025-05-19;B00043;Vida+ Paulista;Pediatria;Internação;777553;5;37
+A01921;2025-11-16;B00356;Vida+ Vila Mariana;Ginecologia;Exame;8138;5;11
+A01922;2025-11-15;B00895;Vida+ Itaigara;Neurologia;Exame;8193;3;27
+A01923;2025-07-15;B00579;Vida+ Savassi;Oftalmologia;Consulta;19064;4;22
+A01924;2026-03-17;B00313;Vida+ Setor Bueno;Pediatria;Consulta;22667;5;34
+A01925;2025-03-16;B00019;Vida+ ?guas Claras;Neurologia;Consulta;30594;5;25
+A01926;2026-05-08;B00695;Vida+ Asa Sul;Oftalmologia;Exame;30911;4;25
+A01927;2025-10-08;B01326;Vida+ Savassi;Clínica Médica;Exame;33000;4;6
+A01928;2025-11-11;B00067;Vida+ Savassi;Pediatria;Consulta;21774;5;29
+A01929;2026-02-21;B00963;Vida+ Savassi;Fisioterapia;Consulta;16949;3;16
+A01930;2026-03-16;B00900;Vida+ Itaigara;Ginecologia;Consulta;29641;4;20
+A01931;2025-05-07;B01190;Vida+ Itaigara;Ginecologia;Exame;38633;4;28
+A01932;2026-08-21;B00310;Vida+ Itaigara;Neurologia;Exame;42604;3;2
+A01933;2025-12-21;B01305;Vida+ Vila Mariana;Ortopedia;Consulta;31763;5;30
+A01934;2026-06-01;B00534;Vida+ Asa Sul;Oftalmologia;Consulta;16598;5;35
+A01935;2025-08-03;B00383;Vida+ Asa Sul;Pediatria;Exame;12311;3;28
+A01936;2025-04-20;B00991;Vida+ Vila Mariana;Clínica Médica;Exame;27467;4;36
+A01937;2026-07-01;B00454;Vida+ Paulista;Pediatria;Exame;13803;4;38
+A01938;2025-04-09;B01049;Vida+ Asa Sul;Cardiologia;Terapia;16368;4;32
+A01939;2026-03-10;B00277;Vida+ Asa Sul;Cardiologia;Consulta;29426;4;21
+A01940;2026-09-22;B01320;Vida+ ?guas Claras;Pediatria;Exame;12101;4;30
+A01941;2025-09-04;B01154;Vida+ Vila Mariana;Cardiologia;Exame;28490;4;32
+A01942;2026-08-17;B00173;Vida+ Asa Sul;Ginecologia;Internação;1147888;1;16
+A01943;2026-01-25;B00724;Vida+ Asa Sul;Neurologia;Consulta;19943;5;16
+A01944;2025-06-28;B00294;Vida+ Itaigara;Fisioterapia;Terapia;18835;5;5
+A01945;2025-12-11;B00215;Vida+ Savassi;Ginecologia;Terapia;25386;3;31
+A01946;2025-02-14;B00852;Vida+ Savassi;Cardiologia;Consulta;13206;4;3
+A01947;2026-09-21;B01192;Vida+ Vila Mariana;Clínica Médica;Internação;722045;5;35
+A01948;2026-08-01;B01253;Vida+ Vila Mariana;Oftalmologia;Consulta;15678;5;21
+A01949;2026-01-19;B00102;Vida+ Paulista;Ginecologia;Consulta;23046;5;22
+A01950;2025-06-17;B00233;Vida+ Itaigara;Clínica Médica;Internação;775627;4;39
+A01951;2026-04-10;B00170;Vida+ Itaigara;Pediatria;Consulta;23571;3;0
+A01952;2025-06-08;B00054;Vida+ Asa Sul;Oftalmologia;Terapia;23528;5;15
+A01953;2025-02-10;B00988;Vida+ Asa Sul;Ortopedia;Consulta;31698;5;19
+A01954;2025-12-01;B01338;Vida+ Vila Mariana;Ortopedia;Exame;11597;3;9
+A01955;2025-12-05;B00357;Vida+ Savassi;Pediatria;Consulta;15458;5;26
+A01956;2025-12-02;B00525;Vida+ Asa Sul;Cardiologia;Consulta;17934;5;27
+A01957;2025-10-30;B01003;Vida+ ?guas Claras;Neurologia;Exame;21379;3;21
+A01958;2026-01-05;B01230;Vida+ Itaigara;Fisioterapia;Exame;39126;2;32
+A01959;2026-08-11;B00356;Vida+ Itaigara;Ginecologia;Internação;522687;4;23
+A01960;2026-05-05;B00718;Vida+ ?guas Claras;Oftalmologia;Exame;44954;4;36
+A01961;2026-07-07;B01010;Vida+ ?guas Claras;Clínica Médica;Exame;8775;5;29
+A01962;2026-09-24;B01191;Vida+ Asa Sul;Pediatria;Terapia;11849;5;3
+A01963;2025-08-21;B00743;Vida+ Asa Sul;Neurologia;Internação;496099;4;32
+A01964;2026-03-07;B01190;Vida+ Setor Campinas;Neurologia;Consulta;12367;2;12
+A01965;2026-09-25;B01387;Vida+ Paulista;Pediatria;Consulta;18537;1;37
+A01966;2025-06-28;B00785;Vida+ Asa Sul;Pediatria;Consulta;13545;4;11
+A01967;2026-02-13;B00465;Vida+ Paulista;Cardiologia;Exame;29610;4;36
+A01968;2025-07-14;B00216;Vida+ Asa Sul;Cardiologia;Terapia;17605;5;4
+A01969;2025-10-30;B00649;Vida+ Vila Mariana;Neurologia;Exame;10633;5;24
+A01970;2026-01-06;B00060;Vida+ Setor Bueno;Clínica Médica;Exame;8323;5;32
+A01971;2026-03-28;B00477;Vida+ ?guas Claras;Ortopedia;Consulta;28051;5;14
+A01972;2026-04-29;B00886;Vida+ Paulista;Oftalmologia;Consulta;15642;3;26
+A01973;2025-07-10;B01080;Vida+ Setor Campinas;Fisioterapia;Consulta;31884;2;16
+A01974;2025-01-23;B00346;Vida+ Itaigara;Ortopedia;Exame;63111;4;17
+A01975;2025-03-25;B01361;Vida+ Itaigara;Clínica Médica;Consulta;19344;3;13
+A01976;2026-05-23;B01398;Vida+ Vila Mariana;Oftalmologia;Consulta;15264;5;12
+A01977;2026-06-20;B01279;Vida+ Setor Bueno;Ginecologia;Consulta;28313;5;9
+A01978;2025-04-19;B00650;Vida+ Setor Bueno;Cardiologia;Consulta;13333;3;10
+A01979;2026-05-28;B00639;Vida+ ?guas Claras;Neurologia;Consulta;31323;4;2
+A01980;2025-07-28;B00909;Vida+ Setor Bueno;Fisioterapia;Exame;59054;5;10
+A01981;2025-01-01;B01398;Vida+ Setor Campinas;Ginecologia;Exame;42035;4;37
+A01982;2026-07-10;B00721;Vida+ Vila Mariana;Clínica Médica;Exame;18947;1;4
+A01983;2025-04-03;B01010;Vida+ Setor Campinas;Cardiologia;Terapia;17384;4;8
+A01984;2025-04-27;B00213;Vida+ Savassi;Fisioterapia;Internação;518803;4;3
+A01985;2026-10-09;B01332;Vida+ Setor Bueno;Fisioterapia;Terapia;12597;5;38
+A01986;2026-01-25;B00733;Vida+ Setor Campinas;Neurologia;Consulta;12244;2;2
+A01987;2026-10-28;B00650;Vida+ Itaigara;Ortopedia;Exame;52525;5;28
+A01988;2026-07-21;B00305;Vida+ Itaigara;Cardiologia;Internação;417728;5;8
+A01989;2025-06-26;B00621;Vida+ Setor Bueno;Cardiologia;Exame;22448;5;12
+A01990;2026-02-10;B00894;Vida+ Savassi;Neurologia;Consulta;30191;4;5
+A01991;2025-03-05;B01320;Vida+ Setor Campinas;Neurologia;Terapia;12020;3;3
+A01992;2025-09-25;B00820;Vida+ Asa Sul;Pediatria;Terapia;18296;5;23
+A01993;2026-10-05;B00693;Vida+ Savassi;Pediatria;Consulta;17581;5;15
+A01994;2026-05-23;B00588;Vida+ Setor Campinas;Neurologia;Consulta;18495;5;9
+A01995;2025-10-04;B01189;Vida+ ?guas Claras;Clínica Médica;Terapia;16882;5;25
+A01996;2025-04-09;B00437;Vida+ Vila Mariana;Cardiologia;Consulta;30626;5;11
+A01997;2025-09-05;B01296;Vida+ Setor Bueno;Clínica Médica;Consulta;30929;4;33
+A01998;2026-05-11;B01097;Vida+ Setor Campinas;Oftalmologia;Consulta;21057;4;4
+A01999;2026-06-24;B00466;Vida+ Asa Sul;Neurologia;Internação;399255;5;25
+A02000;2026-10-17;B00581;Vida+ Vila Mariana;Neurologia;Terapia;23405;4;10
+A02001;2026-11-02;B01338;Vida+ Vila Mariana;Pediatria;Consulta;20640;5;1
+A02002;2026-05-30;B00738;Vida+ Savassi;Oftalmologia;Exame;55690;3;32
+A02003;2025-11-24;B00100;Vida+ Itaigara;Clínica Médica;Exame;53324;4;0
+A02004;2025-04-29;B01062;Vida+ ?guas Claras;Ginecologia;Terapia;18912;5;10
+A02005;2026-09-28;B00735;Vida+ Savassi;Clínica Médica;Consulta;18551;5;37
+A02006;2025-12-25;B00990;Vida+ Savassi;Cardiologia;Consulta;22612;4;6
+A02007;2025-02-20;B00813;Vida+ Paulista;Ortopedia;Consulta;17760;4;25
+A02008;2025-12-21;B00552;Vida+ Asa Sul;Ginecologia;Consulta;15550;4;25
+A02009;2025-01-27;B01046;Vida+ Asa Sul;Ginecologia;Terapia;18036;4;30
+A02010;2026-11-15;B00242;Vida+ Vila Mariana;Oftalmologia;Consulta;24053;5;5
+A02011;2025-06-14;B00430;Vida+ Paulista;Cardiologia;Internação;487622;4;19
+A02012;2025-08-08;B01064;Vida+ ?guas Claras;Ginecologia;Consulta;14465;3;18
+A02013;2025-09-25;B00189;Vida+ Paulista;Neurologia;Consulta;27823;4;28
+A02014;2025-07-26;B00647;Vida+ Vila Mariana;Pediatria;Consulta;25990;5;7
+A02015;2026-11-24;B00634;Vida+ Savassi;Clínica Médica;Exame;42724;3;17
+A02016;2026-05-08;B00535;Vida+ Setor Bueno;Oftalmologia;Consulta;24989;4;24
+A02017;2025-05-27;B00702;Vida+ Asa Sul;Oftalmologia;Exame;64793;3;38
+A02018;2025-08-20;B01313;Vida+ Asa Sul;Oftalmologia;Exame;28456;5;27
+A02019;2026-09-15;B01243;Vida+ Paulista;Ginecologia;Exame;24836;5;19
+A02020;2025-12-23;B00930;Vida+ Savassi;Pediatria;Consulta;22411;5;16
+A02021;2025-03-15;B00262;Vida+ Savassi;Cardiologia;Exame;21643;3;26
+A02022;2025-09-03;B01343;Vida+ Paulista;Clínica Médica;Exame;14093;4;7
+A02023;2026-11-24;B00091;Vida+ Savassi;Neurologia;Terapia;16480;5;38
+A02024;2025-10-23;B00213;Vida+ Savassi;Pediatria;Internação;436165;5;7
+A02025;2025-02-04;B01143;Vida+ Vila Mariana;Pediatria;Internação;866569;4;28
+A02026;2025-03-02;B01179;Vida+ Itaigara;Pediatria;Internação;934938;5;9
+A02027;2026-06-24;B00724;Vida+ Vila Mariana;Pediatria;Consulta;21594;3;9
+A02028;2026-03-11;B01135;Vida+ Savassi;Ortopedia;Terapia;16012;2;0
+A02029;2026-09-03;B00429;Vida+ Vila Mariana;Cardiologia;Terapia;15958;5;2
+A02030;2026-07-11;B00618;Vida+ Itaigara;Pediatria;Consulta;22806;3;25
+A02031;2026-03-25;B00474;Vida+ Setor Bueno;Cardiologia;Terapia;13573;4;2
+A02032;2025-09-30;B00811;Vida+ Savassi;Neurologia;Consulta;28846;4;1
+A02033;2025-01-16;B00032;Vida+ ?guas Claras;Pediatria;Internação;1308404;4;37
+A02034;2025-07-29;B00541;Vida+ Setor Bueno;Cardiologia;Exame;52406;2;22
+A02035;2026-10-30;B00476;Vida+ ?guas Claras;Clínica Médica;Consulta;28119;3;36
+A02036;2026-05-08;B01212;Vida+ Savassi;Oftalmologia;Consulta;22308;5;8
+A02037;2026-01-16;B00873;Vida+ Itaigara;Cardiologia;Consulta;18422;5;37
+A02038;2025-02-04;B00914;Vida+ Asa Sul;Ginecologia;Consulta;20219;5;19
+A02039;2026-11-10;B00823;Vida+ Paulista;Pediatria;Exame;13164;5;39
+A02040;2025-04-06;B00214;Vida+ ?guas Claras;Oftalmologia;Exame;50383;2;9
+A02041;2025-04-27;B00390;Vida+ Itaigara;Clínica Médica;Consulta;16607;4;3
+A02042;2025-08-09;B00995;Vida+ Paulista;Clínica Médica;Consulta;20283;5;23
+A02043;2025-01-15;B00588;Vida+ ?guas Claras;Ortopedia;Internação;330493;3;3
+A02044;2025-10-04;B00920;Vida+ Itaigara;Ortopedia;Consulta;17971;5;37
+A02045;2026-01-04;B00658;Vida+ Asa Sul;Ginecologia;Consulta;30900;5;23
+A02046;2025-12-10;B00449;Vida+ Setor Campinas;Fisioterapia;Exame;43583;3;0
+A02047;2025-06-12;B00071;Vida+ ?guas Claras;Fisioterapia;Consulta;22974;5;24
+A02048;2025-11-18;B00658;Vida+ Asa Sul;Cardiologia;Internação;916574;5;31
+A02049;2026-07-07;B00539;Vida+ Itaigara;Oftalmologia;Internação;767687;5;17
+A02050;2026-07-06;B00163;Vida+ Vila Mariana;Neurologia;Terapia;14710;3;38
+A02051;2026-10-14;B00741;Vida+ Setor Bueno;Oftalmologia;Consulta;30464;5;16
+A02052;2025-10-15;B00020;Vida+ Savassi;Clínica Médica;Exame;14671;4;19
+A02053;2026-09-04;B01392;Vida+ Paulista;Clínica Médica;Consulta;30495;2;8
+A02054;2026-10-05;B00161;Vida+ Itaigara;Clínica Médica;Consulta;18982;5;2
+A02055;2025-01-20;B01170;Vida+ Setor Bueno;Neurologia;Exame;52655;4;17
+A02056;2025-09-21;B00012;Vida+ Asa Sul;Clínica Médica;Consulta;12804;4;0
+A02057;2025-09-18;B00735;Vida+ Itaigara;Fisioterapia;Exame;29947;5;11
+A02058;2026-03-28;B00719;Vida+ Savassi;Oftalmologia;Terapia;16500;4;35
+A02059;2025-05-26;B00578;Vida+ Setor Campinas;Ginecologia;Exame;15669;4;2
+A02060;2026-06-28;B00081;Vida+ Vila Mariana;Oftalmologia;Terapia;21815;3;20
+A02061;2025-04-20;B00787;Vida+ ?guas Claras;Ortopedia;Consulta;25625;4;22
+A02062;2026-08-03;B00676;Vida+ Asa Sul;Neurologia;Consulta;16805;4;0
+A02063;2025-03-14;B01019;Vida+ Itaigara;Cardiologia;Internação;987787;5;19
+A02064;2026-11-09;B00794;Vida+ Paulista;Cardiologia;Internação;980944;5;35
+A02065;2025-06-10;B00507;Vida+ Setor Bueno;Fisioterapia;Exame;30914;2;14
+A02066;2025-04-13;B00847;Vida+ Itaigara;Neurologia;Terapia;14449;5;11
+A02067;2026-10-22;B01035;Vida+ Savassi;Neurologia;Exame;46941;3;26
+A02068;2026-06-05;B00138;Vida+ Setor Bueno;Pediatria;Consulta;29278;5;10
+A02069;2026-11-29;B00572;Vida+ Vila Mariana;Ortopedia;Exame;52525;4;28
+A02070;2025-04-05;B00546;Vida+ Itaigara;Neurologia;Terapia;10320;1;26
+A02071;2026-07-12;B00523;Vida+ Setor Campinas;Pediatria;Consulta;29639;5;6
+A02072;2026-07-28;B01031;Vida+ Vila Mariana;Clínica Médica;Exame;44709;4;9
+A02073;2026-10-16;B01380;Vida+ Vila Mariana;Ginecologia;Consulta;28056;5;18
+A02074;2026-06-28;B00093;Vida+ ?guas Claras;Pediatria;Consulta;17483;3;4
+A02075;2026-07-05;B00931;Vida+ Setor Bueno;Ginecologia;Consulta;14535;4;17
+A02076;2026-04-14;B00886;Vida+ Setor Campinas;Ginecologia;Consulta;27070;5;3
+A02077;2025-07-14;B00748;Vida+ Savassi;Ginecologia;Consulta;28772;3;23
+A02078;2025-08-04;B00232;Vida+ Vila Mariana;Ginecologia;Exame;57286;4;37
+A02079;2025-12-30;B00862;Vida+ Vila Mariana;Oftalmologia;Consulta;23503;2;14
+A02080;2025-08-06;B01211;Vida+ Setor Campinas;Fisioterapia;Exame;10645;4;11
+A02081;2026-05-08;B00228;Vida+ Itaigara;Clínica Médica;Consulta;19108;4;33
+A02082;2025-02-26;B00277;Vida+ ?guas Claras;Clínica Médica;Terapia;21155;4;38
+A02083;2025-10-16;B00074;Vida+ ?guas Claras;Fisioterapia;Consulta;28244;3;15
+A02084;2026-05-18;B00530;Vida+ Itaigara;Neurologia;Exame;28345;5;28
+A02085;2026-02-04;B01379;Vida+ Setor Campinas;Pediatria;Exame;21795;4;10
+A02086;2025-12-08;B00055;Vida+ ?guas Claras;Pediatria;Consulta;27606;5;6
+A02087;2026-04-27;B00268;Vida+ Savassi;Fisioterapia;Terapia;16225;4;20
+A02088;2025-03-03;B01138;Vida+ Itaigara;Ortopedia;Exame;49916;5;17
+A02089;2025-08-29;B00840;Vida+ Setor Campinas;Clínica Médica;Consulta;27759;3;18
+A02090;2025-11-10;B00542;Vida+ Savassi;Neurologia;Exame;19203;4;2
+A02091;2026-02-12;B00211;Vida+ Setor Campinas;Oftalmologia;Exame;20764;4;31
+A02092;2025-09-20;B00286;Vida+ Itaigara;Fisioterapia;Exame;14051;5;22
+A02093;2025-04-25;B00798;Vida+ Paulista;Ginecologia;Consulta;23638;2;33
+A02094;2025-06-27;B00703;Vida+ Savassi;Oftalmologia;Consulta;12721;4;2
+A02095;2026-05-03;B01086;Vida+ Asa Sul;Fisioterapia;Consulta;24497;3;2
+A02096;2025-01-22;B01073;Vida+ Setor Bueno;Pediatria;Exame;20298;5;12
+A02097;2025-01-19;B00290;Vida+ Paulista;Fisioterapia;Exame;25080;3;39
+A02098;2025-06-29;B00571;Vida+ Itaigara;Cardiologia;Exame;39475;3;15
+A02099;2025-12-27;B01251;Vida+ Setor Bueno;Cardiologia;Exame;44757;3;33
+A02100;2025-09-27;B00081;Vida+ Paulista;Cardiologia;Consulta;31818;4;22
+A02101;2025-04-07;B00539;Vida+ Setor Campinas;Oftalmologia;Terapia;19441;3;3
+A02102;2025-07-13;B00473;Vida+ Asa Sul;Oftalmologia;Consulta;24054;4;17
+A02103;2026-08-17;B00520;Vida+ Savassi;Pediatria;Consulta;23479;5;33
+A02104;2025-08-01;B00987;Vida+ ?guas Claras;Neurologia;Exame;58537;4;11
+A02105;2026-05-06;B00495;Vida+ Itaigara;Oftalmologia;Consulta;13074;4;32
+A02106;2026-04-05;B00973;Vida+ Savassi;Cardiologia;Exame;64740;5;32
+A02107;2026-01-02;B00096;Vida+ ?guas Claras;Oftalmologia;Consulta;15957;4;24
+A02108;2026-11-02;B01298;Vida+ Itaigara;Pediatria;Consulta;25819;3;38
+A02109;2026-05-15;B01207;Vida+ Paulista;Neurologia;Exame;57055;3;6
+A02110;2026-03-23;B00907;Vida+ Savassi;Fisioterapia;Exame;35367;4;21
+A02111;2025-03-27;B00107;Vida+ Itaigara;Clínica Médica;Terapia;17089;5;34
+A02112;2026-01-22;B01271;Vida+ Setor Campinas;Oftalmologia;Consulta;15652;5;4
+A02113;2025-08-14;B00153;Vida+ Asa Sul;Ortopedia;Consulta;12364;2;3
+A02114;2026-04-17;B00210;Vida+ Setor Bueno;Ortopedia;Terapia;19522;5;9
+A02115;2026-04-13;B00116;Vida+ Savassi;Ginecologia;Exame;28771;4;3
+A02116;2025-08-16;B00733;Vida+ ?guas Claras;Clínica Médica;Exame;12500;4;8
+A02117;2025-03-23;B00063;Vida+ Setor Bueno;Oftalmologia;Consulta;22223;4;17
+A02118;2025-04-04;B00449;Vida+ Vila Mariana;Clínica Médica;Consulta;25888;5;28
+A02119;2026-04-18;B00564;Vida+ Paulista;Cardiologia;Terapia;24483;4;16
+A02120;2026-05-27;B00478;Vida+ Asa Sul;Ortopedia;Consulta;30874;5;28
+A02121;2026-04-01;B00437;Vida+ Vila Mariana;Pediatria;Terapia;13776;5;32
+A02122;2025-03-27;B00012;Vida+ Setor Bueno;Neurologia;Exame;40243;4;3
+A02123;2026-07-19;B01263;Vida+ Savassi;Ortopedia;Exame;62109;5;10
+A02124;2026-03-02;B00159;Vida+ Paulista;Ginecologia;Terapia;15354;5;23
+A02125;2025-02-24;B00351;Vida+ ?guas Claras;Cardiologia;Terapia;25613;4;13
+A02126;2025-10-11;B00965;Vida+ Setor Bueno;Cardiologia;Exame;55312;5;1
+A02127;2025-11-07;B00695;Vida+ Asa Sul;Cardiologia;Exame;58968;5;36
+A02128;2026-08-09;B00672;Vida+ Setor Campinas;Clínica Médica;Exame;55340;3;16
+A02129;2025-10-08;B01013;Vida+ Vila Mariana;Ginecologia;Exame;31776;5;10
+A02130;2025-12-07;B00771;Vida+ Savassi;Oftalmologia;Exame;34915;1;10
+A02131;2026-02-15;B00535;Vida+ Asa Sul;Ginecologia;Consulta;23813;4;29
+A02132;2025-04-23;B01008;Vida+ ?guas Claras;Neurologia;Exame;58149;5;6
+A02133;2025-04-22;B00238;Vida+ Itaigara;Cardiologia;Exame;29812;4;22
+A02134;2026-08-05;B01023;Vida+ ?guas Claras;Oftalmologia;Terapia;24567;2;6
+A02135;2026-07-16;B00782;Vida+ ?guas Claras;Clínica Médica;Exame;22971;5;3
+A02136;2025-10-13;B00282;Vida+ Itaigara;Ortopedia;Consulta;26974;4;25
+A02137;2025-03-04;B00710;Vida+ Asa Sul;Cardiologia;Exame;26719;3;17
+A02138;2026-03-02;B00363;Vida+ Setor Campinas;Neurologia;Exame;58032;5;17
+A02139;2025-09-18;B00129;Vida+ Setor Campinas;Cardiologia;Consulta;17896;5;37
+A02140;2026-01-27;B01351;Vida+ Setor Bueno;Fisioterapia;Consulta;25067;2;21
+A02141;2025-08-14;B00873;Vida+ ?guas Claras;Fisioterapia;Terapia;12466;5;23
+A02142;2026-04-24;B00802;Vida+ Setor Campinas;Cardiologia;Exame;46940;4;4
+A02143;2025-03-27;B00661;Vida+ Asa Sul;Clínica Médica;Consulta;27930;4;3
+A02144;2026-04-14;B00713;Vida+ Setor Bueno;Clínica Médica;Internação;286097;4;18
+A02145;2026-06-04;B00582;Vida+ ?guas Claras;Oftalmologia;Consulta;21131;3;25
+A02146;2026-05-09;B00094;Vida+ Setor Campinas;Ginecologia;Terapia;17809;5;24
+A02147;2025-07-01;B01134;Vida+ Paulista;Neurologia;Consulta;23723;3;8
+A02148;2026-08-30;B00310;Vida+ Setor Bueno;Oftalmologia;Terapia;12535;5;29
+A02149;2026-07-02;B00455;Vida+ Paulista;Ginecologia;Exame;62362;4;38
+A02150;2025-02-25;B01073;Vida+ Setor Bueno;Ortopedia;Exame;47157;2;23
+A02151;2025-10-21;B00953;Vida+ Setor Campinas;Clínica Médica;Internação;381476;5;6
+A02152;2025-05-13;B00125;Vida+ Paulista;Ginecologia;Exame;13474;1;22
+A02153;2026-01-02;B01006;Vida+ Asa Sul;Cardiologia;Consulta;28998;5;6
+A02154;2026-11-01;B00816;Vida+ Paulista;Fisioterapia;Consulta;13245;5;37
+A02155;2026-09-30;B00217;Vida+ ?guas Claras;Cardiologia;Exame;30311;5;30
+A02156;2026-02-28;B00311;Vida+ Setor Campinas;Oftalmologia;Consulta;22833;4;34
+A02157;2025-02-25;B00272;Vida+ ?guas Claras;Pediatria;Consulta;31616;4;19
+A02158;2025-03-04;B01268;Vida+ Savassi;Ortopedia;Terapia;15219;4;1
+A02159;2025-01-21;B00794;Vida+ Itaigara;Clínica Médica;Exame;42914;5;37
+A02160;2026-10-28;B01145;Vida+ Vila Mariana;Cardiologia;Internação;1195290;4;8
+A02161;2025-05-01;B00115;Vida+ Asa Sul;Clínica Médica;Terapia;16992;4;11
+A02162;2025-09-04;B01155;Vida+ Paulista;Clínica Médica;Consulta;27129;4;2
+A02163;2025-11-17;B01332;Vida+ Setor Campinas;Clínica Médica;Exame;48408;5;34
+A02164;2025-02-09;B00787;Vida+ Itaigara;Pediatria;Exame;34807;5;0
+A02165;2026-09-18;B00105;Vida+ ?guas Claras;Pediatria;Consulta;13153;4;5
+A02166;2026-08-14;B00049;Vida+ Savassi;Fisioterapia;Exame;32250;4;39
+A02167;2025-02-18;B00657;Vida+ Asa Sul;Cardiologia;Consulta;29900;4;38
+A02168;2025-12-03;B00612;Vida+ Vila Mariana;Pediatria;Terapia;24446;4;0
+A02169;2026-05-12;B00630;Vida+ Asa Sul;Ginecologia;Consulta;15198;3;13
+A02170;2025-06-17;B00706;Vida+ ?guas Claras;Pediatria;Consulta;15675;4;5
+A02171;2025-03-16;B00655;Vida+ ?guas Claras;Clínica Médica;Exame;14672;4;10
+A02172;2026-03-25;B01133;Vida+ Vila Mariana;Oftalmologia;Consulta;12269;4;8
+A02173;2025-05-04;B01087;Vida+ Itaigara;Cardiologia;Internação;854427;4;3
+A02174;2025-05-11;B00046;Vida+ Asa Sul;Fisioterapia;Consulta;17165;5;39
+A02175;2026-01-18;B00139;Vida+ ?guas Claras;Ginecologia;Exame;41087;5;8
+A02176;2025-06-07;B00969;Vida+ Setor Campinas;Ortopedia;Internação;1158745;4;22
+A02177;2025-09-29;B00918;Vida+ Paulista;Fisioterapia;Terapia;23397;4;22
+A02178;2026-01-14;B00365;Vida+ Paulista;Clínica Médica;Consulta;19509;2;16
+A02179;2025-02-16;B00899;Vida+ Setor Bueno;Ortopedia;Consulta;18033;5;4
+A02180;2026-09-17;B00609;Vida+ Setor Bueno;Ortopedia;Consulta;24903;4;32
+A02181;2026-03-17;B00798;Vida+ Itaigara;Pediatria;Exame;32548;4;17
+A02182;2025-07-19;B00173;Vida+ Itaigara;Oftalmologia;Exame;47500;5;31
+A02183;2026-03-07;B01131;Vida+ Setor Bueno;Oftalmologia;Consulta;12634;4;12
+A02184;2025-10-28;B00782;Vida+ Paulista;Cardiologia;Consulta;22682;5;23
+A02185;2025-08-22;B00492;Vida+ Asa Sul;Ortopedia;Internação;502292;4;32
+A02186;2025-08-16;B01062;Vida+ Paulista;Cardiologia;Consulta;25228;4;30
+A02187;2026-09-18;B01350;Vida+ Savassi;Fisioterapia;Consulta;12323;1;31
+A02188;2026-07-14;B00892;Vida+ Setor Campinas;Ginecologia;Consulta;22301;4;32
+A02189;2026-02-03;B00088;Vida+ Savassi;Fisioterapia;Exame;25925;5;24
+A02190;2025-07-27;B00847;Vida+ Asa Sul;Oftalmologia;Terapia;13282;5;7
+A02191;2026-07-23;B01077;Vida+ Savassi;Pediatria;Consulta;15798;5;22
+A02192;2026-09-16;B01190;Vida+ Savassi;Neurologia;Consulta;21282;2;27
+A02193;2026-06-21;B00812;Vida+ Savassi;Cardiologia;Consulta;12063;4;25
+A02194;2026-02-28;B00386;Vida+ Setor Campinas;Fisioterapia;Exame;38061;5;6
+A02195;2025-03-11;B00868;Vida+ Setor Campinas;Clínica Médica;Exame;8784;5;35
+A02196;2026-06-01;B01395;Vida+ Setor Bueno;Ortopedia;Internação;824704;2;29
+A02197;2025-06-25;B01115;Vida+ Itaigara;Ginecologia;Consulta;18450;5;16
+A02198;2026-11-25;B00921;Vida+ Savassi;Ortopedia;Exame;43983;3;24
+A02199;2026-09-12;B00907;Vida+ Asa Sul;Pediatria;Exame;15028;5;21
+A02200;2025-01-05;B01266;Vida+ ?guas Claras;Neurologia;Consulta;17148;4;18
+A02201;2025-10-06;B01094;Vida+ Paulista;Pediatria;Exame;22533;5;12
+A02202;2026-04-14;B01300;Vida+ Savassi;Ginecologia;Consulta;13197;3;2
+A02203;2025-01-31;B00865;Vida+ Setor Campinas;Ginecologia;Terapia;14762;4;25
+A02204;2026-05-03;B01302;Vida+ Itaigara;Pediatria;Terapia;20245;4;28
+A02205;2025-08-05;B00912;Vida+ Savassi;Oftalmologia;Consulta;26120;5;17
+A02206;2026-06-23;B01081;Vida+ Vila Mariana;Clínica Médica;Consulta;17746;5;13
+A02207;2026-05-14;B01107;Vida+ Setor Bueno;Pediatria;Terapia;20107;4;28
+A02208;2025-06-21;B00245;Vida+ Vila Mariana;Oftalmologia;Consulta;19753;3;19
+A02209;2025-09-16;B00505;Vida+ Paulista;Cardiologia;Exame;36316;4;17
+A02210;2025-02-09;B00721;Vida+ Vila Mariana;Ginecologia;Exame;32777;2;12
+A02211;2026-03-28;B01067;Vida+ Itaigara;Ginecologia;Consulta;17061;1;4
+A02212;2025-10-29;B00833;Vida+ Setor Campinas;Ortopedia;Consulta;14336;5;19
+A02213;2026-03-14;B00703;Vida+ Savassi;Oftalmologia;Exame;59468;5;12
+A02214;2026-07-30;B00865;Vida+ Setor Campinas;Fisioterapia;Consulta;15490;3;24
+A02215;2025-06-15;B00278;Vida+ Setor Campinas;Fisioterapia;Terapia;19854;2;26
+A02216;2025-09-24;B00214;Vida+ Paulista;Ortopedia;Consulta;20765;5;9
+A02217;2026-07-05;B01077;Vida+ Paulista;Pediatria;Consulta;24322;5;33
+A02218;2026-09-13;B01075;Vida+ Setor Campinas;Ortopedia;Exame;16842;5;10
+A02219;2026-03-08;B00383;Vida+ Setor Campinas;Ginecologia;Exame;64028;2;14
+A02220;2025-10-03;B01314;Vida+ Asa Sul;Neurologia;Consulta;16015;5;3
+A02221;2026-08-17;B00330;Vida+ Setor Campinas;Ortopedia;Consulta;21620;5;0
+A02222;2025-02-23;B00159;Vida+ Savassi;Ginecologia;Consulta;20251;4;15
+A02223;2026-08-23;B00889;Vida+ Setor Bueno;Neurologia;Internação;957452;2;36
+A02224;2025-02-18;B01224;Vida+ Setor Bueno;Ginecologia;Consulta;19844;5;23
+A02225;2025-12-14;B00637;Vida+ Paulista;Clínica Médica;Consulta;13093;4;20
+A02226;2026-02-14;B00267;Vida+ Vila Mariana;Neurologia;Consulta;29243;5;6
+A02227;2026-10-25;B00645;Vida+ Savassi;Ortopedia;Internação;660659;5;22
+A02228;2026-04-14;B00405;Vida+ Asa Sul;Fisioterapia;Terapia;22379;3;4
+A02229;2026-01-18;B00819;Vida+ Setor Bueno;Clínica Médica;Terapia;21991;2;21
+A02230;2025-03-09;B00242;Vida+ Vila Mariana;Cardiologia;Exame;20163;5;0
+A02231;2025-02-04;B00046;Vida+ Setor Campinas;Neurologia;Consulta;15522;5;39
+A02232;2025-09-21;B00503;Vida+ Itaigara;Neurologia;Terapia;22204;4;5
+A02233;2025-12-31;B00125;Vida+ ?guas Claras;Pediatria;Consulta;17688;5;26
+A02234;2025-03-25;B00843;Vida+ Asa Sul;Ortopedia;Consulta;22166;5;35
+A02235;2026-07-17;B01101;Vida+ Vila Mariana;Oftalmologia;Consulta;19183;5;22
+A02236;2026-08-01;B00384;Vida+ Asa Sul;Neurologia;Terapia;21578;5;35
+A02237;2026-06-27;B00338;Vida+ Paulista;Clínica Médica;Consulta;28116;3;36
+A02238;2025-08-25;B00042;Vida+ Paulista;Ortopedia;Consulta;24061;4;28
+A02239;2025-10-22;B00466;Vida+ Paulista;Ortopedia;Consulta;23862;4;27
+A02240;2026-05-26;B01318;Vida+ Itaigara;Clínica Médica;Exame;24811;5;18
+A02241;2025-09-26;B01304;Vida+ Setor Campinas;Neurologia;Consulta;30270;4;31
+A02242;2026-06-07;B00433;Vida+ Itaigara;Cardiologia;Exame;40086;1;18
+A02243;2026-11-06;B00153;Vida+ Asa Sul;Clínica Médica;Terapia;19542;4;11
+A02244;2026-09-21;B01041;Vida+ Savassi;Pediatria;Terapia;11056;5;5
+A02245;2025-05-10;B00868;Vida+ ?guas Claras;Oftalmologia;Consulta;31208;4;30
+A02246;2025-07-04;B00583;Vida+ Setor Bueno;Clínica Médica;Terapia;15478;4;22
+A02247;2026-01-06;B01083;Vida+ Itaigara;Pediatria;Exame;23076;5;35
+A02248;2025-04-30;B01333;Vida+ Savassi;Pediatria;Consulta;17736;5;11
+A02249;2026-04-24;B00055;Vida+ Asa Sul;Ginecologia;Exame;56639;4;37
+A02250;2025-12-03;B01250;Vida+ Itaigara;Pediatria;Consulta;18453;4;29
+A02251;2025-10-03;B00668;Vida+ Asa Sul;Fisioterapia;Exame;19928;5;33
+A02252;2025-06-17;B00151;Vida+ Setor Bueno;Cardiologia;Consulta;15649;4;6
+A02253;2026-06-08;B00162;Vida+ ?guas Claras;Neurologia;Terapia;14201;4;22
+A02254;2026-04-21;B01302;Vida+ Vila Mariana;Clínica Médica;Exame;35792;4;1
+A02255;2026-01-15;B01322;Vida+ Asa Sul;Ginecologia;Consulta;30652;4;8
+A02256;2025-07-03;B00523;Vida+ Paulista;Ortopedia;Consulta;20548;4;0
+A02257;2026-09-13;B01076;Vida+ Asa Sul;Neurologia;Exame;50106;2;20
+A02258;2026-10-19;B00495;Vida+ Vila Mariana;Fisioterapia;Terapia;17914;4;28
+A02259;2026-09-28;B01207;Vida+ Setor Campinas;Pediatria;Exame;30161;5;32
+A02260;2025-10-11;B00549;Vida+ Setor Bueno;Pediatria;Consulta;31636;5;18
+A02261;2026-08-06;B00315;Vida+ Savassi;Ginecologia;Exame;54088;5;0
+A02262;2025-12-27;B00215;Vida+ ?guas Claras;Oftalmologia;Consulta;15318;5;17
+A02263;2026-05-21;B00203;Vida+ ?guas Claras;Oftalmologia;Internação;1102723;3;8
+A02264;2026-04-02;B01176;Vida+ Paulista;Cardiologia;Terapia;22687;4;11
+A02265;2026-01-28;B00131;Vida+ Setor Campinas;Cardiologia;Exame;56984;4;25
+A02266;2025-01-21;B00042;Vida+ Asa Sul;Ortopedia;Consulta;21974;4;26
+A02267;2026-01-01;B01069;Vida+ Vila Mariana;Clínica Médica;Exame;51801;4;25
+A02268;2025-08-21;B01051;Vida+ Asa Sul;Ginecologia;Terapia;13092;5;0
+A02269;2026-05-23;B00785;Vida+ Paulista;Ortopedia;Terapia;21682;4;23
+A02270;2025-06-21;B01020;Vida+ Itaigara;Ginecologia;Internação;1147672;3;36
+A02271;2026-05-03;B00650;Vida+ Paulista;Cardiologia;Exame;12372;5;6
+A02272;2025-07-31;B01104;Vida+ Vila Mariana;Ortopedia;Consulta;29184;2;13
+A02273;2025-04-10;B00636;Vida+ Itaigara;Neurologia;Exame;45285;4;31
+A02274;2026-08-02;B00770;Vida+ Itaigara;Oftalmologia;Consulta;31381;5;38
+A02275;2026-01-29;B00361;Vida+ Itaigara;Pediatria;Exame;39513;1;22
+A02276;2025-05-25;B01010;Vida+ Vila Mariana;Cardiologia;Terapia;23500;4;36
+A02277;2026-02-28;B01082;Vida+ ?guas Claras;Clínica Médica;Exame;44882;2;26
+A02278;2025-06-09;B00716;Vida+ Setor Bueno;Cardiologia;Terapia;22644;5;3
+A02279;2026-04-09;B00268;Vida+ Asa Sul;Fisioterapia;Exame;28242;3;11
+A02280;2026-03-01;B00880;Vida+ Setor Bueno;Ginecologia;Exame;53943;5;27
+A02281;2025-04-05;B00682;Vida+ Asa Sul;Neurologia;Exame;21371;5;30
+A02282;2025-07-09;B00804;Vida+ ?guas Claras;Oftalmologia;Consulta;21072;5;18
+A02283;2026-10-20;B00809;Vida+ ?guas Claras;Fisioterapia;Consulta;29648;5;23
+A02284;2025-11-05;B00172;Vida+ Asa Sul;Oftalmologia;Consulta;12054;4;24
+A02285;2025-06-05;B00495;Vida+ Paulista;Clínica Médica;Exame;42881;4;34
+A02286;2025-07-10;B00241;Vida+ Itaigara;Fisioterapia;Exame;44278;5;33
+A02287;2025-12-09;B00452;Vida+ Vila Mariana;Pediatria;Internação;1216723;5;12
+A02288;2025-10-31;B00338;Vida+ Asa Sul;Fisioterapia;Exame;48432;3;35
+A02289;2026-08-16;B00415;Vida+ Asa Sul;Ginecologia;Consulta;14228;5;19
+A02290;2025-02-21;B00885;Vida+ Setor Campinas;Cardiologia;Internação;724984;2;17
+A02291;2025-03-01;B00680;Vida+ Asa Sul;Neurologia;Internação;412623;4;33
+A02292;2026-11-29;B00962;Vida+ Vila Mariana;Ginecologia;Exame;46459;3;23
+A02293;2026-03-30;B00067;Vida+ Setor Campinas;Clínica Médica;Consulta;22990;4;16
+A02294;2025-06-02;B00307;Vida+ Paulista;Clínica Médica;Consulta;22262;5;21
+A02295;2026-04-26;B00927;Vida+ Savassi;Neurologia;Consulta;27553;4;24
+A02296;2026-02-06;B01102;Vida+ Setor Campinas;Ortopedia;Terapia;17151;4;20
+A02297;2025-08-28;B00026;Vida+ Asa Sul;Fisioterapia;Terapia;11036;4;19
+A02298;2025-12-30;B00033;Vida+ Setor Bueno;Pediatria;Consulta;29040;5;8
+A02299;2025-06-05;B01348;Vida+ Setor Bueno;Cardiologia;Consulta;28705;4;30
+A02300;2025-03-09;B00568;Vida+ Asa Sul;Ortopedia;Exame;59658;3;11
+A02301;2025-11-12;B01248;Vida+ Setor Bueno;Pediatria;Internação;783305;4;13
+A02302;2026-11-18;B01311;Vida+ Savassi;Pediatria;Exame;45657;4;22
+A02303;2026-04-26;B01104;Vida+ Setor Bueno;Pediatria;Exame;14735;5;24
+A02304;2026-06-09;B00153;Vida+ Paulista;Ginecologia;Consulta;28142;5;1
+A02305;2026-09-01;B00099;Vida+ Itaigara;Ginecologia;Terapia;21738;4;10
+A02306;2026-11-30;B01119;Vida+ Setor Bueno;Oftalmologia;Exame;13599;5;24
+A02307;2026-05-22;B01147;Vida+ Setor Bueno;Cardiologia;Terapia;19955;5;17
+A02308;2026-09-03;B00112;Vida+ Asa Sul;Ginecologia;Internação;1352080;2;16
+A02309;2025-03-16;B00597;Vida+ Itaigara;Cardiologia;Terapia;16862;5;34
+A02310;2025-04-16;B00977;Vida+ Vila Mariana;Ortopedia;Consulta;28705;4;38
+A02311;2026-04-26;B00103;Vida+ Asa Sul;Oftalmologia;Consulta;26807;5;13
+A02312;2026-11-26;B00024;Vida+ Itaigara;Fisioterapia;Consulta;21690;5;38
+A02313;2026-05-11;B00362;Vida+ Itaigara;Clínica Médica;Consulta;12669;2;3
+A02314;2026-06-17;B00848;Vida+ Setor Bueno;Fisioterapia;Consulta;18950;5;17
+A02315;2025-11-14;B01251;Vida+ Itaigara;Fisioterapia;Exame;31902;5;4
+A02316;2025-12-21;B01037;Vida+ Paulista;Ortopedia;Consulta;31908;3;22
+A02317;2025-05-20;B00827;Vida+ Paulista;Pediatria;Consulta;17247;5;5
+A02318;2026-05-13;B00970;Vida+ Asa Sul;Oftalmologia;Consulta;23545;5;6
+A02319;2025-08-29;B01264;Vida+ ?guas Claras;Oftalmologia;Exame;23043;5;10
+A02320;2025-04-04;B00494;Vida+ Asa Sul;Cardiologia;Exame;14880;5;13
+A02321;2025-10-11;B00205;Vida+ ?guas Claras;Cardiologia;Consulta;16214;4;35
+A02322;2025-09-12;B00322;Vida+ Paulista;Fisioterapia;Terapia;15785;4;8
+A02323;2025-05-01;B00948;Vida+ ?guas Claras;Ortopedia;Exame;54501;3;39
+A02324;2025-10-13;B00481;Vida+ Itaigara;Ortopedia;Consulta;13920;4;13
+A02325;2026-08-13;B00886;Vida+ ?guas Claras;Ginecologia;Exame;17449;1;7
+A02326;2025-01-20;B00026;Vida+ Setor Campinas;Neurologia;Consulta;29133;4;13
+A02327;2025-11-09;B01062;Vida+ Savassi;Neurologia;Exame;10375;5;21
+A02328;2025-07-11;B00749;Vida+ ?guas Claras;Fisioterapia;Exame;50664;5;34
+A02329;2025-01-24;B00877;Vida+ Savassi;Oftalmologia;Exame;57529;5;28
+A02330;2026-06-21;B00124;Vida+ ?guas Claras;Oftalmologia;Consulta;22769;5;5
+A02331;2025-07-27;B01361;Vida+ Setor Bueno;Ginecologia;Consulta;31872;4;0
+A02332;2025-07-22;B00278;Vida+ Vila Mariana;Clínica Médica;Consulta;31764;4;12
+A02333;2025-10-20;B00909;Vida+ Vila Mariana;Oftalmologia;Consulta;27142;5;21
+A02334;2026-03-08;B00434;Vida+ Vila Mariana;Cardiologia;Exame;21473;4;23
+A02335;2025-01-09;B01076;Vida+ Asa Sul;Oftalmologia;Exame;22145;3;37
+A02336;2025-03-19;B00361;Vida+ Savassi;Pediatria;Exame;64113;5;15
+A02337;2026-04-09;B00745;Vida+ Paulista;Fisioterapia;Internação;1167152;4;32
+A02338;2025-06-12;B01283;Vida+ ?guas Claras;Ginecologia;Consulta;15093;3;0
+A02339;2026-11-04;B00421;Vida+ Itaigara;Ginecologia;Terapia;23297;5;31
+A02340;2026-08-03;B00792;Vida+ Setor Bueno;Pediatria;Consulta;22356;4;22
+A02341;2026-01-21;B00091;Vida+ Setor Campinas;Pediatria;Terapia;19683;4;2
+A02342;2026-11-05;B01084;Vida+ Paulista;Ortopedia;Terapia;19861;3;5
+A02343;2026-01-22;B00031;Vida+ Itaigara;Ortopedia;Exame;35630;4;19
+A02344;2025-02-28;B00503;Vida+ Setor Campinas;Pediatria;Exame;44136;4;23
+A02345;2026-10-29;B00851;Vida+ Savassi;Oftalmologia;Exame;43713;5;15
+A02346;2025-05-24;B00439;Vida+ ?guas Claras;Ortopedia;Consulta;22942;4;23
+A02347;2025-01-02;B01388;Vida+ Setor Campinas;Clínica Médica;Exame;37941;3;35
+A02348;2025-10-17;B01221;Vida+ Savassi;Pediatria;Consulta;26079;2;31
+A02349;2025-01-31;B01040;Vida+ ?guas Claras;Neurologia;Consulta;17221;5;8
+A02350;2025-05-18;B00232;Vida+ Paulista;Ortopedia;Internação;763317;5;28
+A02351;2026-03-03;B00436;Vida+ Paulista;Cardiologia;Terapia;21441;3;36
+A02352;2025-11-08;B00478;Vida+ Itaigara;Pediatria;Consulta;12933;5;18
+A02353;2025-12-04;B00770;Vida+ Itaigara;Ortopedia;Terapia;11875;3;30
+A02354;2026-06-23;B00968;Vida+ Itaigara;Fisioterapia;Consulta;15322;3;38
+A02355;2025-04-18;B00252;Vida+ Savassi;Ginecologia;Terapia;15708;5;12
+A02356;2025-02-28;B00269;Vida+ Paulista;Cardiologia;Consulta;14658;4;4
+A02357;2025-01-18;B00632;Vida+ Savassi;Pediatria;Exame;57513;4;12
+A02358;2025-04-05;B00163;Vida+ ?guas Claras;Ortopedia;Exame;9378;4;34
+A02359;2025-12-19;B00267;Vida+ Vila Mariana;Ortopedia;Consulta;29536;3;35
+A02360;2026-08-12;B00705;Vida+ Paulista;Cardiologia;Consulta;30683;1;35
+A02361;2026-09-09;B01350;Vida+ Savassi;Oftalmologia;Consulta;13288;4;25
+A02362;2026-07-11;B01336;Vida+ Asa Sul;Cardiologia;Consulta;16306;4;1
+A02363;2026-08-03;B01337;Vida+ Setor Bueno;Neurologia;Consulta;12097;5;30
+A02364;2026-02-01;B00169;Vida+ Paulista;Ginecologia;Consulta;12717;4;5
+A02365;2025-02-07;B01296;Vida+ Itaigara;Oftalmologia;Exame;10768;5;38
+A02366;2025-07-29;B00719;Vida+ Paulista;Pediatria;Consulta;31211;4;4
+A02367;2025-07-11;B00863;Vida+ Savassi;Oftalmologia;Consulta;31482;2;33
+A02368;2026-01-22;B00245;Vida+ Vila Mariana;Pediatria;Exame;10023;5;26
+A02369;2025-12-13;B00206;Vida+ Paulista;Pediatria;Internação;1016429;2;15
+A02370;2026-08-24;B00307;Vida+ Itaigara;Clínica Médica;Consulta;21555;3;33
+A02371;2026-10-09;B01394;Vida+ Setor Campinas;Ginecologia;Consulta;18748;4;1
+A02372;2025-08-19;B01354;Vida+ ?guas Claras;Fisioterapia;Exame;23843;4;4
+A02373;2026-06-01;B00040;Vida+ Asa Sul;Clínica Médica;Consulta;27908;4;15
+A02374;2026-05-15;B00739;Vida+ Asa Sul;Cardiologia;Exame;48661;4;9
+A02375;2026-02-05;B00743;Vida+ Asa Sul;Clínica Médica;Consulta;16502;4;25
+A02376;2026-01-05;B01047;Vida+ Itaigara;Ginecologia;Terapia;23765;4;6
+A02377;2025-04-19;B01323;Vida+ Asa Sul;Ortopedia;Consulta;16272;1;15
+A02378;2026-09-07;B01070;Vida+ Asa Sul;Ginecologia;Consulta;26882;5;4
+A02379;2025-12-24;B00067;Vida+ Vila Mariana;Oftalmologia;Exame;14839;5;23
+A02380;2026-04-18;B00970;Vida+ ?guas Claras;Clínica Médica;Consulta;17611;3;15
+A02381;2025-05-29;B01380;Vida+ Itaigara;Pediatria;Consulta;26667;5;13
+A02382;2026-10-14;B01143;Vida+ Vila Mariana;Ortopedia;Exame;8579;5;10
+A02383;2026-07-24;B00996;Vida+ Setor Bueno;Clínica Médica;Terapia;23254;4;26
+A02384;2026-05-15;B00772;Vida+ Itaigara;Cardiologia;Consulta;17050;5;28
+A02385;2026-04-26;B00236;Vida+ Vila Mariana;Neurologia;Exame;27215;2;11
+A02386;2025-12-30;B00032;Vida+ Asa Sul;Clínica Médica;Exame;16273;5;0
+A02387;2026-08-20;B00717;Vida+ Itaigara;Fisioterapia;Consulta;15915;4;36
+A02388;2026-04-05;B00285;Vida+ Itaigara;Pediatria;Consulta;20256;3;38
+A02389;2026-08-03;B01067;Vida+ Savassi;Neurologia;Exame;26433;5;4
+A02390;2026-11-12;B00609;Vida+ Vila Mariana;Clínica Médica;Exame;16599;3;0
+A02391;2026-05-19;B00122;Vida+ Setor Campinas;Clínica Médica;Consulta;15348;4;13
+A02392;2025-07-27;B01354;Vida+ Setor Bueno;Pediatria;Terapia;14073;3;16
+A02393;2026-07-14;B00058;Vida+ ?guas Claras;Neurologia;Terapia;24817;4;10
+A02394;2026-02-02;B00507;Vida+ Vila Mariana;Clínica Médica;Consulta;19019;4;22
+A02395;2026-04-02;B00385;Vida+ Paulista;Pediatria;Exame;51043;5;16
+A02396;2025-04-16;B00054;Vida+ Savassi;Ginecologia;Exame;45148;5;17
+A02397;2025-03-04;B00784;Vida+ Itaigara;Ginecologia;Consulta;17555;4;37
+A02398;2025-09-23;B00950;Vida+ ?guas Claras;Ginecologia;Consulta;15391;5;22
+A02399;2025-03-01;B01394;Vida+ Setor Bueno;Neurologia;Terapia;13965;5;38
+A02400;2025-06-08;B00730;Vida+ Vila Mariana;Clínica Médica;Exame;58195;5;6
+A02401;2025-01-09;B00296;Vida+ ?guas Claras;Oftalmologia;Consulta;27294;3;9
+A02402;2025-06-06;B00661;Vida+ ?guas Claras;Ortopedia;Exame;8638;3;37
+A02403;2026-07-09;B00839;Vida+ ?guas Claras;Cardiologia;Internação;881129;5;34
+A02404;2026-06-26;B00073;Vida+ ?guas Claras;Ortopedia;Exame;38214;4;24
+A02405;2025-02-13;B00694;Vida+ Paulista;Clínica Médica;Terapia;25532;4;35
+A02406;2026-07-09;B00461;Vida+ Asa Sul;Pediatria;Exame;40034;4;0
+A02407;2026-10-15;B00973;Vida+ Vila Mariana;Ginecologia;Exame;41770;5;34
+A02408;2026-10-25;B00252;Vida+ Asa Sul;Oftalmologia;Exame;8724;4;4
+A02409;2026-09-09;B00725;Vida+ Vila Mariana;Neurologia;Consulta;31431;5;13
+A02410;2025-01-26;B00894;Vida+ Setor Bueno;Neurologia;Exame;22092;4;17
+A02411;2026-10-21;B00626;Vida+ Paulista;Cardiologia;Consulta;27434;5;12
+A02412;2026-02-28;B01015;Vida+ Setor Campinas;Oftalmologia;Internação;951399;4;6
+A02413;2026-02-23;B00465;Vida+ Savassi;Fisioterapia;Consulta;16368;5;37
+A02414;2025-02-13;B00391;Vida+ Setor Bueno;Clínica Médica;Exame;26608;4;12
+A02415;2025-04-22;B00544;Vida+ Setor Bueno;Pediatria;Internação;625174;2;17
+A02416;2025-08-25;B00308;Vida+ Vila Mariana;Ginecologia;Exame;54207;4;25
+A02417;2025-02-04;B00726;Vida+ Setor Bueno;Cardiologia;Exame;34835;1;27
+A02418;2025-09-01;B00877;Vida+ Paulista;Fisioterapia;Consulta;17007;5;18
+A02419;2025-03-10;B00447;Vida+ Setor Bueno;Neurologia;Exame;18988;3;13
+A02420;2025-05-03;B00896;Vida+ Savassi;Ginecologia;Exame;15087;3;39
+A02421;2025-06-24;B00052;Vida+ Vila Mariana;Pediatria;Consulta;17106;4;35
+A02422;2025-12-19;B00640;Vida+ Setor Bueno;Neurologia;Exame;55014;4;13
+A02423;2025-11-09;B00926;Vida+ Paulista;Cardiologia;Terapia;20430;5;20
+A02424;2025-06-30;B00829;Vida+ Setor Campinas;Pediatria;Consulta;21468;5;0
+A02425;2026-06-20;B01238;Vida+ Itaigara;Pediatria;Internação;894677;2;11
+A02426;2026-05-01;B01039;Vida+ Setor Bueno;Ginecologia;Exame;29290;4;20
+A02427;2026-11-26;B00542;Vida+ Setor Bueno;Clínica Médica;Terapia;22016;5;11
+A02428;2025-07-09;B01139;Vida+ Savassi;Ginecologia;Terapia;11049;4;27
+A02429;2026-07-13;B00937;Vida+ Paulista;Ginecologia;Consulta;28689;3;22
+A02430;2026-06-13;B00175;Vida+ Paulista;Fisioterapia;Exame;59921;5;23
+A02431;2025-01-08;B00626;Vida+ ?guas Claras;Clínica Médica;Consulta;24998;1;35
+A02432;2025-08-24;B00568;Vida+ Setor Bueno;Cardiologia;Exame;30904;4;10
+A02433;2026-05-04;B00405;Vida+ Setor Campinas;Cardiologia;Consulta;16069;4;29
+A02434;2025-06-15;B01302;Vida+ Vila Mariana;Cardiologia;Exame;39821;4;35
+A02435;2025-07-09;B00748;Vida+ Paulista;Clínica Médica;Exame;61153;3;15
+A02436;2025-02-22;B01335;Vida+ Paulista;Pediatria;Consulta;22073;3;29
+A02437;2026-04-11;B00827;Vida+ Asa Sul;Ortopedia;Exame;37121;4;39
+A02438;2026-02-28;B00514;Vida+ Setor Bueno;Clínica Médica;Consulta;18770;2;23
+A02439;2026-07-04;B00153;Vida+ Savassi;Pediatria;Consulta;20884;5;24
+A02440;2026-10-12;B01162;Vida+ Paulista;Clínica Médica;Exame;52294;5;38
+A02441;2026-04-04;B01324;Vida+ Setor Bueno;Neurologia;Exame;32264;4;23
+A02442;2026-03-08;B01209;Vida+ Savassi;Pediatria;Consulta;30928;5;1
+A02443;2025-11-04;B01048;Vida+ Setor Campinas;Cardiologia;Consulta;29196;3;17
+A02444;2025-06-13;B00474;Vida+ Asa Sul;Ginecologia;Terapia;17972;2;27
+A02445;2026-05-19;B00077;Vida+ Setor Bueno;Neurologia;Consulta;26075;3;6
+A02446;2025-01-01;B00523;Vida+ Itaigara;Fisioterapia;Terapia;11683;5;34
+A02447;2026-07-30;B00413;Vida+ Setor Campinas;Ortopedia;Consulta;17699;4;20
+A02448;2025-08-08;B00919;Vida+ Setor Campinas;Cardiologia;Consulta;21592;4;32
+A02449;2026-04-16;B00835;Vida+ Asa Sul;Ginecologia;Exame;63530;3;35
+A02450;2026-10-18;B00136;Vida+ Paulista;Ginecologia;Exame;39767;5;1
+A02451;2026-05-01;B00598;Vida+ Setor Bueno;Ginecologia;Consulta;23873;4;8
+A02452;2026-02-19;B00500;Vida+ Paulista;Fisioterapia;Terapia;21861;5;16
+A02453;2026-06-04;B00558;Vida+ ?guas Claras;Pediatria;Consulta;18853;4;28
+A02454;2026-01-06;B01153;Vida+ Savassi;Neurologia;Terapia;25432;4;16
+A02455;2026-11-29;B01051;Vida+ Paulista;Fisioterapia;Exame;24623;4;22
+A02456;2026-09-27;B00773;Vida+ Asa Sul;Neurologia;Consulta;14610;4;0
+A02457;2026-02-04;B01017;Vida+ Asa Sul;Ortopedia;Consulta;14410;4;20
+A02458;2026-08-25;B01138;Vida+ Setor Bueno;Ginecologia;Exame;51264;5;38
+A02459;2026-02-25;B00427;Vida+ Savassi;Neurologia;Consulta;12051;5;20
+A02460;2025-02-01;B00623;Vida+ Paulista;Fisioterapia;Internação;566116;5;17
+A02461;2026-07-17;B00020;Vida+ Setor Campinas;Oftalmologia;Terapia;15104;3;20
+A02462;2025-04-15;B01259;Vida+ Vila Mariana;Clínica Médica;Exame;57397;5;29
+A02463;2025-07-31;B01390;Vida+ Setor Bueno;Pediatria;Consulta;14558;4;6
+A02464;2026-01-11;B01205;Vida+ Itaigara;Ortopedia;Consulta;19179;2;35
+A02465;2026-04-05;B00747;Vida+ ?guas Claras;Oftalmologia;Consulta;21495;4;8
+A02466;2025-03-14;B00023;Vida+ Vila Mariana;Clínica Médica;Consulta;27684;4;34
+A02467;2025-11-19;B00981;Vida+ Paulista;Neurologia;Consulta;14315;5;0
+A02468;2026-03-18;B00778;Vida+ Setor Bueno;Ginecologia;Consulta;29572;5;34
+A02469;2025-07-18;B00163;Vida+ Vila Mariana;Ginecologia;Exame;31134;5;6
+A02470;2026-01-19;B00772;Vida+ Vila Mariana;Cardiologia;Consulta;22205;4;9
+A02471;2026-02-01;B01270;Vida+ Vila Mariana;Oftalmologia;Exame;34115;5;14
+A02472;2025-01-18;B00788;Vida+ Paulista;Neurologia;Consulta;27496;3;0
+A02473;2026-06-22;B01120;Vida+ Savassi;Neurologia;Consulta;24160;5;17
+A02474;2025-02-21;B01120;Vida+ Setor Bueno;Fisioterapia;Consulta;27155;4;1
+A02475;2026-10-17;B00041;Vida+ Paulista;Ginecologia;Consulta;31622;5;21
+A02476;2025-04-18;B00283;Vida+ Setor Campinas;Cardiologia;Consulta;30156;5;34
+A02477;2025-06-18;B00324;Vida+ Paulista;Clínica Médica;Exame;42237;5;11
+A02478;2025-03-13;B00335;Vida+ Setor Bueno;Pediatria;Terapia;14394;5;12
+A02479;2026-09-14;B01251;Vida+ Asa Sul;Clínica Médica;Internação;812517;4;15
+A02480;2026-07-25;B00994;Vida+ Savassi;Pediatria;Internação;344289;5;37
+A02481;2026-06-24;B00406;Vida+ Vila Mariana;Cardiologia;Consulta;24947;4;38
+A02482;2025-04-12;B00484;Vida+ Setor Campinas;Fisioterapia;Consulta;21108;5;39
+A02483;2026-08-17;B01345;Vida+ Paulista;Ortopedia;Exame;49012;3;34
+A02484;2025-08-12;B00959;Vida+ Setor Bueno;Ginecologia;Consulta;21433;4;18
+A02485;2025-05-16;B00062;Vida+ Itaigara;Oftalmologia;Terapia;14223;2;6
+A02486;2025-10-12;B00611;Vida+ Paulista;Ortopedia;Exame;29492;5;16
+A02487;2025-05-04;B00483;Vida+ Setor Campinas;Ginecologia;Consulta;21738;5;20
+A02488;2026-09-11;B01195;Vida+ Setor Campinas;Clínica Médica;Internação;861685;4;16
+A02489;2025-03-22;B00609;Vida+ Setor Bueno;Pediatria;Exame;26442;2;28
+A02490;2026-09-17;B00109;Vida+ Itaigara;Neurologia;Exame;22843;4;18
+A02491;2026-01-06;B00615;Vida+ Itaigara;Oftalmologia;Consulta;26526;4;16
+A02492;2025-12-09;B00518;Vida+ Vila Mariana;Ortopedia;Consulta;22992;4;2
+A02493;2025-04-03;B01257;Vida+ Paulista;Cardiologia;Consulta;30631;4;0
+A02494;2025-06-22;B01145;Vida+ Asa Sul;Pediatria;Consulta;18282;4;23
+A02495;2026-11-24;B00039;Vida+ ?guas Claras;Fisioterapia;Exame;35377;1;28
+A02496;2025-04-19;B00392;Vida+ Paulista;Ortopedia;Consulta;31702;4;37
+A02497;2026-05-05;B00624;Vida+ Setor Campinas;Pediatria;Internação;383029;5;31
+A02498;2026-02-17;B00372;Vida+ Setor Campinas;Ginecologia;Consulta;26622;5;34
+A02499;2026-02-18;B00477;Vida+ Paulista;Ginecologia;Consulta;16152;4;9
+A02500;2025-05-26;B00840;Vida+ Savassi;Neurologia;Terapia;20957;5;16
+A02501;2025-09-16;B00825;Vida+ Setor Campinas;Oftalmologia;Consulta;28183;4;19
+A02502;2025-11-17;B00461;Vida+ Setor Campinas;Neurologia;Consulta;17380;5;9
+A02503;2026-07-31;B01331;Vida+ ?guas Claras;Neurologia;Consulta;14063;3;18
+A02504;2026-07-08;B01336;Vida+ Asa Sul;Cardiologia;Consulta;26012;5;24
+A02505;2026-06-04;B00335;Vida+ Asa Sul;Clínica Médica;Terapia;22637;5;32
+A02506;2026-01-30;B00659;Vida+ Asa Sul;Neurologia;Consulta;24659;4;17
+A02507;2025-02-10;B00079;Vida+ Setor Bueno;Ortopedia;Consulta;29531;3;31
+A02508;2025-11-04;B00030;Vida+ Itaigara;Cardiologia;Consulta;30557;5;13
+A02509;2025-05-29;B00947;Vida+ Setor Campinas;Ginecologia;Exame;63635;3;32
+A02510;2026-08-08;B00405;Vida+ Paulista;Pediatria;Exame;21624;4;37
+A02511;2025-06-08;B00041;Vida+ Setor Bueno;Neurologia;Exame;22620;4;15
+A02512;2026-03-01;B01370;Vida+ Savassi;Oftalmologia;Consulta;13060;4;2
+A02513;2026-07-02;B00629;Vida+ Setor Bueno;Fisioterapia;Consulta;29754;5;25
+A02514;2025-05-24;B00435;Vida+ Itaigara;Ginecologia;Consulta;19389;5;14
+A02515;2025-03-07;B00262;Vida+ Asa Sul;Pediatria;Consulta;27216;4;29
+A02516;2026-11-23;B00356;Vida+ Setor Campinas;Neurologia;Consulta;18054;2;34
+A02517;2026-06-10;B01265;Vida+ Savassi;Cardiologia;Terapia;24281;5;33
+A02518;2025-12-14;B01312;Vida+ Itaigara;Ortopedia;Terapia;15485;5;32
+A02519;2026-06-30;B01369;Vida+ Setor Campinas;Clínica Médica;Consulta;21930;5;3
+A02520;2026-06-03;B00582;Vida+ Vila Mariana;Oftalmologia;Exame;56268;4;30
+A02521;2026-04-20;B01378;Vida+ Itaigara;Cardiologia;Exame;36670;5;0
+A02522;2026-07-03;B00284;Vida+ Itaigara;Clínica Médica;Exame;51218;5;12
+A02523;2025-12-26;B00160;Vida+ Savassi;Clínica Médica;Consulta;20030;2;25
+A02524;2025-04-09;B01279;Vida+ ?guas Claras;Fisioterapia;Consulta;16370;4;13
+A02525;2025-08-26;B00244;Vida+ ?guas Claras;Neurologia;Exame;29579;4;30
+A02526;2025-10-05;B00262;Vida+ Asa Sul;Oftalmologia;Exame;22487;1;23
+A02527;2025-08-04;B00221;Vida+ ?guas Claras;Clínica Médica;Consulta;31116;5;9
+A02528;2025-12-17;B00387;Vida+ Asa Sul;Clínica Médica;Terapia;13838;4;29
+A02529;2025-07-10;B01276;Vida+ Savassi;Ginecologia;Exame;16104;5;27
+A02530;2026-01-12;B00710;Vida+ Setor Campinas;Ortopedia;Exame;58622;4;19
+A02531;2025-12-20;B00907;Vida+ Paulista;Pediatria;Consulta;23885;5;30
+A02532;2025-01-31;B01185;Vida+ ?guas Claras;Cardiologia;Consulta;31421;4;14
+A02533;2026-03-27;B01087;Vida+ Savassi;Clínica Médica;Consulta;25577;5;19
+A02534;2026-06-06;B00497;Vida+ Vila Mariana;Pediatria;Exame;8690;5;22
+A02535;2026-01-06;B01293;Vida+ Itaigara;Ginecologia;Exame;51084;5;29
+A02536;2025-10-27;B00700;Vida+ Setor Campinas;Ortopedia;Internação;1029632;5;15
+A02537;2025-08-03;B00321;Vida+ Vila Mariana;Cardiologia;Consulta;30785;5;20
+A02538;2026-04-08;B00673;Vida+ Asa Sul;Clínica Médica;Consulta;25290;2;13
+A02539;2025-05-10;B00094;Vida+ Itaigara;Ginecologia;Terapia;22690;5;1
+A02540;2025-10-22;B00427;Vida+ Asa Sul;Ginecologia;Consulta;28517;5;10
+A02541;2025-07-14;B01258;Vida+ Savassi;Clínica Médica;Terapia;12384;5;10
+A02542;2025-10-03;B00027;Vida+ Vila Mariana;Pediatria;Terapia;20167;5;3
+A02543;2026-10-02;B01378;Vida+ Asa Sul;Cardiologia;Exame;11851;2;7
+A02544;2025-07-04;B01251;Vida+ Setor Bueno;Ginecologia;Consulta;24367;5;37
+A02545;2025-03-26;B01308;Vida+ Setor Campinas;Ginecologia;Terapia;20596;4;2
+A02546;2026-08-10;B00451;Vida+ ?guas Claras;Ortopedia;Consulta;20859;4;5
+A02547;2025-01-26;B01114;Vida+ Paulista;Cardiologia;Exame;62360;5;30
+A02548;2026-10-30;B00011;Vida+ Setor Bueno;Ginecologia;Consulta;13601;5;8
+A02549;2025-06-12;B01165;Vida+ Asa Sul;Clínica Médica;Consulta;28782;4;2
+A02550;2026-01-22;B00549;Vida+ Paulista;Clínica Médica;Exame;39340;2;11
+A02551;2026-11-11;B00482;Vida+ Setor Bueno;Ginecologia;Exame;35971;4;34
+A02552;2025-09-16;B00576;Vida+ Vila Mariana;Cardiologia;Consulta;12762;2;15
+A02553;2026-10-22;B00486;Vida+ Vila Mariana;Fisioterapia;Consulta;22567;5;6
+A02554;2026-07-11;B00242;Vida+ Asa Sul;Clínica Médica;Consulta;21182;5;1
+A02555;2026-04-28;B01272;Vida+ Asa Sul;Cardiologia;Exame;45352;4;29
+A02556;2025-10-05;B00953;Vida+ Setor Campinas;Oftalmologia;Exame;38743;4;30
+A02557;2025-01-22;B00462;Vida+ Paulista;Ginecologia;Consulta;24568;5;12
+A02558;2025-10-14;B01002;Vida+ Setor Bueno;Clínica Médica;Exame;54645;5;28
+A02559;2026-10-03;B00446;Vida+ Vila Mariana;Neurologia;Exame;38776;5;12
+A02560;2025-02-14;B01102;Vida+ Asa Sul;Neurologia;Consulta;18316;4;10
+A02561;2025-09-28;B01254;Vida+ Savassi;Clínica Médica;Consulta;27750;5;0
+A02562;2026-04-25;B00716;Vida+ ?guas Claras;Neurologia;Consulta;20933;4;28
+A02563;2025-10-25;B00184;Vida+ Setor Campinas;Pediatria;Exame;38153;4;4
+A02564;2025-05-25;B01300;Vida+ Paulista;Clínica Médica;Internação;495554;5;20
+A02565;2025-06-29;B00796;Vida+ Paulista;Pediatria;Consulta;29311;4;36
+A02566;2025-09-22;B01134;Vida+ Asa Sul;Ginecologia;Exame;58190;3;6
+A02567;2025-01-22;B00620;Vida+ Itaigara;Pediatria;Consulta;13201;5;27
+A02568;2026-05-11;B00260;Vida+ Setor Bueno;Cardiologia;Exame;15611;3;16
+A02569;2026-08-02;B01088;Vida+ Setor Bueno;Fisioterapia;Consulta;31984;5;38
+A02570;2025-05-12;B00175;Vida+ ?guas Claras;Ortopedia;Terapia;24913;4;33
+A02571;2025-03-16;B00026;Vida+ Vila Mariana;Clínica Médica;Consulta;30719;4;21
+A02572;2026-03-06;B00630;Vida+ Setor Bueno;Neurologia;Consulta;21453;4;34
+A02573;2026-03-14;B01125;Vida+ ?guas Claras;Pediatria;Internação;992092;4;7
+A02574;2026-04-16;B00910;Vida+ Setor Campinas;Fisioterapia;Consulta;26348;5;8
+A02575;2026-01-18;B00182;Vida+ Setor Campinas;Ginecologia;Internação;318087;5;38
+A02576;2026-11-04;B00984;Vida+ Asa Sul;Cardiologia;Exame;23107;5;35
+A02577;2026-10-24;B00127;Vida+ Vila Mariana;Cardiologia;Consulta;19022;5;3
+A02578;2026-01-25;B01367;Vida+ Paulista;Ortopedia;Exame;20745;5;19
+A02579;2025-12-11;B01211;Vida+ Setor Campinas;Cardiologia;Exame;48015;4;38
+A02580;2025-12-19;B01289;Vida+ Paulista;Pediatria;Exame;53848;4;11
+A02581;2026-08-17;B01400;Vida+ Asa Sul;Ginecologia;Consulta;15703;5;20
+A02582;2026-02-23;B00815;Vida+ Asa Sul;Pediatria;Consulta;12534;5;21
+A02583;2025-03-27;B01309;Vida+ Paulista;Neurologia;Consulta;30621;4;22
+A02584;2025-11-26;B00892;Vida+ Asa Sul;Fisioterapia;Consulta;20858;5;30
+A02585;2025-10-19;B00998;Vida+ Savassi;Neurologia;Terapia;24433;4;28
+A02586;2025-05-28;B00194;Vida+ Vila Mariana;Neurologia;Consulta;16828;5;11
+A02587;2026-09-10;B01312;Vida+ Paulista;Ortopedia;Consulta;19816;4;12
+A02588;2026-09-11;B01308;Vida+ Savassi;Oftalmologia;Exame;13942;5;22
+A02589;2026-07-24;B00640;Vida+ ?guas Claras;Neurologia;Exame;37994;3;5
+A02590;2025-07-30;B00458;Vida+ Setor Bueno;Ortopedia;Consulta;18752;3;26
+A02591;2026-07-28;B00953;Vida+ Setor Campinas;Ginecologia;Terapia;13567;1;31
+A02592;2025-09-16;B00536;Vida+ Vila Mariana;Ginecologia;Exame;27441;3;30
+A02593;2026-09-18;B00822;Vida+ ?guas Claras;Cardiologia;Consulta;20244;3;19
+A02594;2025-04-17;B00507;Vida+ ?guas Claras;Ortopedia;Consulta;24579;4;10
+A02595;2026-10-04;B00670;Vida+ Asa Sul;Clínica Médica;Consulta;19088;5;10
+A02596;2026-06-24;B00090;Vida+ Vila Mariana;Ginecologia;Consulta;20390;4;20
+A02597;2026-07-13;B01365;Vida+ Paulista;Cardiologia;Consulta;15576;4;19
+A02598;2025-07-21;B00718;Vida+ Itaigara;Ortopedia;Exame;44320;5;5
+A02599;2025-05-10;B00588;Vida+ Setor Bueno;Ginecologia;Consulta;29453;5;35
+A02600;2025-11-13;B00221;Vida+ Vila Mariana;Ginecologia;Internação;1064187;4;16

@@ -1,0 +1,148 @@
+/// Fato de atendimentos realizados na rede, com custo, satisfação e tempo de espera.
+table Atendimentos
+	lineageTag: 3358cba5-aa46-4bb4-8018-aa164e5cd0e4
+
+	/// Quantidade de atendimentos realizados no período.
+	measure Atendimentos = COUNTROWS(Atendimentos)
+		formatString: #,##0
+		displayFolder: 1. Volume
+		lineageTag: 7f1e9a71-d942-425c-9ec8-b0be1cd96041
+
+	/// Beneficiários distintos que passaram por pelo menos um atendimento no período.
+	measure 'Beneficiários Atendidos' = DISTINCTCOUNT(Atendimentos[BeneficiarioID])
+		formatString: #,##0
+		displayFolder: 1. Volume
+		lineageTag: 9b09797c-463c-4a88-b272-17de1d8ee120
+
+	/// Média de atendimentos por beneficiário atendido.
+	measure 'Atendimentos por Beneficiário' = DIVIDE([Atendimentos], [Beneficiários Atendidos])
+		formatString: 0.00
+		displayFolder: 1. Volume
+		lineageTag: 278f8ae6-05da-41b0-a79f-5f8fd7d52102
+
+	/// Custo assistencial total no período.
+	measure 'Custo Assistencial' = SUM(Atendimentos[Custo]) / 100
+		formatString: R$ #,##0
+		displayFolder: 2. Custo
+		lineageTag: aff1497a-326f-4901-ae1a-c187f0e0a27b
+
+	/// Custo assistencial médio por atendimento.
+	measure 'Custo Médio' = DIVIDE([Custo Assistencial], [Atendimentos])
+		formatString: R$ #,##0
+		displayFolder: 2. Custo
+		lineageTag: ac4f97c8-db4f-4b5c-97ff-634504c08880
+
+	/// Custo assistencial médio por beneficiário atendido.
+	measure 'Custo por Beneficiário' = DIVIDE([Custo Assistencial], [Beneficiários Atendidos])
+		formatString: R$ #,##0
+		displayFolder: 2. Custo
+		lineageTag: 4b3e60f9-af4f-46f2-b99a-305ef946b668
+
+	/// Parcela do custo assistencial concentrada em internações.
+	measure 'Custo de Internação' = CALCULATE([Custo Assistencial], Atendimentos[Tipo] = "Internação")
+		formatString: R$ #,##0
+		displayFolder: 2. Custo
+		lineageTag: b441458c-f773-4c4d-93c1-73786e171e3f
+
+	/// Participação das internações no custo assistencial total.
+	measure '% Custo de Internação' = DIVIDE([Custo de Internação], [Custo Assistencial])
+		formatString: 0.0%
+		displayFolder: 2. Custo
+		lineageTag: b46a8dd3-6277-41b3-b120-6e6db0e0d31c
+
+	/// Nota média de satisfação (escala de 1 a 5).
+	measure 'Satisfação Média' = AVERAGE(Atendimentos[Satisfacao])
+		formatString: 0.00
+		displayFolder: 3. Qualidade
+		lineageTag: 658e61ae-f1e3-457b-974e-f197910edeae
+
+	/// Percentual de atendimentos com nota 4 ou 5.
+	measure '% Satisfeitos' = DIVIDE(CALCULATE(COUNTROWS(Atendimentos), Atendimentos[Satisfacao] >= 4), COUNTROWS(Atendimentos))
+		formatString: 0.0%
+		displayFolder: 3. Qualidade
+		lineageTag: 5f8cc8fb-9d06-4cff-99f7-ae918c5de93c
+
+	/// Percentual de atendimentos com nota 1 ou 2.
+	measure '% Insatisfeitos' = DIVIDE(CALCULATE(COUNTROWS(Atendimentos), Atendimentos[Satisfacao] <= 2), COUNTROWS(Atendimentos))
+		formatString: 0.0%
+		displayFolder: 3. Qualidade
+		lineageTag: e9302c71-6f39-4559-8932-c7d54edca31f
+
+	/// Tempo médio de espera entre a solicitação e o atendimento, em dias.
+	measure 'Espera Média' = AVERAGE(Atendimentos[EsperaDias])
+		formatString: 0.0
+		displayFolder: 3. Qualidade
+		lineageTag: 1fe376cc-e5a9-4643-96c7-c832d2200288
+
+	/// Percentual de atendimentos com espera superior a 15 dias.
+	measure '% Espera > 15 dias' = DIVIDE(CALCULATE(COUNTROWS(Atendimentos), Atendimentos[EsperaDias] > 15), COUNTROWS(Atendimentos))
+		formatString: 0.0%
+		displayFolder: 3. Qualidade
+		lineageTag: 7851269f-24db-4770-9154-5c11b5541c57
+
+	column ID
+		dataType: string
+		isHidden
+		lineageTag: 5915d9b2-3b84-4372-b084-d01f2122651d
+		summarizeBy: none
+		sourceColumn: ID
+
+	column Data
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: 01fc5c7d-93dd-4cec-9dab-ab6f5eaf67b9
+		summarizeBy: none
+		sourceColumn: Data
+
+	column BeneficiarioID
+		dataType: string
+		lineageTag: c4ae5988-4ce7-4d64-aa14-25abf67b02f7
+		summarizeBy: none
+		sourceColumn: BeneficiarioID
+
+	column Unidade
+		dataType: string
+		lineageTag: a3e4d89b-fd8e-42c0-8e97-a975cc6d7c50
+		summarizeBy: none
+		sourceColumn: Unidade
+
+	column Especialidade
+		dataType: string
+		lineageTag: 92160879-427c-45ce-b1d4-733ffe77ad44
+		summarizeBy: none
+		sourceColumn: Especialidade
+
+	column Tipo
+		dataType: string
+		lineageTag: c8cd2fc9-7d8f-4814-81fe-bb0ae9988e10
+		summarizeBy: none
+		sourceColumn: Tipo
+
+	column Custo
+		dataType: int64
+		lineageTag: 975dc2f2-0f20-4c9e-986e-39730dd20280
+		summarizeBy: none
+		sourceColumn: Custo
+
+	column Satisfacao
+		dataType: int64
+		lineageTag: c41fde19-396f-4c08-9c2f-b8c274ed1810
+		summarizeBy: none
+		sourceColumn: Satisfacao
+
+	column EsperaDias
+		dataType: int64
+		lineageTag: c90ed22a-05bb-4bab-9110-19372d1700b9
+		summarizeBy: none
+		sourceColumn: EsperaDias
+
+	partition Atendimentos = m
+		mode: import
+		source =
+				let
+				    Fonte = Csv.Document(File.Contents(PastaDados & "\atendimentos.csv"), [Delimiter=";", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    Cabecalho = Table.PromoteHeaders(Fonte, [PromoteAllScalars=true]),
+				    Tipado = Table.TransformColumnTypes(Cabecalho,{{"ID", type text}, {"Data", type date}, {"BeneficiarioID", type text}, {"Unidade", type text}, {"Especialidade", type text}, {"Tipo", type text}, {"Custo", Int64.Type}, {"Satisfacao", Int64.Type}, {"EsperaDias", Int64.Type}})
+				in
+				    Tipado
+

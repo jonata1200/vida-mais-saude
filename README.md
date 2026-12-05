@@ -115,7 +115,7 @@ O painel funciona como a camada de leitura executiva da operação assistencial,
 - **O custo cresceu 12,2% com volume de apenas +2,1%**; o custo médio subiu 9,9% e o custo por beneficiário, 7,7%. O problema não é só volume: é custo por atendimento.
 - **Savassi, Asa Sul e Setor Campinas concentram 43,3% do custo de 2026.** Savassi lidera (15,0%) e também tem a maior satisfação (4,26) — um caso de eficiência a estudar.
 - **Fisioterapia (18,7%) e Neurologia (15,6%) lideram o custo por especialidade**; juntas, representam 34,3% do custo assistencial de 2026.
-- **Itaigara tem a menor satisfação (3,96) e 73,1% de satisfeitos**; Setor Bueno tem a maior satisfação (4,21/85,2%), mas a maior espera média (21,8 dias).
+- **Itaigara tem a menor satisfação (3,96) e 73,1% de satisfeitos**; Setor Bueno tem a maior proporção de satisfeitos (85,2%), satisfação 4,21, mas a maior espera média (21,8 dias).
 - **60,2% dos atendimentos de 2026 tiveram espera acima de 15 dias.** A experiência é o contraponto de custo na priorização.
 
 ---

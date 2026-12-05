@@ -52,6 +52,36 @@
       "type": "RegisteredResources",
       "items": [
         {
+          "name": "vida-logo-light.svg",
+          "path": "vida-logo-light.svg",
+          "type": "Image"
+        },
+        {
+          "name": "vida-logo-dark.svg",
+          "path": "vida-logo-dark.svg",
+          "type": "Image"
+        },
+        {
+          "name": "vida-mark.svg",
+          "path": "vida-mark.svg",
+          "type": "Image"
+        },
+        {
+          "name": "vida-bg-visao-geral.svg",
+          "path": "vida-bg-visao-geral.svg",
+          "type": "Image"
+        },
+        {
+          "name": "vida-bg-custos-operacao.svg",
+          "path": "vida-bg-custos-operacao.svg",
+          "type": "Image"
+        },
+        {
+          "name": "vida-bg-qualidade-experiencia.svg",
+          "path": "vida-bg-qualidade-experiencia.svg",
+          "type": "Image"
+        },
+        {
           "name": "VidaMaisClaro.json",
           "path": "VidaMaisClaro.json",
           "type": "CustomTheme"

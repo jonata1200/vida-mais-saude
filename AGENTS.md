@@ -3,7 +3,7 @@
 - Setor: saúde (dados sintéticos).
 - Relatório: `Vida+ Saude.Report` — 3 páginas.
 - Modelo: `Vida+ Saude.SemanticModel`.
-- Estilo: claro, branco + teal + coral.
-- Prints de referência em `Screenshots/`.
+- Estilo: claro, azul-marinho + azul corporativo; banner superior, cartões com ícones e fundos vetoriais.
+- Logo e ativos de marca em `brand/`; prints atualizados em `Screenshots/`.
 - Leia `README.md` antes de mudanças visuais ou de modelo.
 - Siga as regras de `..\AGENTS.md`.

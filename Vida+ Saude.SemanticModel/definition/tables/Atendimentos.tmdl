@@ -80,6 +80,16 @@ table Atendimentos
 		displayFolder: 3. Qualidade
 		lineageTag: 7851269f-24db-4770-9154-5c11b5541c57
 
+	/// Período coberto pelos atendimentos, no formato mês/ano.
+	measure 'Período dos Dados' = FORMAT ( MIN ( Atendimentos[Data] ), "mmm/yy" ) & " a " & FORMAT ( MAX ( Atendimentos[Data] ), "mmm/yy" )
+		displayFolder: 4. Contexto
+		lineageTag: d438e5be-108c-4233-9e09-1b7470459e56
+
+	/// Data do último atendimento disponível na base.
+	measure 'Dados até' = FORMAT ( MAX ( Atendimentos[Data] ), "dd/mm/yyyy" )
+		displayFolder: 4. Contexto
+		lineageTag: c3f3470f-00be-4cae-99fe-f3ca00ea89b9
+
 	column ID
 		dataType: string
 		isHidden

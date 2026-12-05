@@ -6,4 +6,5 @@
 - Estilo: claro, azul-marinho + azul corporativo; banner superior, cartões com ícones e fundos vetoriais.
 - Logo e ativos de marca em `brand/`; prints atualizados em `Screenshots/`.
 - Leia `README.md` antes de mudanças visuais ou de modelo.
+- Documentação técnica em `docs/`: modelo semântico, dicionário de dados, medidas DAX e design system.
 - Siga as regras de `..\AGENTS.md`.

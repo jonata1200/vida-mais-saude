@@ -221,6 +221,11 @@ vida-mais-saude/
 ├── Data/                       CSVs sintéticos
 ├── brand/                      logo, marca e fundos vetoriais
 ├── Screenshots/                prints das três páginas
+├── docs/
+│   ├── modelo-semantico.md     tabelas, relações e decisões
+│   ├── dicionario-dados.md     colunas, grãos, regras e qualidade
+│   ├── medidas-dax.md          catálogo completo das 15 medidas
+│   └── design-system.md        paleta, grid, componentes e acessibilidade
 ├── AGENTS.md                   regras de trabalho
 └── README.md
 ```
@@ -246,9 +251,19 @@ vida-mais-saude/
 
 ## Documentação e validação
 
+**Documentação técnica:**
+
+- [Modelo semântico](docs/modelo-semantico.md) — tabelas, relacionamentos, Power Query e decisões de modelagem.
+- [Dicionário de dados](docs/dicionario-dados.md) — colunas, grãos, regras de negócio, qualidade e totais da base.
+- [Medidas DAX](docs/medidas-dax.md) — catálogo completo das 15 medidas, fórmulas, formatos e finalidade.
+- [Design system](docs/design-system.md) — paleta, tipografia, grid, componentes, acessibilidade e manutenção do tema.
+
+**Outros recursos:**
+
 - [AGENTS.md](AGENTS.md) — regras de trabalho e padrão do projeto.
 - [brand/README.md](brand/README.md) — marca, logo, cores e fundos vetoriais.
-- Modelo semântico em `Vida+Saude.SemanticModel/definition` — tabelas, relacionamentos, medidas e parâmetro de dados.
+- `Vida+Saude.SemanticModel/definition` — definição TMDL do modelo.
+- `Screenshots/` — prints das três páginas do painel.
 
 Validação do relatório:
 

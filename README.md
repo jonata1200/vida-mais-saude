@@ -1,8 +1,22 @@
 # Vida+ Saúde — Painel Assistencial (Power BI)
 
+[![Power BI](https://img.shields.io/badge/Power%20BI-PBIP-F2C811?logo=powerbi&logoColor=black)](https://github.com/jonata1200/vida-mais-saude-painel)
+[![GitHub](https://img.shields.io/badge/GitHub-jonata1200-0B2545?logo=github&logoColor=white)](https://github.com/jonata1200/vida-mais-saude-painel)
+[![Validação](https://img.shields.io/badge/valida%C3%A7%C3%A3o-0%20erros-1F5C9E)](https://github.com/jonata1200/vida-mais-saude-painel)
+
+**Repositório público:** https://github.com/jonata1200/vida-mais-saude-painel
+
 Estudo de caso de um painel assistencial para uma rede de saúde fictícia, com dados sintéticos. O projeto demonstra modelagem em estrela, DAX, storytelling e design de dashboard em nível corporativo.
 
 ![Visão Geral](Screenshots/01-visao-geral.png)
+
+## Screenshots
+
+| Visão Geral | Custos & Operação | Qualidade & Experiência |
+|:---:|:---:|:---:|
+| [![Visão Geral](Screenshots/01-visao-geral.png)](Screenshots/01-visao-geral.png) | [![Custos & Operação](Screenshots/02-custos-operacao.png)](Screenshots/02-custos-operacao.png) | [![Qualidade & Experiência](Screenshots/03-qualidade-experiencia.png)](Screenshots/03-qualidade-experiencia.png) |
+
+Clique em qualquer imagem para abrir o screenshot em tamanho real.
 
 ## Visão do projeto
 
@@ -11,7 +25,7 @@ Estudo de caso de um painel assistencial para uma rede de saúde fictícia, com 
 - **4 cartões de KPI** com ícones e **faixa inferior com 5 indicadores** de contexto.
 - **6 visuais analíticos por página** em grade 3 × 2: tendências, rankings, donuts, tabelas e matrizes.
 - **Fundo vetorial próprio** (SVG) com moldura azul, cartões, ícones e tipografia, sobreposto pelos visuais nativos.
-- **Identidade visual nova**: azul-marinho, azul corporativo, azul-claro e aqua; superfícies claras e canvas 1600 × 900.
+- **Identidade visual**: azul-marinho, azul corporativo, azul-claro e aqua; superfícies claras e canvas 1600 × 900.
 - **Logo própria** em `brand/`, aplicada no banner e disponível em SVG/PNG.
 
 ## Páginas
@@ -113,7 +127,24 @@ Estudo de caso de um painel assistencial para uma rede de saúde fictícia, com 
 - `brand/vida-logo-light.png` e `brand/vida-logo-dark.png` — exports em 1280 × 320.
 - Detalhes de uso em `brand/README.md`.
 
+## Estrutura do repositório
+
+```text
+Vida+ Saude.pbip                 # projeto que abre no Power BI Desktop
+Vida+ Saude.Report/             # páginas, visuais, tema e imagens (PBIR)
+Vida+ Saude.SemanticModel/      # tabelas, relações e medidas em TMDL
+Data/                           # CSVs sintéticos que alimentam o modelo
+brand/                          # logo e fundos vetoriais
+Screenshots/                    # prints das três páginas
+README.md                       # esta documentação
+AGENTS.md                       # regras de trabalho para agentes/humanos
+```
+
 ## Como abrir
+
+```bash
+git clone https://github.com/jonata1200/vida-mais-saude-painel.git
+```
 
 1. Abra `Vida+ Saude.pbip` no Power BI Desktop.
 2. Clique em **Atualizar** para carregar os CSVs.
@@ -127,6 +158,10 @@ powerbi-report-author validate "Vida+ Saude.pbip"
 ```
 
 O projeto passa com **0 erros**. O validador pode emitir o aviso `PBIR_SCHEMA_UNREACHABLE` quando não há acesso ao schema da Microsoft; isso é uma limitação de rede do ambiente, não do projeto. A validação offline (`--no-schema`) também passa com **0 erros e 0 avisos**.
+
+## Autor
+
+- GitHub: [@jonata1200](https://github.com/jonata1200)
 
 ## Nota
 

@@ -1,3 +1,5 @@
 expression PastaDados = "C:\Users\Jonata\Documents\Power BI\02 - Vida+ Saude\Data" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
 	lineageTag: 9ed80bed-035a-4176-98aa-314ff9411e43
 
+	annotation PBI_ResultType = Text
+

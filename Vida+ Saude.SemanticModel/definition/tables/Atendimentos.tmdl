@@ -94,6 +94,8 @@ table Atendimentos
 		summarizeBy: none
 		sourceColumn: Data
 
+		annotation UnderlyingDateTimeDataType = Date
+
 	column BeneficiarioID
 		dataType: string
 		lineageTag: c4ae5988-4ce7-4d64-aa14-25abf67b02f7

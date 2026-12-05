@@ -1,6 +1,6 @@
-# Marca Vida+ Saúde
+# Marca Vida+Saúde
 
-Ativos de marca do painel assistencial Vida+ Saúde.
+Ativos de marca do painel assistencial Vida+Saúde.
 
 ## Arquivos
 

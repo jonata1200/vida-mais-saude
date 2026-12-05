@@ -1,10 +1,10 @@
-# Vida+ Saúde — Painel Assistencial (Power BI)
+# Vida+Saúde — Painel Assistencial (Power BI)
 
-[![Power BI](https://img.shields.io/badge/Power%20BI-PBIP-F2C811?logo=powerbi&logoColor=black)](https://github.com/jonata1200/vida-mais-saude-painel)
-[![GitHub](https://img.shields.io/badge/GitHub-jonata1200-0B2545?logo=github&logoColor=white)](https://github.com/jonata1200/vida-mais-saude-painel)
-[![Validação](https://img.shields.io/badge/valida%C3%A7%C3%A3o-0%20erros-1F5C9E)](https://github.com/jonata1200/vida-mais-saude-painel)
+[![Power BI](https://img.shields.io/badge/Power%20BI-PBIP-F2C811?logo=powerbi&logoColor=black)](https://github.com/jonata1200/vida-mais-saude)
+[![GitHub](https://img.shields.io/badge/GitHub-jonata1200-0B2545?logo=github&logoColor=white)](https://github.com/jonata1200/vida-mais-saude)
+[![Validação](https://img.shields.io/badge/valida%C3%A7%C3%A3o-0%20erros-1F5C9E)](https://github.com/jonata1200/vida-mais-saude)
 
-**Repositório público:** https://github.com/jonata1200/vida-mais-saude-painel
+**Repositório público:** https://github.com/jonata1200/vida-mais-saude
 
 Estudo de caso de um painel assistencial para uma rede de saúde fictícia, com dados sintéticos. O projeto demonstra modelagem em estrela, DAX, storytelling e design de dashboard em nível corporativo.
 
@@ -64,7 +64,7 @@ Clique em qualquer imagem para abrir o screenshot em tamanho real.
 ## Modelo semântico
 
 - Esquema estrela: `Atendimentos` (fato), `Beneficiarios`, `Unidades` e `Calendario`.
-- Modelo em **TMDL** em `Vida+ Saude.SemanticModel/definition`.
+- Modelo em **TMDL** em `Vida+Saude.SemanticModel/definition`.
 - `Calendario` marcado como tabela de datas; `Mês` e `Mês/Ano` ordenados por `MesNumero` e `AnoMes`.
 - Relacionamentos 1:N por `Data`, `BeneficiarioID` e `Unidade`.
 - Medidas organizadas nas pastas `1. Volume`, `2. Custo`, `3. Qualidade` e `4. Contexto`, com descrições e formatos brasileiros.
@@ -115,8 +115,8 @@ Clique em qualquer imagem para abrir o screenshot em tamanho real.
 | Coral (exceção) | `#D97757` |
 
 - Tipografia **Segoe UI / Segoe UI Semibold**.
-- O tema corporativo fica em `Vida+ Saude.Report/StaticResources/RegisteredResources/VidaMaisClaro.json` e concentra paleta, eixos, legendas, cartões, tabelas, matrizes e slicers.
-- Os fundos vetoriais ficam em `brand/backgrounds/` e em `Vida+ Saude.Report/StaticResources/RegisteredResources/`.
+- O tema corporativo fica em `Vida+Saude.Report/StaticResources/RegisteredResources/VidaSaudeClaro.json` e concentra paleta, eixos, legendas, cartões, tabelas, matrizes e slicers.
+- Os fundos vetoriais ficam em `brand/backgrounds/` e em `Vida+Saude.Report/StaticResources/RegisteredResources/`.
 - A logo fica em `brand/` (SVG e PNG, versões clara e escura) e é aplicada via visual de imagem no banner.
 
 ## Marca
@@ -130,9 +130,9 @@ Clique em qualquer imagem para abrir o screenshot em tamanho real.
 ## Estrutura do repositório
 
 ```text
-Vida+ Saude.pbip                 # projeto que abre no Power BI Desktop
-Vida+ Saude.Report/             # páginas, visuais, tema e imagens (PBIR)
-Vida+ Saude.SemanticModel/      # tabelas, relações e medidas em TMDL
+Vida+Saude.pbip                 # projeto que abre no Power BI Desktop
+Vida+Saude.Report/             # páginas, visuais, tema e imagens (PBIR)
+Vida+Saude.SemanticModel/      # tabelas, relações e medidas em TMDL
 Data/                           # CSVs sintéticos que alimentam o modelo
 brand/                          # logo e fundos vetoriais
 Screenshots/                    # prints das três páginas
@@ -143,10 +143,10 @@ AGENTS.md                       # regras de trabalho para agentes/humanos
 ## Como abrir
 
 ```bash
-git clone https://github.com/jonata1200/vida-mais-saude-painel.git
+git clone https://github.com/jonata1200/vida-mais-saude.git
 ```
 
-1. Abra `Vida+ Saude.pbip` no Power BI Desktop.
+1. Abra `Vida+Saude.pbip` no Power BI Desktop.
 2. Clique em **Atualizar** para carregar os CSVs.
 3. Use as abas no topo para navegar entre as páginas.
 4. Feche os painéis de Filtros/Visualizações para ver o dashboard em tela cheia.
@@ -154,7 +154,7 @@ git clone https://github.com/jonata1200/vida-mais-saude-painel.git
 ## Validação
 
 ```bash
-powerbi-report-author validate "Vida+ Saude.pbip"
+powerbi-report-author validate "Vida+Saude.pbip"
 ```
 
 O projeto passa com **0 erros**. O validador pode emitir o aviso `PBIR_SCHEMA_UNREACHABLE` quando não há acesso ao schema da Microsoft; isso é uma limitação de rede do ambiente, não do projeto. A validação offline (`--no-schema`) também passa com **0 erros e 0 avisos**.
@@ -165,4 +165,4 @@ O projeto passa com **0 erros**. O validador pode emitir o aviso `PBIR_SCHEMA_UN
 
 ## Nota
 
-Projeto de portfólio. Os dados são **sintéticos** e não representam pessoas, unidades ou resultados reais. A marca Vida+ Saúde é fictícia e usada apenas para o exercício de modelagem e design.
+Projeto de portfólio. Os dados são **sintéticos** e não representam pessoas, unidades ou resultados reais. A marca Vida+Saúde é fictícia e usada apenas para o exercício de modelagem e design.
